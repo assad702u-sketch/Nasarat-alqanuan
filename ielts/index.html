@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>IELTS مكثف</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Archivo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f9; --surface:#ffffff; --surface2:#eef1f6; --ink:#101c30; --muted:#5a6a82;
+  --line:#d9dfe9; --navy:#12294d; --teal:#0b7a68; --teal-soft:#e2f3ef; --amber:#d98a06; --amber-soft:#fdf0da;
+  --red:#c0392b; --red-soft:#fdecea; --blue:#1d5fc4; --blue-soft:#e6eefc; --violet:#6a3ec9; --violet-soft:#efe9fb;
+  --green:#1e7d32; --green-soft:#e6f4e8; --radius:14px;
+  --bottom-padding:0px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b111d; --surface:#141d2e; --surface2:#1a2639; --ink:#eef2f8; --muted:#9fb0c7;
+    --line:#2a3a54; --navy:#dbe7fa; --teal:#2fbfA5; --teal-soft:#123730; --amber:#f0a832; --amber-soft:#3a2c10;
+    --red:#ff8a7a; --red-soft:#3d1d18; --blue:#7fb0ff; --blue-soft:#16294d; --violet:#bb9dff; --violet-soft:#271b4d;
+    --green:#7bd88f; --green-soft:#173a20;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.75;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.en{font-family:"Archivo","IBM Plex Sans Arabic",sans-serif;direction:ltr;unicode-bidi:isolate}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{min-height:2.25rem}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0}
+p{margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 48px}
+
+/* ===== Hero ===== */
+.hero{background:linear-gradient(135deg,#0d213f 0%,#123a5e 55%,#0b7a68 130%);color:#fff;border-radius:0 0 22px 22px;padding:26px 16px 22px;margin:0 -16px}
+@media(min-width:700px){.hero{border-radius:0 0 26px 26px}}
+.hero h1{font-size:clamp(1.7rem,5vw,2.6rem);font-weight:700}
+.hero h1 .en{font-weight:900;letter-spacing:.5px;color:#ffd166}
+.hero .sub{color:#cfe0f2;margin-top:8px;font-size:1.02rem;max-width:640px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hstat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 14px;min-width:104px}
+.hstat b{display:block;font-size:1.25rem;line-height:1.2}
+.hstat span{font-size:.82rem;color:#bcd2ea}
+.hero .goal{margin-top:16px;background:rgba(255,209,102,.14);border:1px solid rgba(255,209,102,.45);color:#ffe9b0;border-radius:12px;padding:10px 14px;font-size:.95rem}
+
+/* ===== Nav tabs ===== */
+.tabs{position:sticky;top:0;z-index:40;background:var(--bg);padding:12px 0 8px}
+.tabs-inner{display:flex;flex-wrap:wrap;gap:8px}
+.tab{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:.95rem;font-weight:600;min-height:44px}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media (prefers-color-scheme: dark){.tab[aria-selected="true"]{background:#eef2f8;color:#101c30;border-color:#eef2f8}}
+.tab .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
+
+/* ===== Generic ===== */
+.panel{display:none}
+.panel.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.panel.active{animation:none}html{scroll-behavior:auto}}
+section.block{margin-top:28px}
+.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.sec-head h2{font-size:1.45rem;font-weight:700}
+.sec-head .tag{font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px}
+.lead{color:var(--muted);max-width:720px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px}
+.card h3{font-size:1.12rem;margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:720px){.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:.94rem;background:var(--surface)}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top}
+th{background:var(--surface2);font-weight:700}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);margin-top:14px}
+.tblwrap table{border:0}
+.tblwrap th:first-child,.tblwrap td:first-child{border-inline-start:0}
+ul.tight,ol.tight{margin:6px 0;padding-inline-start:22px}
+ul.tight li,ol.tight li{margin:5px 0}
+.tip{border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.95rem}
+.tip.warn{background:var(--amber-soft);border:1px solid var(--amber)}
+.tip.good{background:var(--teal-soft);border:1px solid var(--teal)}
+.tip.bad{background:var(--red-soft);border:1px solid var(--red)}
+.kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:0 7px;font-size:.88em;direction:ltr;display:inline-block}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-top:12px;padding:4px 18px}
+summary{font-weight:700;cursor:pointer;padding:10px 0;font-size:1.02rem}
+details .inside{padding-bottom:14px}
+.btn{border:0;border-radius:10px;padding:10px 20px;font-weight:700;font-size:.98rem;min-height:44px}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+@media (prefers-color-scheme: dark){.btn-navy{background:#eef2f8;color:#101c30}}
+.btn-ghost{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
+.btn-amber{background:var(--amber);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.score{font-weight:700;font-size:1.05rem}
+input[type="number"],input[type="text"],select,textarea{font-family:inherit;font-size:1rem;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;background:var(--surface);color:var(--ink);width:100%}
+textarea{direction:ltr;text-align:left;line-height:1.6}
+textarea.ar{direction:rtl;text-align:right}
+label.flabel{display:block;font-weight:600;font-size:.92rem;margin:10px 0 4px}
+.passage{direction:ltr;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:14px;line-height:1.85;font-size:1.02rem}
+.passage p{margin-bottom:12px}
+.passage h3{direction:ltr}
+.qbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-top:12px}
+.qbox .q{font-weight:600}
+.qbox .q .en{font-weight:600}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:44px;background:var(--surface)}
+.opt input{margin-top:5px;accent-color:var(--teal);width:18px;height:18px;flex:none}
+.opt.correct{border-color:var(--green);background:var(--green-soft)}
+.opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.explain{display:none;margin-top:10px;font-size:.93rem;background:var(--surface2);border-radius:10px;padding:10px 12px}
+.explain.show{display:block}
+.progressbar{height:12px;background:var(--surface2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.progressbar>i{display:block;height:100%;background:var(--teal);width:0%;transition:width .4s ease}
+.timer-big{font-size:2.2rem;font-weight:800;font-variant-numeric:tabular-nums;direction:ltr;text-align:center}
+.flashgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px;margin-top:14px}
+.flash{background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;min-height:118px;text-align:right;width:100%;font-family:inherit;color:var(--ink)}
+.flash .w{font-family:"Archivo",sans-serif;direction:ltr;text-align:left;font-weight:800;font-size:1.08rem;display:block}
+.flash .pos{direction:ltr;text-align:left;color:var(--muted);font-size:.8rem;display:block}
+.flash .mean{display:none;margin-top:8px;font-size:.9rem;line-height:1.6}
+.flash.open .mean{display:block}
+.flash .ex{display:none;margin-top:6px;font-size:.85rem;color:var(--muted);direction:ltr;text-align:left}
+.flash.open .ex{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-weight:600;font-size:.9rem;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.checklist{list-style:none;margin:8px 0;padding:0}
+.checklist li{padding:9px 12px 9px 12px;border:1px solid var(--line);border-radius:10px;margin:7px 0;background:var(--surface);display:flex;gap:10px;align-items:flex-start}
+.checklist li::before{content:"";flex:none;width:20px;height:20px;border-radius:6px;border:2px solid var(--teal);margin-top:4px}
+.bandtable td.b{text-align:center;font-weight:800;font-family:"Archivo",sans-serif}
+.phase{border-inline-start:5px solid var(--teal)}
+.phase.p2{border-inline-start-color:var(--blue)} .phase.p3{border-inline-start-color:var(--violet)} .phase.p4{border-inline-start-color:var(--amber)}
+.model{direction:ltr;text-align:left;line-height:1.85}
+.model p{margin-bottom:10px}
+.hl{background:var(--amber-soft);border-radius:4px;padding:0 3px}
+.structures{direction:ltr;text-align:left}
+.structures li{margin:7px 0}
+footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
+.speak-btn{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:.85rem;font-weight:700;min-height:36px}
+.wordcount{font-variant-numeric:tabular-nums;font-weight:700}
+.hidden{display:none!important}
+.cuecard{background:linear-gradient(135deg,var(--amber-soft),var(--surface));border:2px dashed var(--amber);border-radius:var(--radius);padding:18px;margin-top:14px}
+.cuecard ul{direction:ltr;text-align:left}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1><span class="en">IELTS</span> مكثّف — من الصفر بالامتحان لباند 7+</h1>
+  <p class="sub">برنامج دراسة كامل ومضغوط للي ما عنده أي خبرة سابقة بامتحان IELTS نفسه: شرح بالعربي لكل مهارة، استراتيجيات الامتحان الحقيقي، تدريبات بتصحيح فوري، نماذج إجابات باند 9، بنك مفردات أكاديمية، واختبارات تجريبية بمؤقّت. الخطة بتفترض أساس إنجليزي متوسط (B1 على الأقل) — إذا مستواك تحت هيك، ابدأ بتأسيس اللغة أولاً وبعدين ارجع لهاي الخطة المكثفة. ادرس بالترتيب أو اقفز لأي مهارة من الأزرار تحت.</p>
+  <div class="hero-stats">
+    <div class="hstat"><b class="en">4</b><span>مهارات كاملة</span></div>
+    <div class="hstat"><b class="en">30</b><span>يوم خطة مكثفة</span></div>
+    <div class="hstat"><b class="en">120+</b><span>سؤال تدريبي</span></div>
+    <div class="hstat"><b class="en">72</b><span>كلمة أكاديمية</span></div>
+    <div class="hstat"><b class="en">9.0</b><span>نماذج إجابات كاملة</span></div>
+  </div>
+  <p class="goal">🎯 الهدف الواقعي: طالب مستواه متوسط (B1–B2) يلتزم بساعتين–٣ ساعات يومياً على هاي الخطة، بيقدر يوصل باند 6.5–7.5 خلال ٤–٦ أسابيع. السر مش بعدد الساعات — بالتدريب على طريقة الامتحان نفسه.</p>
+</header>
+
+<nav class="tabs" aria-label="أقسام الموقع">
+  <div class="tabs-inner" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-panel="p-overview">نظرة عامة والخطة</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-listening"><span class="dot" style="background:#1d5fc4"></span>Listening</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-reading"><span class="dot" style="background:#0b7a68"></span>Reading</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-writing"><span class="dot" style="background:#c0392b"></span>Writing</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-speaking"><span class="dot" style="background:#6a3ec9"></span>Speaking</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-vocab"><span class="dot" style="background:#d98a06"></span>مفردات وقواعد</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-mock">الاختبار التجريبي</button>
+  </div>
+</nav>
+
+<!-- ================= OVERVIEW ================= -->
+<div class="panel active" id="p-overview" role="tabpanel">
+
+<section class="block">
+  <div class="sec-head"><h2>شو هو IELTS بالضبط؟</h2></div>
+  <p class="lead">IELTS (International English Language Testing System) هو أشهر امتحان إنجليزي بالعالم للدراسة والهجرة والشغل. نتيجته بتنعطى على مقياس من 0 لـ 9 اسمه <b>Band Score</b>، وكل مهارة إلها علامة لحالها، وبعدين بينحسب المعدل العام (Overall).</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Academic — الأكاديمي</h3>
+      <p>إذا بدك تدرس بكالوريوس أو ماجستير برا، أو تسجّل بمهنة منظمة (طب، تمريض، هندسة). نصوص القراءة أكاديمية، والكتابة الأولى وصف رسم بياني.</p>
+    </div>
+    <div class="card">
+      <h3>General Training — العام</h3>
+      <p>إذا هدفك هجرة (كندا، أستراليا، نيوزيلندا) أو شغل أو دراسة مهنية. القراءة من الحياة اليومية والشغل، والكتابة الأولى رسالة. الاستماع والمحادثة نفس الأكاديمي تماماً.</p>
+    </div>
+  </div>
+  <div class="tip warn"><b>قرارك الأول:</b> اسأل الجهة اللي طالبة الامتحان (الجامعة أو جهة الهجرة): Academic ولا General؟ وكم الباند المطلوب؟ أغلب الجامعات بتطلب 6.0–6.5، والهجرة الكندية بتفرق معها كل نص باند. لا تدرس قبل ما تعرف هدفك الرقمي.</div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>شكل الامتحان</h2></div>
+  <div class="tblwrap"><table>
+    <tr><th>المهارة</th><th>الوقت</th><th>المحتوى</th><th>ملاحظة ذهبية</th></tr>
+    <tr><td><b>Listening</b></td><td>30 دقيقة + 10 نقل إجابات (ورقي)</td><td>40 سؤال، 4 أقسام بتتصاعد صعوبتها: محادثة يومية ← حوار اجتماعي ← حوار أكاديمي ← محاضرة</td><td>الصوت بينسمع <b>مرة وحدة بس</b></td></tr>
+    <tr><td><b>Reading</b></td><td>60 دقيقة</td><td>40 سؤال، 3 نصوص طويلة (2150–2750 كلمة بالمجموع)</td><td>ما في وقت إضافي لنقل الإجابات — اكتب مباشرة</td></tr>
+    <tr><td><b>Writing</b></td><td>60 دقيقة</td><td>مهمتين: Task 1 (150 كلمة على الأقل) + Task 2 مقال (250 كلمة على الأقل)</td><td>Task 2 وزنها ضعف Task 1 بالعلامة</td></tr>
+    <tr><td><b>Speaking</b></td><td>11–14 دقيقة</td><td>3 أجزاء وجهاً لوجه مع ممتحِن: أسئلة شخصية ← حديث فردي دقيقتين ← نقاش مجرد</td><td>بينعمل بيوم مختلف أحياناً، وبيتسجّل صوتياً</td></tr>
+  </table></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>شو يعني الباند تبعك؟</h2></div>
+  <div class="tblwrap"><table class="bandtable">
+    <tr><th>الباند</th><th>المستوى</th><th>شو بيقدر يعمل صاحبها</th><th>المكافئ التقريبي CEFR</th></tr>
+    <tr><td class="b">9</td><td>خبير Expert</td><td>إنجليزي كامل ودقيق، مثل الناطق الأصلي المتعلم</td><td class="b">C2</td></tr>
+    <tr><td class="b">8</td><td>جيد جداً</td><td>أخطاء نادرة وغير منهجية، بيتحكم بمواضيع معقدة</td><td class="b">C1–C2</td></tr>
+    <tr><td class="b">7</td><td>جيد Good</td><td>بيفهم وبيتكلم بثقة، أخطاء أحياناً بس ما بتعيق الفهم — هدف أغلب الطلاب</td><td class="b">C1</td></tr>
+    <tr><td class="b">6.5</td><td>فوق المتوسط</td><td>مقبول بأغلب الجامعات والهجرة</td><td class="b">B2+</td></tr>
+    <tr><td class="b">6</td><td>كفؤ Competent</td><td>بيتدبر أموره بمواضيع مألوفة، أخطاء ملحوظة بس المعنى بيوصل</td><td class="b">B2</td></tr>
+    <tr><td class="b">5</td><td>متواضع Modest</td><td>فهم جزئي، بيغلط كثير وبيحتاج تكرار</td><td class="b">B1</td></tr>
+    <tr><td class="b">4</td><td>محدود</td><td>مواقف مألوفة جداً وبجمل قصيرة بس</td><td class="b">A2–B1</td></tr>
+  </table></div>
+  <p class="small" style="margin-top:8px">المعدل العام بينحسب كمتوسط المهارات الأربع وبيتقرب لأقرب نص باند: متوسط 6.75 بيصير 7.0، ومتوسط 6.25 بيصير 6.5.</p>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>حاسبة الباند</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">أداة تفاعلية</span></div>
+  <p class="lead">دخّل عدد إجاباتك الصح من 40 بقسمي الاستماع والقراءة الأكاديمية، وشوف الباند التقريبي فوراً. هاي جداول التحويل الرسمية التقريبية — العلامة الدقيقة بتختلف شوي من امتحان لامتحان.</p>
+  <div class="card">
+    <div class="grid2">
+      <div>
+        <label class="flabel" for="calcL">Listening — صح من 40</label>
+        <input type="number" id="calcL" min="0" max="40" value="30">
+      </div>
+      <div>
+        <label class="flabel" for="calcR">Reading (Academic) — صح من 40</label>
+        <input type="number" id="calcR" min="0" max="40" value="27">
+      </div>
+    </div>
+    <div class="btnrow">
+      <button class="btn btn-primary" id="calcBtn">احسب الباند</button>
+      <span class="score" id="calcOut" aria-live="polite"></span>
+    </div>
+    <div class="tblwrap"><table class="bandtable">
+      <tr><th>Listening /40</th><th>الباند</th><th>Reading أكاديمي /40</th><th>الباند</th></tr>
+      <tr><td class="b">39–40</td><td class="b">9.0</td><td class="b">39–40</td><td class="b">9.0</td></tr>
+      <tr><td class="b">37–38</td><td class="b">8.5</td><td class="b">37–38</td><td class="b">8.5</td></tr>
+      <tr><td class="b">35–36</td><td class="b">8.0</td><td class="b">35–36</td><td class="b">8.0</td></tr>
+      <tr><td class="b">32–34</td><td class="b">7.5</td><td class="b">33–34</td><td class="b">7.5</td></tr>
+      <tr><td class="b">30–31</td><td class="b">7.0</td><td class="b">30–32</td><td class="b">7.0</td></tr>
+      <tr><td class="b">26–29</td><td class="b">6.5</td><td class="b">27–29</td><td class="b">6.5</td></tr>
+      <tr><td class="b">23–25</td><td class="b">6.0</td><td class="b">23–26</td><td class="b">6.0</td></tr>
+      <tr><td class="b">18–22</td><td class="b">5.5</td><td class="b">19–22</td><td class="b">5.5</td></tr>
+      <tr><td class="b">16–17</td><td class="b">5.0</td><td class="b">15–18</td><td class="b">5.0</td></tr>
+      <tr><td class="b">13–15</td><td class="b">4.5</td><td class="b">13–14</td><td class="b">4.5</td></tr>
+      <tr><td class="b">10–12</td><td class="b">4.0</td><td class="b">10–12</td><td class="b">4.0</td></tr>
+    </table></div>
+    <p class="small">لاحظ الدرس الأهم: الفرق بين باند 6 و7 بالاستماع هو 5 إجابات بس. كل سؤال إضافي صح بيفرق — عشان هيك التدريب على نوع الأسئلة أهم من «تقوية الإنجليزي» بشكل عام.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>خطة الـ30 يوم المكثفة</h2></div>
+  <p class="lead">ساعتين–٣ ساعات يومياً. كل مرحلة إلها هدف واحد واضح، وكل يوم بينتهي بتدريب مقاس — مش قراءة بس.</p>
+
+  <div class="card phase">
+    <h3>المرحلة 1 — أيام 1–7: فهم الامتحان وبناء الأساس</h3>
+    <ul class="tight">
+      <li><b>يوم 1:</b> اقرأ قسم النظرة العامة هون + اعمل الاختبار التجريبي بالموقع لتحديد مستواك الحقيقي (بدون دراسة قبله).</li>
+      <li><b>يوم 2:</b> Listening — تعلّم أنواع الأسئلة الستة واعمل تدريب القسم الأول.</li>
+      <li><b>يوم 3:</b> Reading — تقنيتا Skimming وScanning + تدريب النص الأول.</li>
+      <li><b>يوم 4:</b> Writing — بنية Task 1 وحلّل النموذج باند 9 سطر سطر.</li>
+      <li><b>يوم 5:</b> Writing — بنية Task 2 الأربع فقرات + اكتب مقالك الأول بالمؤقّت.</li>
+      <li><b>يوم 6:</b> Speaking — الأجزاء الثلاثة + سجّل صوتك وانت بتجاوب على 10 أسئلة Part 1.</li>
+      <li><b>يوم 7:</b> مفردات — أول 36 كلمة من بنك المفردات + مراجعة أخطاء الأسبوع كاملة.</li>
+    </ul>
+  </div>
+  <div class="card phase p2">
+    <h3>المرحلة 2 — أيام 8–16: مهارة مهارة بعمق</h3>
+    <ul class="tight">
+      <li><b>أيام 8–9:</b> Listening Sections 3+4 (الأصعب): تدريب على المحاضرات وتوقّع الإجابة قبل ما تنقال، والتنبّه لكلمات التحويل (however / actually / but).</li>
+      <li><b>أيام 10–11:</b> Reading: True/False/Not Given وMatching Headings — النوعان اللي بيضيّعوا أكثر علامات.</li>
+      <li><b>أيام 12–13:</b> Writing: كتابة يومية بمؤقّت — Task 1 بـ20 دقيقة وTask 2 بـ40 دقيقة، وقارن مع النماذج.</li>
+      <li><b>أيام 14–15:</b> Speaking: بطاقتا Cue Card باليوم مع المؤقّت + أسئلة Part 3 المجردة.</li>
+      <li><b>يوم 16:</b> قواعد الباند العالي: شرطيات، مبني للمجهول، جمل معقدة + تدريباتها.</li>
+    </ul>
+  </div>
+  <div class="card phase p3">
+    <h3>المرحلة 3 — أيام 17–24: السرعة وتحت الضغط</h3>
+    <ul class="tight">
+      <li>كل يوم مهارة وحدة <b>بوقت الامتحان الحقيقي بالضبط</b> — ممنوع الإيقاف المؤقت.</li>
+      <li>سجّل كل خطأ بدفتر: نوعه وسببه (مفردات؟ تركيز؟ وقت؟). 80% من أخطائك رح تتكرر من ٣ أسباب بس — عالج الأسباب مش الأسئلة.</li>
+      <li>مفردات: خلّص الـ72 كلمة + راجعها بنظام التكرار (بعد يوم، بعد ٣ أيام، بعد أسبوع).</li>
+      <li>يوم 24: امتحان تجريبي كامل (Listening + Reading + Writing ورا بعض = ٣ ساعات تقريباً).</li>
+    </ul>
+  </div>
+  <div class="card phase p4">
+    <h3>المرحلة 4 — أيام 25–30: المحاكاة واللمسات الأخيرة</h3>
+    <ul class="tight">
+      <li><b>أيام 25 و27 و29:</b> ٣ امتحانات تجريبية كاملة بظروف حقيقية (مكان هادي، مؤقّت، بدون موبايل).</li>
+      <li><b>أيام بيناتهم:</b> مراجعة أخطاء بس — لا مواد جديدة بعد يوم 27.</li>
+      <li><b>يوم 30:</b> مراجعة خفيفة لملخصاتك وقوائم المفردات، نوم بكير، وجهّز هويتك وورقة التأكيد.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>أخطاء بتقتل الباند — تجنّبها من أول يوم</h2></div>
+  <div class="grid2">
+    <div class="card"><h3>❌ دراسة إنجليزي عام بدون تدريب امتحان</h3><p>IELTS امتحان تقنية بقدر ما هو امتحان لغة. طالب B2 بيتدرب على أنواع الأسئلة بيجيب أعلى من طالب C1 داخل أعمى.</p></div>
+    <div class="card"><h3>❌ حفظ مقالات جاهزة</h3><p>المصححين مدرّبين يكشفوا النصوص المحفوظة وبيخصموا عليها بقسوة. احفظ <b>بنى وأفكار</b>، مش نصوص.</p></div>
+    <div class="card"><h3>❌ إهمال Task 1 أو العكس</h3><p>Task 2 أهم (ثلثي علامة الكتابة)، بس Task 1 المهملة بتنزّل الباند كله. 20 دقيقة للأولى و40 للثانية — قاعدة ثابتة.</p></div>
+    <div class="card"><h3>❌ ترك أسئلة فاضية</h3><p>ما في خصم على الإجابة الغلط بـIELTS أبداً. السؤال الفاضي = صفر أكيد، والتخمين = احتمال علامة. خمّن دايماً.</p></div>
+  </div>
+</section>
+</div>
+
+<!-- ================= LISTENING ================= -->
+<div class="panel" id="p-listening" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>Listening — الاستماع</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">40 سؤال · 30 دقيقة · سماع مرة واحدة</span></div>
+  <p class="lead">الاستماع هو أسهل مهارة ترفع فيها علامتك بسرعة، لأنه أكثر قسم «قابل للتدريب»: الأسئلة بتيجي <b>بنفس ترتيب الصوت</b> دائماً (ما عدا Matching واختيار من قائمة أحياناً)، والإجابات بتتوزع بأنماط ثابتة.</p>
+
+  <div class="tblwrap"><table>
+    <tr><th>القسم</th><th>المحتوى</th><th>عدد المتكلمين</th><th>الصعوبة</th></tr>
+    <tr><td class="en"><b>Section 1</b></td><td>محادثة يومية: حجز، استفسار، تسجيل بنادي</td><td>2</td><td>⭐ الأسهل — أرقام وأسماء وتهجئة</td></tr>
+    <tr><td class="en"><b>Section 2</b></td><td>مونولوج اجتماعي: جولة، إعلان، تعليمات مكان</td><td>1</td><td>⭐⭐ خرائط واتجاهات غالباً</td></tr>
+    <tr><td class="en"><b>Section 3</b></td><td>حوار أكاديمي: طلاب مع مشرف بيناقشوا مشروع</td><td>2–3</td><td>⭐⭐⭐ آراء واتفاق واختلاف</td></tr>
+    <tr><td class="en"><b>Section 4</b></td><td>محاضرة أكاديمية كاملة بدون توقف</td><td>1</td><td>⭐⭐⭐⭐ الأصعب — إكمال ملاحظات</td></tr>
+  </table></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>أنواع الأسئلة الستة</h3>
+      <ol class="tight">
+        <li><b>Form/Note/Table Completion:</b> إكمال فراغات — التزم بعدد الكلمات المسموح بالضبط (ONE WORD ONLY يعني كلمة وحدة!).</li>
+        <li><b>Multiple Choice:</b> ٣ خيارات — الخدعة: الخيارات الثلاثة بتنذكر بالصوت، بس وحدة صح بعد التعديل.</li>
+        <li><b>Matching:</b> وصّل قائمة بقائمة.</li>
+        <li><b>Map/Plan Labelling:</b> سمِّ أماكن على خريطة — تدرّب على اتجاهات: opposite, next to, at the end of, turn left…</li>
+        <li><b>Sentence Completion:</b> الإجابة لازم تصلح نحوياً بالجملة.</li>
+        <li><b>Short Answer:</b> جاوب بجمل قصيرة ضمن حد الكلمات.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>استراتيجية الدقائق الثلاثين</h3>
+      <ol class="tight">
+        <li>بوقت قراءة الأسئلة قبل كل قسم: <b>خطّ تحت الكلمات المفتاحية</b> وتنبّأ بنوع الإجابة (رقم؟ اسم؟ مكان؟).</li>
+        <li>اسمع للإجابة التالية دايماً، مش اللي فاتت — إذا راحت عليك وحدة، اتركها وكمّل، لا تضيّع الثنتين اللي بعدها.</li>
+        <li>انتبه لكلمات التصحيح الذاتي: <span class="en">"It's on Tuesday — sorry, Wednesday"</span> — الإجابة هي المعدّلة.</li>
+        <li>الأرقام: فرّق بين <span class="en">thirteen / thirty</span> وبين التواريخ والأسعار بصيغها المختلفة.</li>
+        <li>التهجئة: الأسماء بتتهجى حرف حرف — اكتب بسرعة وبدون ما تفكر بالمعنى.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="tip bad"><b>فخاخ قاتلة:</b> كتابة أكثر من عدد الكلمات المطلوب = صفر حتى لو المعنى صح. كلمة بصيغة جمع لما الإجابة مفرد = صفر. الإملاء الغلط = صفر. راجع إملاءك بعشر دقائق النقل.</div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>تدريب 1 — Section 1: حجز دورة سباحة</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">استمع وجوّب</span></div>
+  <p class="lead">اضغط «استمع للمحادثة» (نطق آلي إنجليزي)، وبعدها جاوب الأسئلة الخمسة من الذاكرة ومن ملاحظاتك — مثل الامتحان الحقيقي. ما توقف الصوت بنصه.</p>
+  <div class="card">
+    <div class="btnrow">
+      <button class="btn btn-navy" id="listenPlay1">▶ استمع للمحادثة</button>
+      <button class="btn btn-ghost" id="listenStop">إيقاف</button>
+      <span class="small">النص مكتوب تحت بعد ما تخلّص المحاولة — لا تفتحه قبل.</span>
+    </div>
+    <div id="quiz-listen1"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-listen1">صحّح إجاباتي</button><span class="score" id="score-quiz-listen1" aria-live="polite"></span></div>
+    <details><summary>النص الكامل للمحادثة (Transcript)</summary>
+      <div class="inside model">
+        <p><b>Receptionist:</b> Good morning, Riverside Sports Centre. How can I help you?</p>
+        <p><b>Caller:</b> Hi, I'd like to join the swimming course for beginners, please.</p>
+        <p><b>Receptionist:</b> Of course. Can I take your name?</p>
+        <p><b>Caller:</b> It's Layla Haddad — that's H-A-D-D-A-D.</p>
+        <p><b>Receptionist:</b> Thank you. The beginners' course runs on Tuesday and Thursday evenings at 6:30. There's also a Saturday morning group at 9:00, but that one is full now.</p>
+        <p><b>Caller:</b> Tuesday and Thursday is fine. How much is it?</p>
+        <p><b>Receptionist:</b> It's 45 pounds per month, but students get a discount — it's 36 pounds for students.</p>
+        <p><b>Caller:</b> Great, I am a student. What do I need to bring?</p>
+        <p><b>Receptionist:</b> Just your swimsuit, a towel, and a swimming cap. We provide the goggles. And please arrive 15 minutes before the first class for registration.</p>
+        <p><b>Caller:</b> When does the course start?</p>
+        <p><b>Receptionist:</b> The next course starts on the 14th of March. Shall I book you in?</p>
+        <p><b>Caller:</b> Yes please.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>تدريب 2 — Section 4: محاضرة عن النوم</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">إكمال ملاحظات</span></div>
+  <div class="card">
+    <div class="btnrow">
+      <button class="btn btn-navy" id="listenPlay2">▶ استمع للمحاضرة</button>
+      <button class="btn btn-ghost" id="listenStop2">إيقاف</button>
+    </div>
+    <div id="quiz-listen2"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-listen2">صحّح إجاباتي</button><span class="score" id="score-quiz-listen2" aria-live="polite"></span></div>
+    <details><summary>النص الكامل للمحاضرة (Transcript)</summary>
+      <div class="inside model">
+        <p>Good afternoon. Today's lecture is about sleep and memory. For many years, scientists believed that sleep was simply a period of rest for the brain. However, recent research shows that sleep plays an active role in learning. While we sleep, the brain processes information from the day and moves it from short-term memory into long-term memory. This process is called consolidation.</p>
+        <p>Studies show that students who sleep for eight hours after studying remember up to 40 percent more than students who stay awake all night. Interestingly, it is not only the length of sleep that matters, but also its quality. Deep sleep, which usually occurs in the first half of the night, is especially important for remembering facts, such as vocabulary and dates.</p>
+        <p>So, what can students do to improve their sleep? First, avoid screens for at least one hour before bed, because the light from phones reduces the production of melatonin, the hormone that makes us feel sleepy. Second, keep a regular sleep schedule, even at weekends. Finally, avoid drinking coffee after midday, as caffeine can stay in the body for up to eight hours.</p>
+      </div>
+    </details>
+  </div>
+  <div class="tip good"><b>عادة يومية بترفع الاستماع بسرعة:</b> ٢٠ دقيقة سماع يومياً لمحاضرات قصيرة (TED / BBC 6 Minute English) مع كتابة ملخص ٣ جمل بالإنجليزي. السماع بدون كتابة = ترفيه، السماع مع مهمة = تدريب.</div>
+</section>
+</div>
+
+<!-- ================= READING ================= -->
+<div class="panel" id="p-reading" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>Reading — القراءة</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">40 سؤال · 60 دقيقة · 3 نصوص</span></div>
+  <p class="lead">قاعدة القراءة الذهبية: <b>أنت لا تقرأ لتفهم النص كله — أنت تبحث عن إجابات.</b> 60 دقيقة لـ40 سؤال يعني 90 ثانية للسؤال شاملة البحث. اللي بيقرأ كل كلمة بيخسر.</p>
+  <div class="grid3">
+    <div class="card"><h3>1) Skimming — المسح العام</h3><p>أول دقيقتين بكل نص: اقرأ العنوان والعناوين الفرعية وأول جملة من كل فقرة. هدفك تعرف «خريطة» النص: كل فقرة عن شو، وين ممكن تلاقي كل نوع معلومة.</p></div>
+    <div class="card"><h3>2) Scanning — البحث المستهدف</h3><p>لكل سؤال: حدّد كلمات مفتاحية (أسماء، أرقام، تواريخ، مصطلحات) وامسح النص بعينك بسرعة لحد ما تلاقيها. الإجابة بتكون بنفس الفقرة غالباً.</p></div>
+    <div class="card"><h3>3) قراءة دقيقة موضعية</h3><p>بس لما توصل لموضع الإجابة: اقرأ الجملة وقبلها وبعدها بتركيز. النص بيستخدم مرادفات (Paraphrasing) — كلمة السؤال نادراً نفس كلمة النص.</p></div>
+  </div>
+
+  <div class="card">
+    <h3>أصعب نوعين — وكيف تفكّهم</h3>
+    <p><b>True / False / Not Given:</b></p>
+    <ul class="tight">
+      <li><span class="en"><b>TRUE</b></span> = الجملة بتطابق معلومة بالنص.</li>
+      <li><span class="en"><b>FALSE</b></span> = النص بيقول <b>عكسها صراحة</b> (في معلومة مناقضة).</li>
+      <li><span class="en"><b>NOT GIVEN</b></span> = المعلومة مش موجودة بالنص أصلاً — لا بتأكد ولا بتنفي. أكبر فخ: استخدام معرفتك العامة بدل النص.</li>
+    </ul>
+    <p style="margin-top:10px"><b>Matching Headings:</b> اقرأ الفقرة واسأل «شو الفكرة الرئيسية؟» مش «شو الكلمات المتكررة؟». العنوان الصح بيغطي الفقرة كلها، والعناوين الخادعة بتذكر تفصيلة صغيرة منها. حلّ الفقرات الواضحة أولاً واشطب عناوينها.</p>
+  </div>
+  <div class="tip warn"><b>إدارة الوقت:</b> 20 دقيقة لكل نص كحد أقصى — حط مؤقّت. إذا سؤال علّق معك أكثر من دقيقتين: علّم عليه، خمّن، وانتقل. سؤالان سهلان بعديه بيسووا أكثر منه. واكتب الإجابات مباشرة على ورقة الإجابة (ما في وقت نقل إضافي بالقراءة).</div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>تدريب كامل — نص أكاديمي + 10 أسئلة</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">جرّب تخلّصه بـ18 دقيقة</span></div>
+  <div class="btnrow"><button class="btn btn-amber" id="readTimerBtn">⏱ ابدأ مؤقّت 18:00</button><span class="score en" id="readTimerOut">18:00</span></div>
+
+  <article class="passage">
+    <h3>The Return of Urban Green Spaces</h3>
+    <p><b>A.</b> For most of the twentieth century, city planners treated green spaces as a luxury rather than a necessity. Parks were often the first casualties when land was needed for housing, roads or industry. As a result, by the 1980s, many large cities in Europe and North America had lost a significant proportion of their trees and public gardens. In recent decades, however, this trend has begun to reverse. Cities from Singapore to Copenhagen are now investing heavily in parks, green roofs and urban forests, driven by growing evidence that green spaces deliver measurable economic and health benefits.</p>
+    <p><b>B.</b> One of the most frequently cited benefits concerns air temperature. Urban areas tend to be several degrees warmer than the surrounding countryside, a phenomenon known as the "urban heat island" effect, which is caused mainly by dark surfaces such as asphalt absorbing heat. Trees counteract this in two ways: their leaves provide shade, and the evaporation of water from their surfaces cools the air. A study in Manchester found that increasing tree cover by just 10 per cent could reduce surface temperatures by up to 4°C on hot days — a difference that could substantially cut the number of heat-related deaths during heatwaves.</p>
+    <p><b>C.</b> Green spaces also appear to influence public health in less obvious ways. Researchers at the University of Exeter analysed data from more than 10,000 people over an 18-year period and found that those who moved to greener urban areas showed significant improvements in mental health that lasted for at least three years. Interestingly, the effect was not explained by income: wealthy and poor residents benefited to a similar degree. Other studies have linked access to parks with lower rates of obesity, largely because people who live near parks are more likely to walk, run or cycle regularly.</p>
+    <p><b>D.</b> Critics, however, point out that greening projects can have unintended consequences. When a neglected neighbourhood gains an attractive new park, property prices in the surrounding streets often rise sharply. While this benefits homeowners, it can force long-term tenants out of the area — a process sociologists call "green gentrification". In Barcelona, for example, rents near newly created green areas rose by more than 20 per cent within five years. Critics argue that unless greening is combined with affordable housing policies, its benefits may flow mainly to those who are already advantaged.</p>
+    <p><b>E.</b> Despite these concerns, most urban experts agree that the question is no longer whether cities should become greener, but how. Successful projects share certain features: they involve local residents in the design process, they connect separate green areas into corridors that allow wildlife to move through the city, and they prioritise native plant species, which require less water and support more insects and birds. As one planner puts it, "A city park should not be a picture of nature. It should be nature, working."</p>
+  </article>
+
+  <div id="quiz-reading"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-reading">صحّح إجاباتي</button><span class="score" id="score-quiz-reading" aria-live="polite"></span></div>
+
+  <div class="card">
+    <h3>كلمات هالنص اللي رح ترجع تلاقيها بامتحانات حقيقية</h3>
+    <p>اضغط أي كلمة لسماع نطقها:</p>
+    <div class="chips" id="readWords"></div>
+  </div>
+</section>
+</div>
+
+<!-- ================= WRITING ================= -->
+<div class="panel" id="p-writing" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>Writing — الكتابة</h2><span class="tag" style="background:var(--red-soft);color:var(--red)">مهمتان · 60 دقيقة · Task 2 = ضعف وزن Task 1</span></div>
+  <p class="lead">الكتابة بتنقاس على 4 معايير، كل واحد ربع العلامة: <b>إجابة المهمة</b> (Task Achievement/Response)، <b>الترابط والتسلسل</b> (Coherence &amp; Cohesion)، <b>المفردات</b> (Lexical Resource)، <b>القواعد وتنوّع الجمل</b> (Grammatical Range &amp; Accuracy). السر لباند 7+: جمل متنوعة شبه خالية من الخطأ، ومفردات دقيقة — مش كلمات صعبة مستخدمة غلط.</p>
+
+  <div class="sec-head" style="margin-top:22px"><h3 style="font-size:1.25rem">Task 1 الأكاديمية — وصف بيانات (20 دقيقة · 150+ كلمة)</h3></div>
+  <div class="card">
+    <p class="en" style="font-weight:600">The chart below shows the percentage of households in three countries that owned a car in 2000, 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</p>
+    <div style="max-width:560px;margin:16px auto" dir="ltr">
+      <svg viewBox="0 0 560 300" role="img" aria-label="Bar chart: car ownership percentage in Country A, B and C in 2000, 2010, 2020" style="width:100%;height:auto;background:var(--surface2);border-radius:12px">
+        <line x1="55" y1="255" x2="535" y2="255" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="55" y1="255" x2="55" y2="35" stroke="currentColor" stroke-width="1.5"/>
+        <g font-size="11" fill="currentColor">
+          <text x="30" y="258">0%</text><text x="24" y="203">25%</text><text x="24" y="148">50%</text><text x="24" y="93">75%</text><text x="18" y="38">100%</text>
+        </g>
+        <g stroke="var(--line)"><line x1="55" y1="200" x2="535" y2="200"/><line x1="55" y1="145" x2="535" y2="145"/><line x1="55" y1="90" x2="535" y2="90"/><line x1="55" y1="35" x2="535" y2="35"/></g>
+        <!-- 2000 group: A 40, B 55, C 20 -->
+        <rect x="90" y="167" width="30" height="88" fill="#1d5fc4"/><rect x="125" y="134" width="30" height="121" fill="#0b7a68"/><rect x="160" y="211" width="30" height="44" fill="#d98a06"/>
+        <!-- 2010 group: A 55, B 65, C 38 -->
+        <rect x="230" y="134" width="30" height="121" fill="#1d5fc4"/><rect x="265" y="112" width="30" height="143" fill="#0b7a68"/><rect x="300" y="171" width="30" height="84" fill="#d98a06"/>
+        <!-- 2020 group: A 70, B 72, C 60 -->
+        <rect x="370" y="101" width="30" height="154" fill="#1d5fc4"/><rect x="405" y="97" width="30" height="158" fill="#0b7a68"/><rect x="440" y="123" width="30" height="132" fill="#d98a06"/>
+        <g font-size="12" fill="currentColor" text-anchor="middle">
+          <text x="140" y="275">2000</text><text x="280" y="275">2010</text><text x="420" y="275">2020</text>
+        </g>
+        <g font-size="11.5">
+          <rect x="70" y="8" width="12" height="12" fill="#1d5fc4"/><text x="86" y="18" fill="currentColor">Country A</text>
+          <rect x="180" y="8" width="12" height="12" fill="#0b7a68"/><text x="196" y="18" fill="currentColor">Country B</text>
+          <rect x="290" y="8" width="12" height="12" fill="#d98a06"/><text x="306" y="18" fill="currentColor">Country C</text>
+        </g>
+      </svg>
+      <p class="small" dir="rtl">القيم: A: ‏40 ← 55 ← 70 ·‏ B: ‏55 ← 65 ← 72 ·‏ C: ‏20 ← 38 ← 60</p>
+    </div>
+    <h3>البنية الذهبية — 4 فقرات</h3>
+    <ol class="tight">
+      <li><b>مقدمة:</b> أعد صياغة السؤال بكلماتك (Paraphrase) — جملة وحدة.</li>
+      <li><b>نظرة عامة (Overview):</b> أهم اتجاهين أو ثلاث بدون أرقام. <b>بدون Overview سقفك باند 5</b> مهما كتبت.</li>
+      <li><b>تفاصيل 1:</b> مجموعة بيانات أولى مع أرقام ومقارنات.</li>
+      <li><b>تفاصيل 2:</b> المجموعة الثانية مع أرقام ومقارنات.</li>
+    </ol>
+    <details><summary>نموذج إجابة باند 9 — ادرسه سطر سطر</summary>
+      <div class="inside model">
+        <p>The bar chart compares the proportion of households owning a car in three countries in 2000, 2010 and 2020.</p>
+        <p>Overall, car ownership rose in all three countries over the period. While Country B had the highest level of ownership in each year shown, Country C experienced by far the most dramatic increase, narrowing the gap considerably by 2020.</p>
+        <p>In 2000, just over half of households in Country B owned a car (55%), compared with 40% in Country A. Country C had a much lower figure, at only one in five households. By 2010, ownership had climbed in all three nations, reaching 65% in Country B and 55% in Country A, while the proportion in Country C had almost doubled, to 38%.</p>
+        <p>This upward trend continued over the following decade. By 2020, around seven in ten households in both Country A and Country B owned a car (70% and 72% respectively). The most striking change, however, occurred in Country C, where the figure surged to 60% — triple its level at the start of the period.</p>
+        <p style="color:var(--muted);direction:rtl;text-align:right;font-family:'IBM Plex Sans Arabic'">ليش هاي باند 9؟ مقدمة معاد صياغتها ✓ · Overview فيها الاتجاه العام + أكبر تغيّر ✓ · كل رقم مذكور ومقارَن ✓ · مفردات بيانات دقيقة: proportion, climbed, almost doubled, surged, respectively ✓ · تنويع بين أرقام ونِّسب وكسور (one in five / seven in ten) ✓ · 196 كلمة.</p>
+      </div>
+    </details>
+    <details><summary>مفردات البيانات الأساسية (احفظها بصيغها)</summary>
+      <div class="inside">
+        <ul class="tight structures">
+          <li><b>ارتفاع:</b> rose, increased, climbed, grew, surged (قفزة), peaked at (وصل ذروته)</li>
+          <li><b>انخفاض:</b> fell, declined, dropped, decreased, plummeted (هوى)</li>
+          <li><b>ثبات/تذبذب:</b> remained stable/steady, fluctuated, levelled off</li>
+          <li><b>سرعة التغيّر:</b> dramatically, steadily, gradually, slightly, sharply</li>
+          <li><b>مقارنة:</b> whereas, while, in contrast, compared with, higher than, double/twice as high as, respectively</li>
+          <li><b>أنواع الرسوم الأخرى:</b> Line graph (اتجاهات زمنية)، Pie chart (حصص من كل)، Table (قارن أعلى/أدنى)، Process diagram (اشرح المراحل بالمبني للمجهول: is heated, is then transferred)، Map (اشرح التغيّرات: was demolished, has been replaced by)</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <div class="sec-head" style="margin-top:26px"><h3 style="font-size:1.25rem">Task 2 — المقال (40 دقيقة · 250+ كلمة)</h3></div>
+  <div class="card">
+    <h3>أنواع الأسئلة الخمسة</h3>
+    <div class="tblwrap"><table>
+      <tr><th>النوع</th><th>صيغته المعتادة</th><th>شو لازم تعمل</th></tr>
+      <tr><td class="en">Opinion</td><td class="en">To what extent do you agree or disagree?</td><td>موقف واضح من أول سطر لآخر سطر</td></tr>
+      <tr><td class="en">Discussion</td><td class="en">Discuss both views and give your opinion</td><td>فقرة لكل وجهة + رأيك (بالمقدمة والخاتمة)</td></tr>
+      <tr><td class="en">Advantages / Disadvantages</td><td class="en">Do the advantages outweigh the disadvantages?</td><td>فقرة مزايا وفقرة عيوب + حكم نهائي إذا سُئلت</td></tr>
+      <tr><td class="en">Problem / Solution</td><td class="en">What are the causes? What can be done?</td><td>فقرة أسباب وفقرة حلول مترابطة</td></tr>
+      <tr><td class="en">Two-part question</td><td class="en">Why is this? Is it positive or negative?</td><td>جاوب السؤالين، فقرة لكل سؤال</td></tr>
+    </table></div>
+    <h3 style="margin-top:14px">بنية المقال باند 7+ — 4 فقرات</h3>
+    <ol class="tight">
+      <li><b>مقدمة:</b> إعادة صياغة + موقفك بجملة واضحة (Thesis).</li>
+      <li><b>فقرة رئيسية 1:</b> فكرة + شرح + مثال + نتيجة (PEER: Point, Explain, Example, Result).</li>
+      <li><b>فقرة رئيسية 2:</b> نفس البنية لفكرة ثانية.</li>
+      <li><b>خاتمة:</b> أعد موقفك وملخص الفكرتين بكلمات جديدة — بدون أي فكرة جديدة.</li>
+    </ol>
+    <details><summary>سؤال + نموذج مقال باند 9 كامل</summary>
+      <div class="inside">
+        <p class="en" style="font-weight:600">Some people believe that university education should be free for all students. To what extent do you agree or disagree?</p>
+        <div class="model" style="margin-top:10px">
+          <p>The question of whether higher education should be provided free of charge is a subject of ongoing public debate. While free university education would undoubtedly widen access, I believe that students should contribute towards the cost of their degrees, provided that financial support is available for those from poorer backgrounds.</p>
+          <p>There are strong arguments in favour of tuition-free education. The most obvious is equality of opportunity: when fees are high, talented young people from low-income families may be discouraged from applying to university, even if they have the academic ability to succeed. This represents a loss not only for the individuals concerned but also for society, which misses out on skilled doctors, engineers and teachers. Countries such as Germany, which abolished tuition fees in 2014, have seen applications from disadvantaged students rise significantly.</p>
+          <p>Nevertheless, making university completely free is not without problems. Higher education is expensive to provide, and if students pay nothing, the entire cost falls on taxpayers, many of whom have never attended university themselves. This can appear deeply unfair. Furthermore, when education is free, some students may take their studies less seriously, enrolling in courses with little commitment. A system in which students pay a proportion of the cost — supported by government loans that are only repaid once graduates earn above a certain salary — shares the burden more fairly and encourages students to value their education.</p>
+          <p>In conclusion, although free university education has clear attractions, I am of the opinion that a shared-cost model, combined with generous support for poorer students, is both fairer and more sustainable in the long term.</p>
+          <p style="color:var(--muted);direction:rtl;text-align:right;font-family:'IBM Plex Sans Arabic'">عدد الكلمات: 283 · موقف ثابت من المقدمة للخاتمة · كل فقرة فكرة وحدة متطورة بمثال · روابط متنوعة: The most obvious, Nevertheless, Furthermore, In conclusion · جمل معقدة وشرطية دقيقة · ولا خطأ تقريباً.</p>
+        </div>
+      </div>
+    </details>
+    <details><summary>مواضيع Task 2 الأكثر تكراراً — جهّز أفكاراً لكل واحد</summary>
+      <div class="inside"><ul class="tight">
+        <li><b>Education:</b> دراسة أونلاين مقابل حضورية، تعليم مجاني، تخصص مبكر، واجبات منزلية</li>
+        <li><b>Technology:</b> ذكاء اصطناعي والوظائف، سوشيال ميديا والأطفال، روبوتات</li>
+        <li><b>Environment:</b> مسؤولية أفراد ولا حكومات؟ ضرائب كربون، سيارات كهربا</li>
+        <li><b>Health:</b> وقاية مقابل علاج، سمنة وضرائب سكر، رياضة إجبارية بالمدارس</li>
+        <li><b>Work:</b> شغل من البيت، توازن حياة/شغل، رواتب المشاهير والرياضيين</li>
+        <li><b>Crime:</b> سجن ولا إعادة تأهيل؟ كاميرات مراقبة وخصوصية</li>
+        <li><b>Globalisation:</b> شركات عالمية، سياحة، اختفاء لغات وثقافات محلية</li>
+        <li><b>Family/Society:</b> كبار السن بدور رعاية ولا مع العيلة؟ تأخر الزواج والإنجاب</li>
+      </ul></div>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>✍️ مساحة تدريب — اكتب مقالك هنا</h3>
+    <p class="en" style="font-weight:600">In many countries, plastic containers have become more common than ever and are causing serious environmental problems. What are the causes of this phenomenon, and what solutions can you suggest?</p>
+    <div class="btnrow">
+      <button class="btn btn-amber" id="writeTimerBtn">⏱ مؤقّت Task 2 — ‏40:00</button>
+      <span class="score en" id="writeTimerOut">40:00</span>
+      <span>عدد الكلمات: <span class="wordcount en" id="wordCount">0</span> / 250 على الأقل</span>
+    </div>
+    <label class="flabel" for="essayBox">مقالك (بالإنجليزي):</label>
+    <textarea id="essayBox" rows="12" placeholder="Write your essay here... Introduction first: paraphrase + your position."></textarea>
+    <p style="font-weight:700;margin-top:12px">راجع نفسك بهالقائمة قبل ما تخلّص (معايير المصحح نفسها):</p>
+    <ul class="checklist">
+      <li>جاوبت عن جزئي السؤال كاملين وبموقف واضح وثابت؟</li>
+      <li>كل فقرة إلها فكرة رئيسية وحدة، مطوّرة بشرح ومثال؟</li>
+      <li>عدد الكلمات 250+ والمقدمة والخاتمة موجودتين؟</li>
+      <li>نوّعت الجمل: شرطية، مبني للمجهول، جملة وصفية (which/that)؟</li>
+      <li>روابط متنوعة بدون إفراط (مش كل جملة تبدأ بـ Moreover)؟</li>
+      <li>راجعت الإملاء واتفاق الفاعل والفعل وأدوات التعريف (a/the)؟</li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<!-- ================= SPEAKING ================= -->
+<div class="panel" id="p-speaking" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>Speaking — المحادثة</h2><span class="tag" style="background:var(--violet-soft);color:var(--violet)">11–14 دقيقة · 3 أجزاء · مع ممتحِن بشري</span></div>
+  <p class="lead">المحادثة بتنقاس على: <b>الطلاقة والترابط</b>، <b>المفردات</b>، <b>القواعد وتنوّعها</b>، <b>النطق</b>. أهم حقيقة: الممتحِن ما بيقيس «صحّة آرائك» — بيقيس لغتك. الجواب القصير الصح بيخسر قدام الجواب الأطول اللي فيه خطأ بسيط. <b>وسّع كل إجابة.</b></p>
+
+  <div class="grid3">
+    <div class="card"><h3>Part 1 — تعارف (4–5 د)</h3><p>أسئلة عنك: شغل/دراسة، مدينتك، هوايات، أكل، سفر. إجابة مثالية: 2–3 جمل (جواب + سبب + تفصيل). لا تحفظ خطابات — الممتحِن بيكشف الحفظ فوراً وبيغيّر السؤال.</p></div>
+    <div class="card"><h3>Part 2 — حديث فردي (3–4 د)</h3><p>بطاقة موضوع (Cue Card): دقيقة تحضير وتدوين ملاحظات، بعدين كلام 1–2 دقيقة متواصل. هاي فرصتك الذهبية: الممتحِن ما بيقاطعك.</p></div>
+    <div class="card"><h3>Part 3 — نقاش (4–5 د)</h3><p>أسئلة مجردة عن نفس موضوع Part 2: المجتمع، المستقبل، الحكومات. جاوب بـ: رأي + سبب + مثال + مقارنة/نتيجة. هون بينفصل باند 6 عن 7.</p></div>
+  </div>
+
+  <div class="card">
+    <h3>نموذج Part 1 — الفرق بين باند 6 وباند 7.5</h3>
+    <p class="en" style="font-weight:600">Q: Do you enjoy cooking?</p>
+    <p><span class="tag" style="background:var(--red-soft);color:var(--red)">Band 6</span></p>
+    <p class="en">"Yes, I like cooking. I cook every day. My favourite food is pasta."</p>
+    <p style="margin-top:8px"><span class="tag" style="background:var(--green-soft);color:var(--green)">Band 7.5</span></p>
+    <p class="en">"Actually, I've got really into cooking over the last couple of years. I find it quite therapeutic after a long day at work, and I love experimenting with dishes from different cuisines — last weekend, for instance, I tried making a Thai green curry from scratch. That said, I rarely have time to cook properly during the week, so I tend to rely on simple meals then."</p>
+    <div class="btnrow"><button class="speak-btn" data-say="Actually, I've got really into cooking over the last couple of years. I find it quite therapeutic after a long day at work, and I love experimenting with dishes from different cuisines. Last weekend, for instance, I tried making a Thai green curry from scratch. That said, I rarely have time to cook properly during the week, so I tend to rely on simple meals then.">🔊 اسمع النموذج</button></div>
+    <p class="small">الفرق: عبارات طبيعية (got into, therapeutic, from scratch, that said)، زمن مركّب (I've got into)، تباين وربط، وطول مناسب — بدون ولا كلمة «صعبة» مصطنعة.</p>
+  </div>
+
+  <div class="cuecard">
+    <h3>🎤 تدريب Part 2 — بطاقة اليوم</h3>
+    <p class="en" style="font-weight:700;font-size:1.08rem">Describe a skill you would like to learn.</p>
+    <p class="en">You should say:</p>
+    <ul>
+      <li>what the skill is</li>
+      <li>why you want to learn it</li>
+      <li>how you would learn it</li>
+      <li>and explain why this skill would be useful to you.</li>
+    </ul>
+    <div class="timer-big" id="speakTimer">01:00</div>
+    <div class="progressbar" aria-hidden="true"><i id="speakBar"></i></div>
+    <div class="btnrow" style="justify-content:center">
+      <button class="btn btn-violet btn-amber" id="prepBtn">⏱ دقيقة التحضير</button>
+      <button class="btn btn-primary" id="talkBtn">🎙 ابدأ الكلام — دقيقتين</button>
+      <button class="btn btn-ghost" id="speakReset">تصفير</button>
+    </div>
+    <p class="small" style="text-align:center">سجّل صوتك بموبايلك وانت بتحكي، واسمعه بعدها: وين وقّفت؟ وين كررت كلمات؟ هاي المراجعة أسرع طريقة ترفع الطلاقة.</p>
+    <details><summary>نموذج إجابة كاملة عن هاي البطاقة (باند 8)</summary>
+      <div class="inside">
+        <p class="en">"A skill I've always wanted to pick up is playing the piano. I grew up listening to my grandfather play at family gatherings, and I suppose that's where the interest comes from. These days I mostly listen to music on my phone, but there's something special about being able to produce it yourself rather than just consume it.</p>
+        <p class="en">If I were to learn it seriously, I'd probably start with a proper teacher rather than relying on apps, because I think bad habits are hard to correct later. I'd aim to practise for about thirty minutes a day — realistically, in the evenings after work — and maybe join a small community group so that I stay motivated.</p>
+        <p class="en">As for why it would be useful, well, on a personal level it would be a wonderful way to switch off from screens and unwind. But beyond that, research suggests that learning an instrument improves memory and concentration, which would help in my studies too. And who knows — one day I might be the one playing at family gatherings, just like my grandfather did."</p>
+        <div class="btnrow"><button class="speak-btn" data-say="A skill I have always wanted to pick up is playing the piano. I grew up listening to my grandfather play at family gatherings, and I suppose that is where the interest comes from. These days I mostly listen to music on my phone, but there is something special about being able to produce it yourself rather than just consume it. If I were to learn it seriously, I would probably start with a proper teacher rather than relying on apps, because I think bad habits are hard to correct later.">🔊 اسمع بداية النموذج</button></div>
+      </div>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>بنك أسئلة Part 1 — تدرّب عليها كلها بصوت عالي</h3>
+    <div class="grid2">
+      <ul class="tight en" style="text-align:left">
+        <li>Do you work or are you a student?</li>
+        <li>Why did you choose this subject / job?</li>
+        <li>Describe your hometown. What do you like about it?</li>
+        <li>How do you usually spend your weekends?</li>
+        <li>Do you prefer mornings or evenings? Why?</li>
+        <li>How often do you use social media?</li>
+        <li>Do you enjoy travelling? Where would you like to go?</li>
+        <li>What kind of music do you listen to?</li>
+      </ul>
+      <ul class="tight en" style="text-align:left">
+        <li>Do you like reading books or watching films more?</li>
+        <li>How important is exercise in your daily routine?</li>
+        <li>Do you prefer hot or cold weather?</li>
+        <li>How do you get to work / university?</li>
+        <li>Do you enjoy shopping? Where do you usually shop?</li>
+        <li>What was your favourite subject at school?</li>
+        <li>Do you like spending time alone or with friends?</li>
+        <li>Are you good at learning languages?</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>بنك أسئلة Part 3 — النقاش المجرد</h3>
+    <ul class="tight en" style="text-align:left">
+      <li>How has technology changed the way people learn new skills?</li>
+      <li>Should governments provide free education and training for adults? Why / why not?</li>
+      <li>Do you think practical skills are valued enough in your country's education system?</li>
+      <li>What skills do you think will be most important in the future?</li>
+      <li>Is it better to specialise in one skill or to have a wide range of skills?</li>
+      <li>How can employers encourage their staff to keep learning?</li>
+    </ul>
+    <p style="margin-top:8px"><b>عبارات بترفع باند Part 3:</b></p>
+    <ul class="tight structures">
+      <li>"It depends to a large extent on…" / "There are two sides to this…"</li>
+      <li>"From a societal point of view…" / "In the long run…"</li>
+      <li>"A prime example of this is…" / "This is largely due to the fact that…"</li>
+      <li>"Having said that…" / "On balance, I'd argue that…"</li>
+    </ul>
+  </div>
+
+  <div class="tip bad"><b>أخطاء محادثة شائعة:</b> إجابات كلمة وحدة · الحفظ الحرفي · تصحيح نفسك بكل جملة (بيقطع الطلاقة) · التوقف الطويل بدل عبارات التعبئة الطبيعية (Well… / Let me think… / That's an interesting question…) · الكلام أسرع من قدرتك على الدقة — السرعة المتوسطة الواضحة بتجيب أعلى من السرعة الخاطئة.</div>
+</section>
+</div>
+
+<!-- ================= VOCAB & GRAMMAR ================= -->
+<div class="panel" id="p-vocab" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>المفردات الأكاديمية — 72 كلمة</h2><span class="tag" style="background:var(--amber-soft);color:var(--amber)">اضغط البطاقة للمعنى والمثال</span></div>
+  <p class="lead">هاي الكلمات من قائمة المفردات الأكاديمية (AWL) — بتتكرر بنصوص القراءة وبتلمع بمقالك وكلامك. اضغط البطاقة لقلبها، وزر الصوت لنطق الكلمة. صفِّ حسب الموضوع:</p>
+  <div class="chips" id="vocabFilters">
+    <button class="chip" data-filter="all" aria-pressed="true">الكل (72)</button>
+    <button class="chip" data-filter="education" aria-pressed="false">تعليم</button>
+    <button class="chip" data-filter="environment" aria-pressed="false">بيئة</button>
+    <button class="chip" data-filter="technology" aria-pressed="false">تكنولوجيا</button>
+    <button class="chip" data-filter="health" aria-pressed="false">صحة</button>
+    <button class="chip" data-filter="society" aria-pressed="false">مجتمع وشغل</button>
+    <button class="chip" data-filter="academic" aria-pressed="false">أكاديمية عامة</button>
+  </div>
+  <div class="flashgrid" id="vocabGrid"></div>
+  <div class="tip good"><b>طريقة الحفظ الصح:</b> لا تحفظ كلمة لحالها — احفظها بجملة من عندك عن حياتك. 10 كلمات باليوم بجمل شخصية أثبت من 50 كلمة بلا سياق. وكل كلمة هون إلها مثال جاهز كنقطة بداية.</div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>اختبار مفردات سريع</h2></div>
+  <div id="quiz-vocab"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-vocab">صحّح إجاباتي</button><span class="score" id="score-quiz-vocab" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>قواعد الباند العالي — اللي بيميز 6 عن 7.5</h2></div>
+  <div class="grid2">
+    <div class="card"><h3>1) الجمل الشرطية Conditionals</h3>
+      <ul class="tight structures">
+        <li><b>Zero:</b> If you heat ice, it melts. (حقائق)</li>
+        <li><b>First:</b> If governments invest in transport, congestion will fall. (مستقبل محتمل)</li>
+        <li><b>Second:</b> If education were free, more people would attend university. (افتراضي — ذهب بالمقالات)</li>
+        <li><b>Third:</b> If the policy had been introduced earlier, the crisis would have been avoided. (ماضٍ متخيَّل)</li>
+        <li><b>Mixed:</b> If the city had built the metro, traffic would be better today.</li>
+      </ul></div>
+    <div class="card"><h3>2) المبني للمجهول Passive</h3>
+      <ul class="tight structures">
+        <li>The bridge <b>was completed</b> in 1998.</li>
+        <li>It <b>is widely believed</b> that exercise improves mood.</li>
+        <li>The samples <b>are being analysed</b> at the moment.</li>
+      </ul><p>أساسي بوصف العمليات (Process) والخرائط وبالأسلوب الأكاديمي المحايد.</p></div>
+    <div class="card"><h3>3) الجمل الوصفية Relative Clauses</h3>
+      <ul class="tight structures">
+        <li>Students <b>who live near a park</b> tend to exercise more.</li>
+        <li>The policy, <b>which was introduced in 2010</b>, has reduced emissions.</li>
+        <li>This is the reason <b>why</b> many people object.</li>
+      </ul></div>
+    <div class="card"><h3>4) تراكيب المقارنة والسببية</h3>
+      <ul class="tight structures">
+        <li><b>The more</b> people drive, <b>the worse</b> air quality becomes.</li>
+        <li><b>Due to / Owing to</b> + noun · <b>As a result / Consequently</b></li>
+        <li><b>Not only</b> does it save money, <b>but it also</b> cuts pollution.</li>
+        <li><b>Despite / In spite of</b> + -ing/noun (مش جملة كاملة!)</li>
+      </ul></div>
+  </div>
+  <div class="card">
+    <h3>أخطاء العرب المتكررة بـIELTS — ركّز عليها</h3>
+    <ul class="tight">
+      <li><b>أدوات التعريف:</b> <span class="en">"The pollution is a big problem"</span> ❌ ← <span class="en">"Pollution is a big problem"</span> ✓ (الأسماء العامة المجردة بدون the)</li>
+      <li><b>اتفاق الفاعل:</b> <span class="en">"The number of students increase"</span> ❌ ← <span class="en">"increases"</span> ✓</li>
+      <li><b>حروف الجر:</b> <span class="en">depend on · interested in · good at · result in · lead to</span> — احفظ الفعل مع حرفه كوحدة وحدة.</li>
+      <li><b>الترجمة الحرفية:</b> «من وجهة نظري» = <span class="en">From my point of view / In my view</span> — مش <span class="en">From my opinion side</span>.</li>
+      <li><b>الأفعال غير المعدودة:</b> <span class="en">information / advice / research / knowledge</span> — ما إلها جمع: <span class="en">informations</span> ❌</li>
+    </ul>
+  </div>
+  <div id="quiz-grammar"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-grammar">صحّح إجاباتي</button><span class="score" id="score-quiz-grammar" aria-live="polite"></span></div>
+</section>
+</div>
+
+<!-- ================= MOCK ================= -->
+<div class="panel" id="p-mock" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>الاختبار التجريبي الشامل</h2><span class="tag" style="background:var(--red-soft);color:var(--red)">20 سؤال · 15 دقيقة</span></div>
+  <p class="lead">20 سؤال مخلوط من المهارات: مفردات وقواعد وقراءة سريعة وفهم. ابدأ المؤقّت وجوّب بدون توقف — النتيجة بتعطيك تقدير باند تقريبي ومؤشر وين تشتغل أكثر. اعمله بيوم 1 من الخطة وبعدين كل أسبوع وقارن.</p>
+  <div class="card">
+    <div class="timer-big" id="mockTimer">15:00</div>
+    <div class="btnrow" style="justify-content:center">
+      <button class="btn btn-amber" id="mockStart">⏱ ابدأ الاختبار</button>
+      <button class="btn btn-ghost" id="mockReset">إعادة</button>
+    </div>
+  </div>
+  <div id="quiz-mock"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-mock">إنهاء وتصحيح</button><span class="score" id="score-quiz-mock" aria-live="polite"></span></div>
+  <div class="card hidden" id="mockVerdict"></div>
+  <div class="tip warn"><b>تنبيه صدق:</b> هاد اختبار تشخيصي قصير من إعداد الموقع لقياس تقدمك هنا — مش امتحان IELTS رسمي ولا بديل عن نماذج Cambridge الرسمية (كتب Cambridge IELTS 10–19 هي الذهب للتدريب الكامل قبل الامتحان الحقيقي).</div>
+</section>
+</div>
+
+<footer>
+  <p>IELTS مكثّف — ادرس بذكاء: تقنية الامتحان أولاً، وتدريب مقاس كل يوم. بالتوفيق بالباند اللي بدك ياه 🎓</p>
+</footer>
+</div>
+
+<script>
+"use strict";
+/* ---------- Tabs ---------- */
+var tabs=document.querySelectorAll(".tab");
+tabs.forEach(function(t){t.addEventListener("click",function(){
+  tabs.forEach(function(x){x.setAttribute("aria-selected","false")});
+  t.setAttribute("aria-selected","true");
+  document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("active")});
+  document.getElementById(t.getAttribute("data-panel")).classList.add("active");
+  window.scrollTo({top:0,behavior:"smooth"});
+});});
+
+/* ---------- Speech ---------- */
+function say(text,rate){
+  try{
+    window.speechSynthesis.cancel();
+    var u=new SpeechSynthesisUtterance(text);
+    u.lang="en-GB"; u.rate=rate||0.95;
+    var vs=window.speechSynthesis.getVoices();
+    for(var i=0;i<vs.length;i++){if(vs[i].lang&&vs[i].lang.indexOf("en")===0){u.voice=vs[i];break;}}
+    window.speechSynthesis.speak(u);
+  }catch(e){}
+}
+if(window.speechSynthesis){window.speechSynthesis.getVoices();}
+document.querySelectorAll("[data-say]").forEach(function(b){b.addEventListener("click",function(){say(b.getAttribute("data-say"),0.92);});});
+function stopSay(){try{window.speechSynthesis.cancel();}catch(e){}}
+
+var script1="Good morning, Riverside Sports Centre. How can I help you? ... Hi, I'd like to join the swimming course for beginners, please. ... Of course. Can I take your name? ... It's Layla Haddad. That's H, A, D, D, A, D. ... Thank you. The beginners' course runs on Tuesday and Thursday evenings at 6:30. There's also a Saturday morning group at 9:00, but that one is full now. ... Tuesday and Thursday is fine. How much is it? ... It's 45 pounds per month, but students get a discount. It's 36 pounds for students. ... Great, I am a student. What do I need to bring? ... Just your swimsuit, a towel, and a swimming cap. We provide the goggles. And please arrive 15 minutes before the first class for registration. ... When does the course start? ... The next course starts on the 14th of March. Shall I book you in? ... Yes please.";
+var script2="Good afternoon. Today's lecture is about sleep and memory. For many years, scientists believed that sleep was simply a period of rest for the brain. However, recent research shows that sleep plays an active role in learning. While we sleep, the brain processes information from the day and moves it from short-term memory into long-term memory. This process is called consolidation. Studies show that students who sleep for eight hours after studying remember up to 40 percent more than students who stay awake all night. Interestingly, it is not only the length of sleep that matters, but also its quality. Deep sleep, which usually occurs in the first half of the night, is especially important for remembering facts, such as vocabulary and dates. So, what can students do to improve their sleep? First, avoid screens for at least one hour before bed, because the light from phones reduces the production of melatonin, the hormone that makes us feel sleepy. Second, keep a regular sleep schedule, even at weekends. Finally, avoid drinking coffee after midday, as caffeine can stay in the body for up to eight hours.";
+document.getElementById("listenPlay1").addEventListener("click",function(){say(script1,0.92);});
+document.getElementById("listenPlay2").addEventListener("click",function(){say(script2,0.95);});
+document.getElementById("listenStop").addEventListener("click",stopSay);
+document.getElementById("listenStop2").addEventListener("click",stopSay);
+
+/* ---------- Band calculator ---------- */
+var Lband=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4],[6,3.5],[0,3]];
+var Rband=[[39,9],[37,8.5],[35,8],[33,7.5],[30,7],[27,6.5],[23,6],[19,5.5],[15,5],[13,4.5],[10,4],[8,3.5],[0,3]];
+function toBand(score,table){for(var i=0;i<table.length;i++){if(score>=table[i][0])return table[i][1];}return 3;}
+document.getElementById("calcBtn").addEventListener("click",function(){
+  var l=Math.max(0,Math.min(40,parseInt(document.getElementById("calcL").value||"0",10)));
+  var r=Math.max(0,Math.min(40,parseInt(document.getElementById("calcR").value||"0",10)));
+  var lb=toBand(l,Lband), rb=toBand(r,Rband);
+  document.getElementById("calcOut").textContent="Listening ≈ Band "+lb.toFixed(1)+" · Reading ≈ Band "+rb.toFixed(1);
+});
+
+/* ---------- Quiz engine ---------- */
+var QUIZZES={
+"quiz-listen1":[
+ {q:"What is the caller's surname?",o:["Haddad","Hadad","Haddard"],a:0,e:"الاسم اتهجّى حرف حرف: H-A-D-D-A-D — التهجئة بالاستماع بتنسمع مرة وحدة، اكتب فوراً."},
+ {q:"The beginners' course runs on…",o:["Saturday mornings only","Tuesday and Thursday evenings","Monday and Wednesday evenings"],a:1,e:"مجموعة السبت 9:00 كانت ممتلئة — الفخ: ذكر خيارين وبس واحد متاح."},
+ {q:"What time do the evening classes start?",o:["6:00","6:30","9:00"],a:1,e:"الساعة 6:30 مساءً. الـ9:00 هي موعد مجموعة السبت الممتلئة."},
+ {q:"How much does the caller pay per month?",o:["£45","£30","£36"],a:2,e:"السعر الكامل 45، وخصم الطلاب بيخليه 36 — والمتحدثة طالبة. فخ التعديل الذاتي كلاسيكي بـSection 1."},
+ {q:"The course starts on…",o:["14th March","15th March","4th March"],a:0,e:"الـ15 دقيقة المذكورة هي الحضور المبكر للتسجيل، مش التاريخ. التاريخ 14 March."}
+],
+"quiz-listen2":[
+ {q:"The process of moving information into long-term memory is called…",o:["concentration","consolidation","relaxation"],a:1,e:"الكلمة المفتاحية بالمحاضرة: consolidation — مصطلحات المحاضرة الأكاديمية غالباً بتكون إجابات Section 4."},
+ {q:"Students who slept eight hours remembered up to … more.",o:["14%","80%","40%"],a:2,e:"40% — فرّق بين 40 و14، هاد فخ الأرقام المتشابهة الصوت."},
+ {q:"Deep sleep is especially important for remembering…",o:["facts such as vocabulary and dates","physical skills","dreams"],a:0,e:"النوم العميق (أول نصف الليل) للمعلومات والحقائق والمفردات والتواريخ."},
+ {q:"You should avoid screens for at least … before bed.",o:["30 minutes","one hour","three hours"],a:1,e:"ساعة على الأقل، لأن ضوء الشاشات بيقلل الميلاتونين."},
+ {q:"Caffeine can stay in the body for up to…",o:["two hours","eight hours","twelve hours"],a:1,e:"٨ ساعات — عشان هيك النصيحة: لا قهوة بعد الظهر."}
+],
+"quiz-reading":[
+ {q:"Paragraph B is mainly about…",o:["how trees can lower urban temperatures","the history of city planning","why asphalt is used for roads"],a:0,e:"الفكرة الرئيسية: أثر الأشجار بتبريد المدن (shade + evaporation). الأسفلت تفصيلة داعمة مش الفكرة."},
+ {q:"Paragraph D raises the problem that greening projects may…",o:["damage wildlife corridors","fail to attract residents","raise rents and push out long-term tenants"],a:2,e:"هاي ظاهرة green gentrification — مثال برشلونة: إيجارات +20%."},
+ {q:"TRUE / FALSE / NOT GIVEN: Twentieth-century planners considered green spaces essential.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص بيقول صراحة إنها كانت تُعامل كـluxury مش necessity، عكس الجملة."},
+ {q:"TRUE / FALSE / NOT GIVEN: A 10% increase in tree cover could reduce surface temperatures by up to 4°C.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — دراسة مانشستر بالفقرة B بنفس الأرقام."},
+ {q:"TRUE / FALSE / NOT GIVEN: In the Exeter study, wealthier residents benefited more than poorer ones.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص: الفائدة كانت متشابهة بين الأغنياء والفقراء (not explained by income)."},
+ {q:"TRUE / FALSE / NOT GIVEN: The Exeter researchers collected data over an 18-year period.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — أكثر من 10,000 شخص على مدى 18 سنة."},
+ {q:"TRUE / FALSE / NOT GIVEN: The author has visited Barcelona's new parks.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — برشلونة انذكرت كمثال إيجارات، بس زيارة الكاتب ما انذكرت أبداً. لا تستنتج."},
+ {q:"TRUE / FALSE / NOT GIVEN: Native plants need more water than other species.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص بيقول إنها بتحتاج ماء أقل (require less water)."},
+ {q:"According to Paragraph C, people who live near parks have lower obesity rates mainly because they…",o:["eat less fast food","are more likely to exercise regularly","drive less"],a:1,e:"لأنهم أميل للمشي والجري وركوب الدراجة بانتظام."},
+ {q:"According to Paragraph E, successful greening projects…",o:["focus only on planting native species","exclude local residents from design","involve residents, connect green corridors, and use native species"],a:2,e:"الثلاث ميزات مذكورة مع بعض بالفقرة الأخيرة."}
+],
+"quiz-vocab":[
+ {q:"Choose the closest meaning: SIGNIFICANT",o:["unimportant","important / large","temporary"],a:1,e:"significant = مهم / كبير الحجم: a significant increase."},
+ {q:"Choose the closest meaning: CONSEQUENCE",o:["a result of something","a beginning","a question"],a:0,e:"consequence = نتيجة/عاقبة: as a consequence of…"},
+ {q:"Choose the closest meaning: CONTRIBUTE",o:["to take away","to give or help to cause","to refuse"],a:1,e:"contribute to = يساهم في: Smoking contributes to disease."},
+ {q:"Choose the closest meaning: ESSENTIAL",o:["optional","pleasant","absolutely necessary"],a:2,e:"essential = ضروري جداً: Water is essential for life."},
+ {q:"Choose the closest meaning: APPROACH (noun)",o:["a method or way of doing something","a journey","a building"],a:0,e:"approach = منهج/طريقة: a new approach to teaching."},
+ {q:"Choose the closest meaning: APPROXIMATELY",o:["exactly","roughly / about","never"],a:1,e:"approximately = تقريباً: approximately 40%."},
+ {q:"Choose the closest meaning: FACTOR",o:["a fact that is false","something that influences a result","a factory worker"],a:1,e:"factor = عامل مؤثر: a key factor in success."},
+ {q:"Choose the closest meaning: OCCUR",o:["to happen","to prevent","to describe"],a:0,e:"occur = يحدث: Accidents occur more often at night."}
+],
+"quiz-grammar":[
+ {q:"If university education ___ free, more people would apply.",o:["is","were","will be"],a:1,e:"Second conditional: If + past (were لكل الضمائر) + would."},
+ {q:"The bridge ___ in 1998.",o:["built","was built","has build"],a:1,e:"مبني للمجهول بالماضي: was/were + التصريف الثالث."},
+ {q:"Despite ___ very tired, she finished the essay.",o:["being","was","she was"],a:0,e:"بعد Despite بيجي اسم أو -ing، أبداً مش جملة كاملة."},
+ {q:"The number of students ___ every year.",o:["increase","increases","are increasing (as a permanent fact)"],a:1,e:"الفاعل الحقيقي number (مفرد) — الفعل increases. فخ امتحاني مشهور."},
+ {q:"She is very interested ___ environmental issues.",o:["on","about","in"],a:2,e:"interested in — الفعل وحرفه وحدة وحدة بتنحفظ."},
+ {q:"If I had revised more, I ___ the exam.",o:["would pass","would have passed","will pass"],a:1,e:"Third conditional: If + had + p.p ← would have + p.p."},
+ {q:"Which sentence is CORRECT?",o:["The informations were useful.","The information was useful.","An information was useful."],a:1,e:"information اسم غير معدود: بدون جمع وبدون an."},
+ {q:"___ does it save time, but it also reduces costs.",o:["Not only","Both","Either"],a:0,e:"بنية باند عالي: Not only + فعل مساعد مقلوب… but also. لاحظ تقديم does."}
+],
+"quiz-mock":[
+ {q:"'Inevitable' means…",o:["certain to happen","easy to avoid","very expensive"],a:0,e:"inevitable = حتمي: Change is inevitable."},
+ {q:"Choose the correct passive sentence:",o:["The survey conducted in 2021.","The survey was conducted in 2021.","The survey has conduct in 2021."],a:1,e:"was + conducted (التصريف الثالث)."},
+ {q:"If it rains tomorrow, we ___ at home.",o:["would stay","will stay","stayed"],a:1,e:"First conditional: If + present ← will."},
+ {q:"A synonym of 'approximately' is…",o:["exactly","roughly","rarely"],a:1,e:"approximately ≈ roughly ≈ about."},
+ {q:"Choose the correct sentence:",o:["Pollution are a big problem.","The pollution is big problem.","Pollution is a major problem."],a:2,e:"Pollution غير معدود وعام: بدون the، والفعل مفرد."},
+ {q:"Complete: '___ the bad weather, the event was a success.'",o:["Despite","Although","However"],a:0,e:"Despite + اسم. Although بدها جملة كاملة، However رابط بين جمل."},
+ {q:"Choose the correct sentence:",o:["The number of cars are rising.","The number of cars is rising.","A number of cars is rising fastly."],a:1,e:"The number… is — الفاعل number مفرد."},
+ {q:"The best paraphrase of 'Car ownership increased' is…",o:["Cars were bought by owners.","More households owned cars.","Cars became more expensive."],a:1,e:"إعادة الصياغة بتحافظ على المعنى بألفاظ وبنية مختلفة — مهارة Task 1 وReading."},
+ {q:"Which word signals CONTRAST?",o:["Furthermore","However","Therefore"],a:1,e:"However = تباين. Furthermore = إضافة. Therefore = نتيجة."},
+ {q:"'Lead to' means…",o:["to follow","to cause","to prevent"],a:1,e:"lead to = يؤدي إلى: Stress can lead to illness."},
+ {q:"Skimming a text means…",o:["reading every word carefully","translating the text","reading quickly for the main ideas"],a:2,e:"Skimming للفكرة العامة، Scanning للبحث عن معلومة محددة."},
+ {q:"In True/False/Not Given, 'Not Given' means…",o:["the statement is wrong","the information is not in the text","the statement is partly true"],a:1,e:"مش موجود بالنص — لا تستعمل معرفتك العامة."},
+ {q:"IELTS Writing Task 2 must be at least…",o:["150 words","250 words","400 words"],a:1,e:"Task 2: ‏250 كلمة على الأقل. Task 1: ‏150."},
+ {q:"In Speaking Part 2, you should speak for…",o:["30 seconds","3–4 minutes","1–2 minutes"],a:2,e:"دقيقة تحضير + كلام 1–2 دقيقة."},
+ {q:"IELTS Listening has ___ sections.",o:["3","4","5"],a:1,e:"٤ أقسام بتتصاعد صعوبتها."},
+ {q:"Choose the correct sentence:",o:["If I were you, I would practise daily.","If I was you, I will practise daily.","If I am you, I would practise daily."],a:0,e:"Second conditional للنصيحة الافتراضية: If I were you…"},
+ {q:"'Surge' means…",o:["to fall slowly","to stay the same","to rise suddenly and strongly"],a:2,e:"surge = يقفز بقوة: Prices surged. مثالية لوصف الرسوم البيانية."},
+ {q:"Choose the correct sentence:",o:["She suggested that he practises more.","She suggested that he practise more.","She suggested him to practise more."],a:1,e:"بعد suggest that بيجي الفعل بمصدره (subjunctive): he practise. وsuggest ما بتاخد object + to."},
+ {q:"The Overview in Writing Task 1 is…",o:["a summary of the main trends without details","a copy of the question","your personal opinion"],a:0,e:"الـOverview إجباري لباند عالي، وبدون أرقام تفصيلية."},
+ {q:"Which noun is UNCOUNTABLE?",o:["suggestion","advice","idea"],a:1,e:"advice غير معدود: some advice / a piece of advice."}
+]
+};
+function renderQuiz(id){
+  var box=document.getElementById(id); if(!box)return;
+  var qs=QUIZZES[id]; var html="";
+  qs.forEach(function(item,qi){
+    html+='<div class="qbox"><p class="q"><span class="en">'+(qi+1)+'.</span> <span class="en">'+item.q+'</span></p><div class="opts">';
+    item.o.forEach(function(opt,oi){
+      html+='<label class="opt"><input type="radio" name="'+id+'-'+qi+'" value="'+oi+'"><span class="en">'+opt+'</span></label>';
+    });
+    html+='</div><div class="explain" id="ex-'+id+'-'+qi+'"></div></div>';
+  });
+  box.innerHTML=html;
+}
+Object.keys(QUIZZES).forEach(renderQuiz);
+document.querySelectorAll("[data-check]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var id=btn.getAttribute("data-check"); var qs=QUIZZES[id]; var score=0;
+    qs.forEach(function(item,qi){
+      var sel=document.querySelector('input[name="'+id+'-'+qi+'"]:checked');
+      var opts=document.querySelectorAll('input[name="'+id+'-'+qi+'"]');
+      opts.forEach(function(inp){
+        var lab=inp.closest(".opt"); lab.classList.remove("correct","wrong");
+        if(parseInt(inp.value,10)===item.a)lab.classList.add("correct");
+        else if(sel&&inp===sel)lab.classList.add("wrong");
+      });
+      var ex=document.getElementById("ex-"+id+"-"+qi);
+      ex.textContent=(sel&&parseInt(sel.value,10)===item.a?"✓ صح. ":"✗ الصح: "+item.o[item.a]+". ")+item.e;
+      ex.classList.add("show");
+      if(sel&&parseInt(sel.value,10)===item.a)score++;
+    });
+    document.getElementById("score-"+id).textContent="نتيجتك: "+score+" / "+qs.length;
+    if(id==="quiz-mock"){
+      var v=document.getElementById("mockVerdict"); v.classList.remove("hidden");
+      var msg;
+      if(score>=18)msg="ممتاز — تقدير تقريبي: مستوى باند 7+. ركّز على المحاكاة الكاملة والسرعة.";
+      else if(score>=15)msg="قوي — تقدير تقريبي: حول باند 6.5. ادفع بالمفردات والجمل المعقدة بالكتابة.";
+      else if(score>=12)msg="أساس جيد — تقدير تقريبي: حول باند 6. اشتغل على القواعد الأساسية وأنواع أسئلة القراءة.";
+      else if(score>=9)msg="تقدير تقريبي: حول باند 5.5. التزم بالمرحلة 1 و2 من الخطة قبل أي امتحان تجريبي جديد.";
+      else msg="بداية الطريق — تقدير تقريبي: تحت 5.5. لا تستعجل الامتحان: ابنِ مفردات وقواعد أولاً (قسم المفردات + مرحلة 1).";
+      v.innerHTML="<h3>تشخيصك</h3><p>"+msg+"</p><p class='small'>تقدير تشخيصي من 20 سؤالاً فقط — الباند الحقيقي بينقاس بامتحان كامل بأقسامه الأربعة.</p>";
+    }
+    btn.scrollIntoView({behavior:"smooth",block:"nearest"});
+  });
+});
+
+/* ---------- Reading vocab chips ---------- */
+var readWords=["phenomenon","significant","proportion","reverse","invest","evidence","counteract","evaporation","considerable","residents","consequence","prioritise","corridor","neglected"];
+var rw=document.getElementById("readWords");
+readWords.forEach(function(w){
+  var b=document.createElement("button"); b.className="chip en"; b.textContent="🔊 "+w;
+  b.addEventListener("click",function(){say(w,0.85);});
+  rw.appendChild(b);
+});
+
+/* ---------- Vocab flashcards ---------- */
+var VOCAB=[
+["curriculum","noun","المنهاج الدراسي","The school curriculum now includes coding.","education"],
+["lecture","noun","محاضرة جامعية","Over 200 students attended the lecture.","education"],
+["assignment","noun","واجب / مهمة دراسية","The assignment is due on Friday.","education"],
+["scholarship","noun","منحة دراسية","She won a scholarship to study in Canada.","education"],
+["literacy","noun","القدرة على القراءة والكتابة","Adult literacy rates have improved steadily.","education"],
+["tuition","noun","رسوم دراسية","Many students work part-time to pay their tuition fees.","education"],
+["seminar","noun","ندوة / حلقة نقاش","We discussed the article in a small seminar group.","education"],
+["qualification","noun","مؤهّل رسمي","A teaching qualification is required for this job.","education"],
+["graduate","noun/verb","خريج / يتخرج","Most graduates find work within six months.","education"],
+["compulsory","adjective","إلزامي","Education is compulsory until the age of 16.","education"],
+["primary","adjective","ابتدائي / أساسي","Primary school children need plenty of play.","education"],
+["secondary","adjective","ثانوي / من الدرجة الثانية","Secondary education lasts five years.","education"],
+["emission","noun","انبعاث (غازات)","Carbon emissions must fall by 2030.","environment"],
+["renewable","adjective","متجدد","Solar power is a renewable source of energy.","environment"],
+["fossil fuels","noun","الوقود الأحفوري","Burning fossil fuels releases greenhouse gases.","environment"],
+["extinction","noun","انقراض","Many species are threatened with extinction.","environment"],
+["habitat","noun","الموطن الطبيعي","The forest is a habitat for rare birds.","environment"],
+["conservation","noun","حماية البيئة / الحفاظ","Wildlife conservation needs public funding.","environment"],
+["sustainable","adjective","مستدام","We need sustainable farming methods.","environment"],
+["deforestation","noun","إزالة الغابات","Deforestation destroys animal habitats.","environment"],
+["drought","noun","جفاف","The drought lasted for three years.","environment"],
+["carbon","noun","كربون","Trees absorb carbon from the atmosphere.","environment"],
+["climate","noun","مناخ","The climate is becoming warmer and drier.","environment"],
+["pollution","noun","تلوث","Air pollution is a serious problem in big cities.","environment"],
+["innovation","noun","ابتكار","Innovation drives economic growth.","technology"],
+["automation","noun","أتمتة / تشغيل آلي","Automation has replaced many factory jobs.","technology"],
+["device","noun","جهاز","Mobile devices have changed how we read.","technology"],
+["software","noun","برمجيات","The software is updated automatically.","technology"],
+["data","noun","بيانات","The data shows a clear trend.","technology"],
+["network","noun","شبكة","A network of sensors monitors traffic.","technology"],
+["digital","adjective","رقمي","Digital books are cheaper to produce.","technology"],
+["invention","noun","اختراع","The invention of printing changed education.","technology"],
+["breakthrough","noun","إنجاز / اختراق علمي","Scientists made a breakthrough in cancer research.","technology"],
+["efficient","adjective","فعّال / كفؤ","Modern engines are far more efficient.","technology"],
+["algorithm","noun","خوارزمية","The algorithm recommends videos you may like.","technology"],
+["access","noun/verb","وصول / إمكانية استخدام","Rural areas often lack access to fast internet.","technology"],
+["disease","noun","مرض","Regular exercise reduces the risk of heart disease.","health"],
+["symptom","noun","عَرَض (من أعراض المرض)","Fever is a common symptom of flu.","health"],
+["treatment","noun","علاج","Early treatment improves recovery chances.","health"],
+["prevention","noun","وقاية","Prevention is cheaper than treatment.","health"],
+["obesity","noun","سمنة","Childhood obesity is rising worldwide.","health"],
+["nutrition","noun","تغذية","Good nutrition is essential for growth.","health"],
+["mental","adjective","عقلي / نفسي","Mental health deserves more attention.","health"],
+["physical","adjective","جسدي / بدني","Physical activity strengthens the heart.","health"],
+["recovery","noun","تعافٍ / شفاء","His recovery took several months.","health"],
+["infection","noun","عدوى / التهاب","Washing hands prevents infection.","health"],
+["vaccine","noun","لقاح","The vaccine protects against the virus.","health"],
+["therapy","noun","علاج (نفسي/طبيعي)","Speech therapy helped the child enormously.","health"],
+["employment","noun","توظيف / عمل","The new factory created employment for 500 people.","society"],
+["income","noun","دخل","Families on low incomes need support.","society"],
+["poverty","noun","فقر","Education is a key tool against poverty.","society"],
+["crime","noun","جريمة / إجرام","Crime rates have fallen in recent years.","society"],
+["community","noun","مجتمع محلي","The whole community helped rebuild the school.","society"],
+["government","noun","حكومة","The government announced new housing policies.","society"],
+["policy","noun","سياسة / إجراء رسمي","The policy aims to reduce traffic congestion.","society"],
+["population","noun","عدد السكان","The population of the city exceeds two million.","society"],
+["urban","adjective","حضري / مديني","Urban areas offer more job opportunities.","society"],
+["rural","adjective","ريفي","Rural communities often have fewer services.","society"],
+["generation","noun","جيل","Each generation faces different challenges.","society"],
+["tradition","noun","تقليد / عادة متوارثة","The festival is an old local tradition.","society"],
+["significant","adjective","مهم / كبير","There was a significant rise in prices.","academic"],
+["consequence","noun","نتيجة / عاقبة","As a consequence, many shops closed.","academic"],
+["approach","noun","منهج / طريقة","We need a different approach to the problem.","academic"],
+["essential","adjective","ضروري جداً","Sleep is essential for memory.","academic"],
+["benefit","noun/verb","فائدة / يستفيد","The main benefit is better health.","academic"],
+["factor","noun","عامل مؤثر","Cost was the deciding factor.","academic"],
+["require","verb","يتطلب / يحتاج","The job requires two years of experience.","academic"],
+["approximately","adverb","تقريباً","The journey takes approximately three hours.","academic"],
+["occur","verb","يحدث","Most accidents occur at night.","academic"],
+["research","noun","بحث علمي","Recent research supports this view.","academic"],
+["evidence","noun","دليل / برهان","There is strong evidence for this theory.","academic"],
+["theory","noun","نظرية","The theory was later proved wrong.","academic"]
+];
+var grid=document.getElementById("vocabGrid");
+function renderVocab(filter){
+  grid.innerHTML="";
+  VOCAB.forEach(function(v){
+    if(filter!=="all"&&v[4]!==filter)return;
+    var b=document.createElement("button"); b.className="flash"; b.type="button";
+    b.innerHTML='<span class="w"></span><span class="pos"></span><span class="mean"></span><span class="ex"></span>';
+    b.querySelector(".w").textContent=v[0];
+    b.querySelector(".pos").textContent=v[1];
+    b.querySelector(".mean").textContent=v[2];
+    b.querySelector(".ex").textContent=v[3];
+    b.addEventListener("click",function(){b.classList.toggle("open");});
+    var sp=document.createElement("span"); sp.className="speak-btn en"; sp.textContent="🔊";
+    sp.style.display="inline-block"; sp.style.marginTop="6px";
+    sp.addEventListener("click",function(ev){ev.stopPropagation();say(v[0],0.85);});
+    b.appendChild(sp);
+    grid.appendChild(b);
+  });
+}
+renderVocab("all");
+document.querySelectorAll("#vocabFilters .chip").forEach(function(ch){
+  ch.addEventListener("click",function(){
+    document.querySelectorAll("#vocabFilters .chip").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    ch.setAttribute("aria-pressed","true");
+    renderVocab(ch.getAttribute("data-filter"));
+  });
+});
+
+/* ---------- Timers ---------- */
+function makeTimer(outId,seconds,onDone){
+  var left=seconds,timer=null;
+  function fmt(s){var m=Math.floor(s/60),ss=s%60;return (m<10?"0":"")+m+":"+(ss<10?"0":"")+ss;}
+  function draw(){document.getElementById(outId).textContent=fmt(left);}
+  draw();
+  return{
+    start:function(){if(timer)return;timer=setInterval(function(){left--;draw();if(left<=0){clearInterval(timer);timer=null;if(onDone)onDone();}},1000);},
+    reset:function(){if(timer){clearInterval(timer);timer=null;}left=seconds;draw();}
+  };
+}
+var readT=makeTimer("readTimerOut",18*60,function(){document.getElementById("readTimerOut").textContent="انتهى الوقت!";});
+document.getElementById("readTimerBtn").addEventListener("click",function(){readT.reset();readT.start();});
+var writeT=makeTimer("writeTimerOut",40*60,function(){document.getElementById("writeTimerOut").textContent="انتهى الوقت!";});
+document.getElementById("writeTimerBtn").addEventListener("click",function(){writeT.reset();writeT.start();});
+var mockT=makeTimer("mockTimer",15*60,function(){document.getElementById("mockTimer").textContent="انتهى الوقت — اضغط إنهاء وتصحيح";});
+document.getElementById("mockStart").addEventListener("click",function(){mockT.reset();mockT.start();document.getElementById("quiz-mock").scrollIntoView({behavior:"smooth"});});
+document.getElementById("mockReset").addEventListener("click",function(){mockT.reset();});
+
+/* Speaking timers with bar */
+var spLeft=60,spTimer=null;
+function spDraw(){var m=Math.floor(spLeft/60),s=spLeft%60;document.getElementById("speakTimer").textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s;}
+function spRun(total){
+  if(spTimer)clearInterval(spTimer);
+  spLeft=total; spDraw();
+  document.getElementById("speakBar").style.width="100%";
+  spTimer=setInterval(function(){spLeft--;spDraw();document.getElementById("speakBar").style.width=Math.max(0,spLeft/total*100)+"%";if(spLeft<=0){clearInterval(spTimer);spTimer=null;}},1000);
+}
+document.getElementById("prepBtn").addEventListener("click",function(){spRun(60);});
+document.getElementById("talkBtn").addEventListener("click",function(){spRun(120);});
+document.getElementById("speakReset").addEventListener("click",function(){if(spTimer)clearInterval(spTimer);spTimer=null;spLeft=60;spDraw();document.getElementById("speakBar").style.width="0%";});
+spDraw();
+
+/* ---------- Word counter ---------- */
+var essay=document.getElementById("essayBox");
+essay.addEventListener("input",function(){
+  var words=essay.value.trim()?essay.value.trim().split(/\s+/).length:0;
+  document.getElementById("wordCount").textContent=words;
+});
+</script>
+</body>
+</html>
