@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>IELTS مكثف</title>
+<title>ايلتس</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Archivo:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -156,7 +156,8 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
   <div class="hero-stats">
     <div class="hstat"><b class="en">4</b><span>مهارات كاملة</span></div>
     <div class="hstat"><b class="en">30</b><span>يوم خطة مكثفة</span></div>
-    <div class="hstat"><b class="en">140+</b><span>سؤال تدريبي بتصحيح فوري</span></div>
+    <div class="hstat"><b class="en">380+</b><span>سؤال تدريبي بتصحيح فوري</span></div>
+    <div class="hstat"><b class="en">3</b><span>امتحانات كاملة بنظام IELTS</span></div>
     <div class="hstat"><b class="en">311</b><span>كلمة أكاديمية</span></div>
     <div class="hstat"><b class="en">10+10+10</b><span>نماذج كتابة وقراءة واستماع</span></div>
     <div class="hstat"><b class="en">9.0</b><span>نماذج إجابات كاملة</span></div>
@@ -173,6 +174,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
     <button class="tab" role="tab" aria-selected="false" data-panel="p-speaking"><span class="dot" style="background:#6a3ec9"></span>Speaking</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="p-vocab"><span class="dot" style="background:#d98a06"></span>مفردات وقواعد</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="p-mock">الاختبار التجريبي</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-exams"><span class="dot" style="background:#c0392b"></span>الامتحانات الكاملة (3)</button>
   </div>
 </nav>
 
@@ -1117,6 +1119,523 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
 </section>
 </div>
 
+<!-- ================= FULL EXAMS ================= -->
+<div class="panel" id="p-exams" role="tabpanel">
+<section class="block">
+  <div class="sec-head"><h2>الامتحانات الكاملة — بنظام IELTS الحقيقي</h2><span class="tag" style="background:var(--red-soft);color:var(--red)">3 امتحانات · المهارات الأربع</span></div>
+  <p class="lead">ثلاثة امتحانات كاملة <b>بالحجم الحقيقي بالضبط</b>، كل واحد مرتب زي الامتحان الرسمي: <b>Listening ← Reading ← Writing ← Speaking</b>. الاستماع <b>40 سؤالاً</b> بأربعة أقسام كاملة (محادثة يومية ← مونولوج ← حوار أكاديمي ← محاضرة)، والقراءة <b>40 سؤالاً</b> على ثلاثة نصوص أكاديمية — والأسئلة مرقّمة 1–40 بكل مهارة زي الورقة الرسمية. الاستماع والقراءة بيتصححوا <b>فوراً</b>، وكل سؤال معه شرح بالعربي: ليش الإجابة الصح صح، وليش الغلط غلط ووين الفخ. الكتابة والمحادثة ما إلهم تصحيح آلي بأي مكان بالعالم — عشان هيك كل مهمة معها <b>إجابة مثالية باند 9</b> تقارن فيها شغلك سطر بسطر. خلّص كل امتحان بجلسة وحدة وبمؤقّت، وبآخره اضغط زر النتيجة لتشوف مجموعك من 80 وتقدير الباند.</p>
+  <div class="tip warn"><b>قواعد اللعب (زي الحقيقي):</b> الاستماع بينسمع مرة وحدة لكل قسم — لا تعيد التشغيل إلا بعد ما تخلّص وتشوف نتيجتك. الاستماع كاملاً ~30 دقيقة، والقراءة 60 دقيقة للنصوص الثلاثة (~20 دقيقة للنص)، والكتابة 60 دقيقة بالمهمتين. وبآخر كل قسم أو نص اضغط «صحّح» قبل ما تنتقل للي بعده.</div>
+  <div class="chips" id="examPicker" aria-label="اختر الامتحان">
+    <button class="chip" data-exam="exam-1" aria-pressed="true">الامتحان 1</button>
+    <button class="chip" data-exam="exam-2" aria-pressed="false">الامتحان 2</button>
+    <button class="chip" data-exam="exam-3" aria-pressed="false">الامتحان 3</button>
+  </div>
+</section>
+
+<!-- ========== EXAM 1 ========== -->
+<div class="exam" id="exam-1">
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Listening · Section 1: حجز جولة بالباص</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 1–10</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex1s1">▶ استمع للقسم 1</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">محادثة يومية — اسمع مرة وحدة ودوّن الأرقام والأسماء.</span></div>
+    <div id="quiz-ex1-l1" data-start="0"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-l1">صحّح القسم 1</button><span class="score" id="score-quiz-ex1-l1" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p><b>Agent:</b> Good morning, City Tours. How can I help you?</p>
+      <p><b>Caller:</b> Hello, I'd like to book the city bus tour for this Saturday, please.</p>
+      <p><b>Agent:</b> Certainly. We have two tours on Saturday: one at nine thirty in the morning, and another at two in the afternoon.</p>
+      <p><b>Caller:</b> The morning one, please. How long does it last?</p>
+      <p><b>Agent:</b> The tour lasts about three hours, so you'll be back by half past twelve. It includes a forty-minute stop at the castle, and a shorter stop of about twenty minutes at the old bridge.</p>
+      <p><b>Caller:</b> And how much is it?</p>
+      <p><b>Agent:</b> It's twenty-four pounds for adults, and half price for children, so twelve pounds. Students pay twenty pounds with a student card.</p>
+      <p><b>Caller:</b> Great — two adults and one child. Where does the tour start?</p>
+      <p><b>Agent:</b> From the main bus station, opposite the post office. Please arrive at least fifteen minutes before departure.</p>
+      <p><b>Caller:</b> My name is Karen Doyle, that's D-O-Y-L-E.</p>
+      <p><b>Agent:</b> Thank you, Mrs Doyle. You're booked for Saturday at nine thirty.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Listening · Section 2: مركز زوّار محمية طبيعية</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 11–20 · مونولوج</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex1s2">▶ استمع للقسم 2</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">متحدث واحد ومعلومات متتابعة — تتبّع الترتيب.</span></div>
+    <div id="quiz-ex1-l2" data-start="10"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-l2">صحّح القسم 2</button><span class="score" id="score-quiz-ex1-l2" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p>Welcome to the Harbour View Visitor Centre. I'm going to tell you a little about the centre and the nature reserve around it. The centre opened in 2008 and welcomes around sixty thousand visitors a year. Entry to the centre itself is free, although we do charge for the guided walks, which cost five pounds for adults and are free for children under twelve. The reserve is famous for its birds. In spring, you can see puffins on the cliffs to the north of the centre, and in autumn, thousands of grey seals come to the beach to give birth. The best place to watch wildlife is the observation tower, which is open from ten in the morning until four in the afternoon. If you are planning to walk the coastal path, please note that it is closed beyond the lighthouse until March, because of storm damage. The café, on the ground floor, serves hot food until three thirty, and the gift shop closes at five. Finally, if you would like to join a boat trip to Seal Island, tickets are sold at the information desk, and boats leave every hour, weather permitting.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Listening · Section 3: تحضير عرض جماعي</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 21–30 · حوار أكاديمي</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex1s3">▶ استمع للقسم 3</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">طالبان بيوزّعوا مهام عرض عن إعادة التدوير — انتبه لمين عمل شو.</span></div>
+    <div id="quiz-ex1-l3" data-start="20"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-l3">صحّح القسم 3</button><span class="score" id="score-quiz-ex1-l3" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p><b>Emma:</b> Hi Ben, have you seen the feedback on our presentation outline?</p>
+      <p><b>Ben:</b> Yes — Dr Carter said the structure is fine, but we need more data. She suggested adding statistics from the city council report.</p>
+      <p><b>Emma:</b> I already downloaded it. Did you know only thirty-eight per cent of household waste here is recycled?</p>
+      <p><b>Ben:</b> That's lower than I expected. The national average is forty-five per cent.</p>
+      <p><b>Emma:</b> Exactly — that's a good comparison for the second slide. Now, who is doing what? I'll prepare the introduction and the conclusion, if you can handle the middle section about plastic.</p>
+      <p><b>Ben:</b> OK, but I thought Maya was doing plastic?</p>
+      <p><b>Emma:</b> She was, but she has swapped with you — she's doing glass and metal now, because she visited the recycling plant last week.</p>
+      <p><b>Ben:</b> Fair enough. When do we need the slides finished?</p>
+      <p><b>Emma:</b> The presentation is on Friday the twentieth, but Dr Carter wants the slides by Wednesday evening so she can check them.</p>
+      <p><b>Ben:</b> Wednesday? I thought Thursday.</p>
+      <p><b>Emma:</b> Thursday was the original deadline, but she moved it forward because she's away on Thursday. Let's meet in the library on Tuesday at three to put everything together.</p>
+      <p><b>Ben:</b> Tuesday at three — I'll book a study room.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Listening · Section 4: تاريخ الدراجة الهوائية</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 31–40 · محاضرة بدون توقف</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex1s4">▶ استمع للقسم 4</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">محاضرة أكاديمية — دوّن التواريخ والأسماء أثناء السماع.</span></div>
+    <div id="quiz-ex1-l4" data-start="30"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-l4">صحّح القسم 4</button><span class="score" id="score-quiz-ex1-l4" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p>Good morning. In today's lecture, we look at the development of the bicycle. The earliest version appeared in 1817 in Germany. It was made entirely of wood, had no pedals, and the rider pushed it along with his feet. It was known as the "running machine". The next major step came in the 1860s in France, when pedals were attached directly to the front wheel. This design, nicknamed the "boneshaker" because of its iron frame and wooden wheels, was heavy and uncomfortable on rough roads. In the 1870s, the penny-farthing appeared in Britain, with its enormous front wheel — up to one and a half metres across. A larger wheel meant greater speed, but the machine was dangerous: if the rider stopped suddenly, he could be thrown over the handlebars. The modern bicycle only arrived in 1885, with the "safety bicycle". It had two equal wheels, a chain driving the rear wheel, and later, pneumatic tyres, which made riding far more comfortable. Within a few years, the bicycle had become the most popular form of personal transport in Europe and America, and, importantly, it gave many women a new sense of freedom, as it allowed them to travel independently for the first time.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Reading · النص 1: قصة الشوكولاتة</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 1–13 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>The Story of Chocolate</h3>
+    <p>Chocolate comes from the cacao tree, which first grew in the rainforests of Central and South America. The Maya and Aztec peoples used cacao beans to make a bitter drink, often mixed with spices and chilli. Cacao was so valuable that the Aztecs also used the beans as money.</p>
+    <p>Spanish explorers brought cacao to Europe in the sixteenth century. At first, chocolate remained a drink for the rich, served in special chocolate houses. Europeans added sugar to it, transforming its bitter taste. The great change came in the nineteenth century, when new machines made it possible to produce solid chocolate bars cheaply. In 1847, a British company, Fry's, sold the first modern chocolate bar.</p>
+    <p>Today, most of the world's cacao is grown in West Africa, particularly Ivory Coast and Ghana. However, the industry faces serious challenges: cacao farmers often earn very low incomes, and climate change threatens the regions where cacao trees grow best.</p>
+  </article>
+  <div id="quiz-ex1-r1" data-start="0"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-r1">صحّح النص 1</button><span class="score" id="score-quiz-ex1-r1" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Reading · النص 2: المكتبة العامة</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 14–26 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>The Library That Refused to Die</h3>
+    <p><b>A.</b> The public library was a radical invention. When Britain passed the Public Libraries Act in 1850, the idea that anyone — rich or poor — could walk into a building and borrow books entirely free of charge seemed revolutionary. Before the Act, most libraries belonged to universities, churches or private clubs, and ordinary workers had almost no access to books. The early public libraries were often crowded from the day they opened, which suggests that the demand for reading material had always existed; it was the opportunity that had been missing.</p>
+    <p><b>B.</b> In the late nineteenth and early twentieth centuries, libraries spread rapidly across the English-speaking world. Much of this growth was funded by Andrew Carnegie, a Scottish-American industrialist who paid for the construction of more than 2,500 library buildings in the United States, Britain and beyond. Carnegie's condition was that local councils had to provide the land and agree to run the libraries — a partnership that ensured the buildings remained public institutions rather than private monuments.</p>
+    <p><b>C.</b> The arrival of the internet led many commentators to predict the death of the library. Membership fell sharply during the 2000s, as reference questions that once required a visit could suddenly be answered at home in seconds. Yet in the past decade, many library systems have reported rising visitor numbers. The reason is that libraries changed what they offered: free internet access and computer training, help with job applications, language classes for new arrivals, and study space for students whose homes are too crowded or too noisy.</p>
+    <p><b>D.</b> Sociologists describe the modern library as a "third place" — neither home nor work, but a shared public space where everyone is equal. Librarians argue that their most important modern role is not lending books at all, but helping people judge the quality of information in an age of overload and misinformation. Whether the institution can survive another century will depend on funding, but its history suggests a talent for reinvention: the library has already died several times in the headlines, and has quietly continued opening its doors every morning.</p>
+  </article>
+  <div id="quiz-ex1-r2" data-start="13"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-r2">صحّح النص 2</button><span class="score" id="score-quiz-ex1-r2" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Reading · النص 3: أنتاركتيكا</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 27–40 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>Antarctica: The Frozen Continent</h3>
+    <p><b>A.</b> Antarctica is the coldest, driest and windiest continent on Earth. Temperatures in the interior can fall below −80°C, and some valleys have seen no rain or snow for nearly two million years. The continent has no permanent population and no government of its own. Instead, it hosts a shifting population of scientists: around 1,000 people stay through the dark winter, rising to about 5,000 during the summer research season.</p>
+    <p><b>B.</b> Although sailors had sighted the continent in 1820, its interior remained unknown for almost a century. The most famous episode of the exploration era was the race to the South Pole between Norway's Roald Amundsen and Britain's Robert Scott. Amundsen's team reached the Pole on 14 December 1911; Scott arrived five weeks later, only to find the Norwegian flag already flying, and he and his companions died on the return journey.</p>
+    <p><b>C.</b> In 1959, twelve nations signed the Antarctic Treaty, which dedicated the continent to peaceful scientific research. Military activity was banned, and a later agreement, the Madrid Protocol of 1991, prohibited mining. The treaty system has been widely praised as one of the most successful examples of international cooperation of the twentieth century.</p>
+    <p><b>D.</b> Antarctica is also a natural laboratory for understanding the planet's climate. Ice cores drilled from the ice sheet contain tiny bubbles of ancient air, allowing scientists to reconstruct the atmosphere as it was up to 800,000 years ago. It was research in Antarctica that, in 1985, revealed the hole in the ozone layer — a discovery that led directly to the global ban on the chemicals responsible.</p>
+    <p><b>E.</b> The continent now faces new pressures. Tourist numbers have grown rapidly, with visitors arriving by ship each summer, and although tourism is regulated, scientists worry about its impact on fragile ecosystems. The greater threat, however, is climate change: warming oceans are melting the ice shelves that fringe the continent, and because Antarctic ice locks up enough water to raise global sea levels by many metres, what happens at the bottom of the world matters to coastal cities everywhere.</p>
+  </article>
+  <div id="quiz-ex1-r3" data-start="26"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex1-r3">صحّح النص 3</button><span class="score" id="score-quiz-ex1-r3" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Writing: مدينة صغيرة ولا كبيرة؟</h2><span class="tag" style="background:var(--red-soft);color:var(--red)">Task 2 · 40 دقيقة · 250+ كلمة</span></div>
+  <div class="card">
+    <p class="en" style="font-weight:600">Some people prefer to live in a small town, while others prefer life in a big city. Discuss both views and give your own opinion.</p>
+    <label class="flabel" for="ex1Essay">اكتب مقالك هون أولاً — وبعد ما تخلّص افتح الإجابة المثالية وقارن:</label>
+    <textarea id="ex1Essay" class="exam-essay" rows="10" placeholder="Write your essay here... Introduction: paraphrase + your opinion."></textarea>
+    <p style="margin-top:8px">عدد الكلمات: <span class="wordcount en" id="ex1Count">0</span> / 250 على الأقل</p>
+    <details><summary>الإجابة المثالية (باند 9) — قارن بنيةً وأسلوباً، لا تحفظ</summary><div class="inside">
+      <div class="model">
+        <p>Whether to live in a small town or a large city is a decision that shapes people's daily lives in profound ways. Both options have clear attractions, and in my view the right choice depends largely on a person's stage of life and priorities.</p>
+        <p>Supporters of small-town life emphasise its peace and sense of community. In a small town, neighbours know one another, streets tend to be safer, and the cost of housing is far lower than in cities. The pace of life is slower, which many people find less stressful, and nature is usually close at hand. For families raising children, these qualities can be decisive.</p>
+        <p>On the other hand, big cities offer opportunities that towns simply cannot match. Jobs are more numerous and varied, universities and hospitals are generally of a higher standard, and cultural life — theatres, museums and restaurants — is far richer. Young people in particular are drawn to cities because they offer faster career progression and a more exciting social life.</p>
+        <p>In my opinion, neither choice is universally better. Cities suit the young and ambitious, whereas small towns may be ideal later in life, when peace and space matter more than promotion. Personally, I would choose the city for now, but I can easily imagine moving to a quieter town in the future.</p>
+        <p>Overall, the real question is not which place is superior, but which place fits the life a person wants to live.</p>
+      </div>
+      <p class="small">ليش باند 9؟ نوع Discussion منفّذ بدقة: فقرة كاملة لكل وجهة، والرأي الشخصي ظاهر بالمقدمة وفقرة رأي وخاتمة. لاحظ التوازن بالحجج (community/safety مقابل jobs/culture)، والروابط المتنوعة (On the other hand, In my view, Overall)، وجملاً معقدة بدون أخطاء تقريباً. قارن: هل مقالك فيه رأي واضح؟ فقرة لكل وجهة؟ أمثلة محددة؟</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 1 — Speaking: كتاب استمتعت فيه</h2><span class="tag" style="background:var(--violet-soft);color:var(--violet)">Part 2 · دقيقة تحضير + دقيقتا كلام</span></div>
+  <div class="cuecard">
+    <p class="en" style="font-weight:700;font-size:1.08rem">Describe a book you enjoyed reading.</p>
+    <p class="en">You should say:</p>
+    <ul>
+      <li>what the book was</li>
+      <li>when you read it</li>
+      <li>what it was about</li>
+      <li>and explain why you enjoyed it.</li>
+    </ul>
+    <p class="small">جهّز ملاحظاتك بدقيقة، احكي 1–2 دقيقة بدون توقف، وسجّل صوتك بموبايلك. بعدين افتح النموذج واسمعه وقارن طلاقتك ومفرداتك.</p>
+  </div>
+  <details><summary>إجابة مثالية (باند 8) — اسمعها بعد محاولتك</summary><div class="inside">
+    <p class="en">"A book I really enjoyed reading is The Alchemist by Paulo Coelho, which I read about two years ago during a long summer holiday. It's a short novel about a young shepherd from Spain called Santiago, who travels all the way to Egypt in search of a hidden treasure. Along the way, he meets several people who teach him to listen to his heart and to follow his dreams, even when things get difficult.</p>
+    <p class="en">What I loved most about the book was its message. I read it at a time when I was choosing what to study, and it genuinely made me think about my own goals. The language is simple but beautiful, and although the story is quite short, I found myself re-reading certain pages again and again. I'd recommend it to anyone who feels uncertain about their future."</p>
+    <div class="btnrow"><button class="speak-btn" data-say="A book I really enjoyed reading is The Alchemist by Paulo Coelho, which I read about two years ago during a long summer holiday. It is a short novel about a young shepherd from Spain called Santiago, who travels all the way to Egypt in search of a hidden treasure. Along the way, he meets several people who teach him to listen to his heart and to follow his dreams, even when things get difficult. What I loved most about the book was its message. I read it at a time when I was choosing what to study, and it genuinely made me think about my own goals.">🔊 اسمع النموذج</button></div>
+    <p class="small">ليش باند 8؟ غطّت النقاط الأربع كلها، زمن ماضٍ دقيق (I read it… I found myself)، عبارات طبيعية (along the way, again and again, I'd recommend it to anyone who… )، وطول مثالي (~55 ثانية بصوت هادئ — بالامتحان الحقيقي وسّعها شوي بأمثلة إضافية لتوصل دقيقة ونص).</p>
+  </div></details>
+  <div class="card">
+    <h3>أسئلة Part 3 مرتبطة (تدرّب عليها بصوت عالي)</h3>
+    <ul class="tight en" style="text-align:left">
+      <li>Do you think people read fewer books today than in the past? Why?</li>
+      <li>What are the advantages of reading fiction compared with non-fiction?</li>
+      <li>Should schools choose the books students read, or should students choose themselves?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="card">
+    <h3>🏁 نتيجة الامتحان 1</h3>
+    <p>صحّحت أقسام الاستماع الأربعة ونصوص القراءة الثلاثة؟ اضغط الزر ليجمعلك علامتك من 80 (40 استماع + 40 قراءة) ويعطيك تقدير الباند حسب جداول التحويل الرسمية التقريبية. الكتابة والمحادثة: قيّمهن بنفسك مقابل النماذج فوق — موقف واضح؟ بنية كاملة؟ جمل متنوعة؟</p>
+    <div class="btnrow"><button class="btn btn-amber" data-examscore="1">احسب نتيجة الامتحان 1</button><span class="score" id="ex1ScoreOut" aria-live="polite"></span></div>
+  </div>
+</section>
+</div>
+
+<!-- ========== EXAM 2 ========== -->
+<div class="exam hidden" id="exam-2">
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Listening · Section 1: حجز شقة عطلة</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 1–10</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex2s1">▶ استمع للقسم 1</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">حجز شقة بإدنبرة — أسعار وعناوين وشروط، دوّنها أول بأول.</span></div>
+    <div id="quiz-ex2-l1" data-start="0"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-l1">صحّح القسم 1</button><span class="score" id="score-quiz-ex2-l1" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p><b>Agent:</b> Good morning, Sunny Stays Apartments. How can I help you?</p>
+      <p><b>Caller:</b> Hello, I'd like to rent an apartment in Edinburgh for a week in August.</p>
+      <p><b>Agent:</b> We have two available that week. The first is on Rose Street, in the city centre: two bedrooms, at 650 pounds for the week. The second is in Leith, near the harbour: one bedroom, but larger, at 520 pounds.</p>
+      <p><b>Caller:</b> I'd prefer the city centre one. Does it have parking?</p>
+      <p><b>Agent:</b> I'm afraid not, but there's a public car park two minutes away. The apartment is on the third floor, and there is a lift.</p>
+      <p><b>Caller:</b> Is there a washing machine?</p>
+      <p><b>Agent:</b> Yes, and a dishwasher. Check-in is from three o'clock, and you collect the keys from our office on George Street.</p>
+      <p><b>Caller:</b> What time do we have to leave on the last day?</p>
+      <p><b>Agent:</b> By ten in the morning, please. A deposit of one hundred pounds is required, which we return if there is no damage.</p>
+      <p><b>Caller:</b> Perfect. My name is Peter Walsh — W-A-L-S-H.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Listening · Section 2: سوق المزارعين</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 11–20 · مونولوج</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex2s2">▶ استمع للقسم 2</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">إعلانات سوق أسبوعي — أوقات وأنشطة متتابعة.</span></div>
+    <div id="quiz-ex2-l2" data-start="10"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-l2">صحّح القسم 2</button><span class="score" id="score-quiz-ex2-l2" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p>Good morning everyone, and welcome to Mill Street Farmers' Market. Just a few announcements before you start shopping. The market is open every Sunday from eight in the morning until two in the afternoon, here in the Mill Street car park. This week we have over forty stalls selling local food, including fresh bread, cheese and vegetables. Parking is free for market visitors before ten o'clock; after that, it costs two pounds. At eleven o'clock, don't miss the cooking demonstration near the entrance, where local chef Marco Ruiz will show you how to make fresh pasta. This week we also welcome a new stall, Greenhill Farm, selling local honey, next to the flower stall. And for children, there is a free storytelling session in the blue tent at half past twelve. Finally, please note that the market will close at one o'clock next Sunday, because of a charity run through the town centre. And a reminder that dogs are welcome, but they must be kept on a lead. Enjoy the market!</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Listening · Section 3: اختيار موضوع الأطروحة</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 21–30 · حوار أكاديمي</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex2s3">▶ استمع للقسم 3</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">طالبة ومشرفتها بيناقشوا أطروحة التخرج — مواعيد وأعداد وطرق بحث.</span></div>
+    <div id="quiz-ex2-l3" data-start="20"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-l3">صحّح القسم 3</button><span class="score" id="score-quiz-ex2-l3" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p><b>Sara:</b> Thanks for seeing me, Dr Hughes. I'm trying to choose my dissertation topic.</p>
+      <p><b>Dr Hughes:</b> You mentioned two ideas last week — social media and advertising, or food waste in supermarkets. Which do you prefer?</p>
+      <p><b>Sara:</b> I'm more interested in food waste, but I'm worried there isn't enough research on it.</p>
+      <p><b>Dr Hughes:</b> Actually, there's a growing amount. A report by the Waste Institute last year surveyed two hundred supermarkets.</p>
+      <p><b>Sara:</b> That sounds useful. How would I collect my own data?</p>
+      <p><b>Dr Hughes:</b> You could interview store managers. I'd suggest five or six interviews, and a questionnaire for customers.</p>
+      <p><b>Sara:</b> How long should the dissertation be?</p>
+      <p><b>Dr Hughes:</b> Eight thousand words, not including the bibliography. The first draft of your research proposal is due on the third of November, and the final submission is on the fifteenth of May. But remember, you must present your initial findings at the student conference in February — that often helps students clarify their argument.</p>
+      <p><b>Sara:</b> One more question — can I use data from my summer job at a supermarket?</p>
+      <p><b>Dr Hughes:</b> Yes, as long as your employer gives written permission.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Listening · Section 4: محاضرة عن البراكين</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 31–40 · محاضرة بدون توقف</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex2s4">▶ استمع للقسم 4</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">محاضرة جيولوجيا — نسب وأمثلة وطرق رصد.</span></div>
+    <div id="quiz-ex2-l4" data-start="30"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-l4">صحّح القسم 4</button><span class="score" id="score-quiz-ex2-l4" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p>Today we examine volcanoes — how they form and why they erupt. Most volcanoes occur at the edges of tectonic plates, where one plate slides beneath another. As the lower plate sinks, rock melts and rises, eventually erupting at the surface. The largest volcanic region on Earth is the so-called Ring of Fire around the Pacific Ocean, which contains about seventy-five per cent of all active volcanoes. Volcanoes erupt in different ways. Some produce slow rivers of lava, which rarely kill people but can destroy buildings. Others explode violently. The eruption of Mount St Helens in the United States in 1980, for example, released energy equivalent to hundreds of atomic bombs and killed fifty-seven people. Scientists monitor volcanoes using several methods: they measure tiny earthquakes, changes in the shape of the mountain, and gases escaping from the crater. These signs often allow evacuations to be ordered days in advance. Despite the dangers, millions of people live near volcanoes, mainly because volcanic soil is extremely fertile and excellent for farming.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Reading · النص 1: اختراع الورق</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 1–13 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>The Invention of Paper</h3>
+    <p>Before paper existed, people wrote on many different materials: clay tablets in Mesopotamia, animal skins in Europe, and papyrus in Egypt. Papyrus, made from a river plant, was light and easy to carry, but it could only be produced in Egypt and became brittle with age.</p>
+    <p>Paper as we know it was invented in China. Tradition credits a court official, Cai Lun, in 105 AD, although archaeological evidence suggests that simpler forms of paper existed even earlier. Cai Lun's method mixed fibres from bark, cloth and fishing nets with water, spread the mixture flat, and let it dry. The result was cheap, smooth and easy to write on.</p>
+    <p>The secret of papermaking travelled slowly westwards. It reached the Islamic world in the eighth century, after Chinese prisoners taught the craft in Samarkand, and it arrived in Europe several centuries later. When printing developed in the fifteenth century, demand for paper exploded, and paper mills spread across the continent.</p>
+    <p>Today, despite repeated predictions that computers would make it disappear, the world uses more paper than ever before — although an increasing share of it now comes from recycled material.</p>
+  </article>
+  <div id="quiz-ex2-r1" data-start="0"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-r1">صحّح النص 1</button><span class="score" id="score-quiz-ex2-r1" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Reading · النص 2: آلة الطباعة</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 14–26 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>The Printing Revolution</h3>
+    <p><b>A.</b> Before the printing press, every book in Europe was copied by hand. A single Bible might take a team of scribes three years to produce, and could cost as much as a house. Books were therefore rare objects, owned mainly by churches, universities and the very rich, and most people never held one in their lives.</p>
+    <p><b>B.</b> Movable type — individual letters that can be rearranged and reused — was not a European invention. In China, Bi Sheng had experimented with ceramic type in the 1040s, and Korean printers were using metal type by the thirteenth century. What Johannes Gutenberg achieved in Mainz, Germany, around 1440 was a complete system: durable metal type, oil-based ink that stuck to it, and a screw press adapted from wine-making. Together, these elements made mass production practical for the first time.</p>
+    <p><b>C.</b> The spread was astonishingly fast. By 1480, presses were operating in more than 200 cities, and by 1500 European presses had produced somewhere between eight and ten million books — more, it is often said, than all the scribes of the previous thousand years combined. Printers became the technology entrepreneurs of their age, setting up workshops wherever merchants and universities created demand.</p>
+    <p><b>D.</b> The effects went far beyond cheaper books. Printed texts could be compared and corrected, which accelerated the progress of science: an astronomer in Poland could now check the tables of a colleague in Italy, word for word. Cheap pamphlets carried religious and political arguments to mass audiences, most famously during the Reformation. Literacy rates climbed, though only gradually, over the following centuries. Yet print also spread error and propaganda just as efficiently as truth — a double-edged inheritance that the digital age has made familiar again.</p>
+  </article>
+  <div id="quiz-ex2-r2" data-start="13"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-r2">صحّح النص 2</button><span class="score" id="score-quiz-ex2-r2" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Reading · النص 3: الشعاب المرجانية</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 27–40 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>Coral Reefs: Cities of the Sea</h3>
+    <p><b>A.</b> Coral reefs are built by colonies of tiny animals called polyps, which produce hard limestone skeletons. Accumulated over thousands of years, these skeletons form structures of extraordinary complexity. Although reefs cover less than one per cent of the ocean floor, they support around a quarter of all marine species — a concentration of life unmatched anywhere else in the sea.</p>
+    <p><b>B.</b> The largest reef system, Australia's Great Barrier Reef, stretches for more than 2,300 kilometres and is composed of nearly 3,000 individual reefs. It is the biggest structure on Earth made by living organisms, and it can be seen — faintly — from space. Its waters contain more than 1,500 species of fish, as well as turtles, sharks and six of the world's seven species of marine turtle.</p>
+    <p><b>C.</b> Reefs matter to people as well as to wildlife. An estimated 500 million people depend on reef fisheries for at least part of their food or income. Reefs attract tourists, whose spending supports coastal economies, and they act as natural barriers, absorbing the energy of waves and protecting shorelines from storms and erosion.</p>
+    <p><b>D.</b> Today, however, reefs are in serious trouble. When sea water becomes unusually warm, corals expel the colourful algae that live inside their tissues and provide most of their food. The coral turns white — a process known as bleaching — and although it can recover if the stress is brief, prolonged heat kills it. Rising levels of carbon dioxide also make the oceans more acidic, which makes it harder for corals to build their skeletons. Pollution and overfishing add further pressure.</p>
+    <p><b>E.</b> There are, nevertheless, reasons for hope. Corals in some locations appear naturally more resistant to heat, and scientists are breeding these tougher varieties and replanting them on damaged reefs. Marine reserves, where fishing is restricted, have repeatedly shown that reef life can rebound within a decade when pressure is removed. The survival of reefs, researchers conclude, depends on how quickly the warming of the oceans can be slowed.</p>
+  </article>
+  <div id="quiz-ex2-r3" data-start="26"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex2-r3">صحّح النص 3</button><span class="score" id="score-quiz-ex2-r3" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Writing: نمو استخدام الإنترنت</h2><span class="tag" style="background:var(--red-soft);color:var(--red)">Task 1 · 20 دقيقة · 150+ كلمة</span></div>
+  <div class="card">
+    <p class="en" style="font-weight:600">The graph below shows the percentage of people using the internet in three countries in 2000, 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</p>
+    <p class="small" style="direction:ltr;text-align:left">Data — Country X: 10% → 45% → 80% · Country Y: 25% → 50% → 70% · Country Z: 40% → 55% → 65%</p>
+    <label class="flabel" for="ex2Essay">اكتب وصفك هون أولاً — وبعدين قارن مع النموذج:</label>
+    <textarea id="ex2Essay" class="exam-essay" rows="10" placeholder="Write your answer here... Paraphrase, Overview, Details 1, Details 2."></textarea>
+    <p style="margin-top:8px">عدد الكلمات: <span class="wordcount en" id="ex2Count">0</span> / 150 على الأقل</p>
+    <details><summary>الإجابة المثالية (باند 9) — قارن، لا تحفظ</summary><div class="inside">
+      <div class="model">
+        <p>The line graph compares the proportion of the population using the internet in three countries in 2000, 2010 and 2020.</p>
+        <p>Overall, internet use rose dramatically in all three countries over the twenty-year period. Although Country Z had the highest usage in 2000, it was overtaken by both other countries, and Country X, which started with the lowest figure, finished with by far the highest level of use.</p>
+        <p>In 2000, only one in ten people in Country X used the internet, compared with a quarter of the population in Country Y and 40% in Country Z. Over the following decade, usage climbed in all three nations. Country X saw the sharpest rise, reaching 45%, while the figures for Countries Y and Z increased more gradually, to 50% and 55% respectively.</p>
+        <p>This upward trend accelerated between 2010 and 2020. By the end of the period, four out of five people in Country X were internet users (80%), ahead of Country Y at 70%. Country Z, despite starting in the lead, recorded the slowest growth of the three and ended the period with the lowest figure, at 65%.</p>
+      </div>
+      <p class="small">ليش باند 9؟ Overview بيلخّص القصة كاملة بدون أرقام: صعود عام + مين بدأ أعلى ومين خلّص أعلى. التفاصيل مجمّعة بذكاء (نقطة البداية، بعدين العقد الأول، بعدين الثاني)، وكل رقم مقارَن مش مرصوص. لاحظ تنويع التعبير عن النسب: one in ten / a quarter / four out of five / respectively.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 2 — Speaking: مكان بدك تزوره</h2><span class="tag" style="background:var(--violet-soft);color:var(--violet)">Part 2 · دقيقة تحضير + دقيقتا كلام</span></div>
+  <div class="cuecard">
+    <p class="en" style="font-weight:700;font-size:1.08rem">Describe a place you would like to visit.</p>
+    <p class="en">You should say:</p>
+    <ul>
+      <li>where the place is</li>
+      <li>how you know about it</li>
+      <li>what you would do there</li>
+      <li>and explain why you would like to visit it.</li>
+    </ul>
+    <p class="small">سجّل صوتك، وبعدين قارن مع النموذج: هل حكيت دقيقتين كاملات؟ هل غطيت النقاط الأربع؟</p>
+  </div>
+  <details><summary>إجابة مثالية (باند 8) — اسمعها بعد محاولتك</summary><div class="inside">
+    <p class="en">"A place I've always dreamed of visiting is Kyoto, in Japan. I first became interested in it after watching a documentary about Japanese gardens a few years ago, and since then I've seen countless photos of its temples and narrow old streets.</p>
+    <p class="en">If I went there, I'd spend most of my time exploring the historic districts on foot. I'd love to visit the famous golden temple early in the morning, before the crowds arrive, and to walk through the bamboo forest in Arashiyama. I'd also try to time my trip for spring, so that I could see the cherry blossom, which only lasts for about two weeks.</p>
+    <p class="en">The main reason I want to go is that Kyoto seems to combine two things I love: history and calm. Unlike Tokyo, which sounds exciting but exhausting, Kyoto looks like a place where life moves more slowly — and that's exactly the kind of holiday I need."</p>
+    <div class="btnrow"><button class="speak-btn" data-say="A place I have always dreamed of visiting is Kyoto, in Japan. I first became interested in it after watching a documentary about Japanese gardens a few years ago, and since then I have seen countless photos of its temples and narrow old streets. If I went there, I would spend most of my time exploring the historic districts on foot. I would love to visit the famous golden temple early in the morning, before the crowds arrive, and to walk through the bamboo forest in Arashiyama.">🔊 اسمع النموذج</button></div>
+    <p class="small">ليش باند 8؟ شرطيات افتراضية طبيعية (If I went… I'd…), عبارات مكان دقيقة (on foot, before the crowds arrive), وسبب شخصي مقنع بالآخر. خدعة المحترفين: ذكر تفاصيل حسّية محددة (bamboo forest, cherry blossom) بدل كلام عام.</p>
+  </div></details>
+  <div class="card">
+    <h3>أسئلة Part 3 مرتبطة (تدرّب عليها بصوت عالي)</h3>
+    <ul class="tight en" style="text-align:left">
+      <li>Why do some people prefer to travel abroad rather than in their own country?</li>
+      <li>What are the disadvantages of mass tourism for popular places?</li>
+      <li>Do you think virtual tours will replace real travel in the future?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="card">
+    <h3>🏁 نتيجة الامتحان 2</h3>
+    <p>صحّحت أقسام الاستماع الأربعة ونصوص القراءة الثلاثة؟ اضغط الزر لمجموع علامتك من 80 (40 استماع + 40 قراءة) وتقدير الباند التقريبي للمهارتين. الكتابة والمحادثة قيّمهن مقابل النماذج فوق.</p>
+    <div class="btnrow"><button class="btn btn-amber" data-examscore="2">احسب نتيجة الامتحان 2</button><span class="score" id="ex2ScoreOut" aria-live="polite"></span></div>
+  </div>
+</section>
+</div>
+
+<!-- ========== EXAM 3 ========== -->
+<div class="exam hidden" id="exam-3">
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Listening · Section 1: التسجيل بدورة لغة</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 1–10</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex3s1">▶ استمع للقسم 1</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">دورة إسبانية مسائية — تواريخ وأسعار وشروط حضور.</span></div>
+    <div id="quiz-ex3-l1" data-start="0"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-l1">صحّح القسم 1</button><span class="score" id="score-quiz-ex3-l1" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p><b>Receptionist:</b> Good afternoon, Westfield Language School. How can I help you?</p>
+      <p><b>Caller:</b> Hello, I'm interested in your Spanish evening classes for beginners.</p>
+      <p><b>Receptionist:</b> Of course. The next beginners' course starts on Tuesday the twelfth of September, and classes run from seven to nine in the evening, once a week, in Room 6 on the second floor. Our school is on Bridge Street, opposite the station.</p>
+      <p><b>Caller:</b> And how long is the course?</p>
+      <p><b>Receptionist:</b> It's twelve weeks, and the fee is one hundred and eighty pounds, which includes the course book. You can pay in two instalments: ninety pounds now, and ninety before week six.</p>
+      <p><b>Caller:</b> Who is the teacher?</p>
+      <p><b>Receptionist:</b> The teacher is Mrs Elena Vargas, who comes from Madrid. Classes have a maximum of fourteen students. Please bring a notebook — all other materials are provided. And if you attend at least eighty per cent of the classes, you receive a certificate at the end of the course.</p>
+      <p><b>Caller:</b> That sounds good. My name is David Chen — C-H-E-N.</p>
+      <p><b>Receptionist:</b> Thank you, Mr Chen. You're booked in.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Listening · Section 2: مهرجان الميناء</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 11–20 · مونولوج</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex3s2">▶ استمع للقسم 2</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">برنامج مهرجان لثلاثة أيام — رتّب الأيام والفعاليات بذهنك.</span></div>
+    <div id="quiz-ex3-l2" data-start="10"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-l2">صحّح القسم 2</button><span class="score" id="score-quiz-ex3-l2" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p>Welcome to this year's Harbour Festival, which runs from Friday the twenty-first to Sunday the twenty-third of June. The festival opens on Friday evening with a fireworks display at nine thirty, over the harbour. On Saturday, the boat races begin at eleven o'clock, with more than thirty boats taking part this year. Also on Saturday, the food market on Pier Road offers fifty stalls selling dishes from around the world. On Sunday morning, don't miss the children's parade, which leaves the town hall at half past ten. Most concerts on the main stage are free, but tickets for the Saturday evening concert cost ten pounds from the box office. If you are driving, please use the park-and-ride service from the stadium car park: buses run every fifteen minutes and cost three pounds return. Finally, please note that Harbour Road will be closed to traffic all weekend. Enjoy the festival!</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Listening · Section 3: استشارة دراسة بالخارج</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 21–30 · حوار أكاديمي</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex3s3">▶ استمع للقسم 3</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">طالبة ومستشارة بيقارنوا بين كندا وأستراليا — تكاليف ومواعيد وشروط لغة.</span></div>
+    <div id="quiz-ex3-l3" data-start="20"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-l3">صحّح القسم 3</button><span class="score" id="score-quiz-ex3-l3" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p><b>Adviser:</b> So, Hana, you're interested in spending a semester abroad.</p>
+      <p><b>Hana:</b> Yes — I'm choosing between Canada and Australia.</p>
+      <p><b>Adviser:</b> Both are popular. The University of Toronto programme starts in January, while Melbourne starts in February.</p>
+      <p><b>Hana:</b> I prefer a warmer climate, so Melbourne sounds better.</p>
+      <p><b>Adviser:</b> Then consider the costs. Toronto accommodation is about nine hundred dollars a month; Melbourne is closer to one thousand two hundred.</p>
+      <p><b>Hana:</b> That's a big difference. Are there scholarships?</p>
+      <p><b>Adviser:</b> Yes, the Global Exchange Scholarship covers your tuition fees, but not flights or living costs. The deadline to apply is the thirtieth of October.</p>
+      <p><b>Hana:</b> What about language requirements?</p>
+      <p><b>Adviser:</b> For both universities, you need IELTS six point five overall, with no section below six.</p>
+      <p><b>Hana:</b> I got seven last month, so that's fine. One more thing — can I work part-time there?</p>
+      <p><b>Adviser:</b> In Australia, student visa holders can work up to forty-eight hours per fortnight during term time.</p>
+      <p><b>Hana:</b> Great. I'll prepare the application this week.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Listening · Section 4: تاريخ الألعاب الأولمبية</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">الأسئلة 31–40 · محاضرة بدون توقف</span></div>
+  <div class="card">
+    <div class="btnrow"><button class="btn btn-navy" data-explay="ex3s4">▶ استمع للقسم 4</button><button class="btn btn-ghost" data-exstop>إيقاف</button><span class="small">محاضرة تاريخية — تواريخ متتابعة من 776 ق.م لليوم.</span></div>
+    <div id="quiz-ex3-l4" data-start="30"></div>
+    <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-l4">صحّح القسم 4</button><span class="score" id="score-quiz-ex3-l4" aria-live="polite"></span></div>
+    <details><summary>النص الكامل (Transcript) — افتحه بعد ما تصحّح بس</summary><div class="inside model">
+      <p>The Olympic Games have a history stretching back nearly three thousand years. The first recorded Games were held in 776 BC at Olympia in Greece, and for almost twelve centuries they took place every four years. They were finally banned in AD 393 by the Roman emperor, who disapproved of their religious origins. The Games were revived in the nineteenth century by a French educator, Pierre de Coubertin, who believed sport could promote peace between nations. The first modern Olympics took place in Athens in 1896, with 241 athletes from fourteen countries — all of them men. Women competed for the first time at the Paris Games of 1900, in sports such as tennis and golf. The famous Olympic rings were designed in 1913, their five colours representing the inhabited continents of the world. The torch relay, in which a flame is carried from Olympia to the host city, was introduced later, at the Berlin Games of 1936. Three Games were cancelled because of the two world wars — those of 1916, 1940 and 1944 — and a separate Winter Olympics began in 1924. Today, the Games attract more than ten thousand athletes from over two hundred nations.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Reading · النص 1: أضواء الشمال</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 1–13 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>The Northern Lights</h3>
+    <p>The aurora borealis, or northern lights, is one of nature's most spectacular sights: curtains of green, pink and purple light dancing across the night sky. The phenomenon is caused by particles from the Sun. When solar winds reach the Earth, some of these particles are drawn towards the magnetic poles, where they collide with gases in the upper atmosphere. These collisions release energy in the form of light.</p>
+    <p>The lights are most often seen in a ring around the North Pole, in countries such as Norway, Iceland, Canada and Finland. They are best viewed in winter, when nights are longest, and away from the lights of cities. The strength of the display varies considerably: it follows the Sun's eleven-year cycle of activity, so some years offer far better viewing than others.</p>
+    <p>For centuries, the lights inspired myths and legends. The Vikings believed they were reflections from the armour of female warriors, while in Finland it was said that an arctic fox, sweeping snow into the sky with its tail, created them. Today, aurora tourism has become a significant industry, and scientists study the lights to understand the Sun's effects on our planet.</p>
+  </article>
+  <div id="quiz-ex3-r1" data-start="0"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-r1">صحّح النص 1</button><span class="score" id="score-quiz-ex3-r1" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Reading · النص 2: قصة الشاي</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 14–26 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>Tea: The Drink That Changed Trade</h3>
+    <p><b>A.</b> According to Chinese legend, tea was discovered by the emperor Shen Nung in 2737 BC, when leaves from a wild tea bush fell into a pot of water he was boiling, giving it a pleasant flavour. Whether or not the story is true, tea was certainly being drunk in China more than two thousand years ago, and Buddhist monks later carried it to Japan, where it became central to an elaborate ceremony.</p>
+    <p><b>B.</b> Tea reached Europe in the seventeenth century through Portuguese and Dutch traders. In Britain, it was popularised in the 1660s by Catherine of Braganza, the Portuguese wife of King Charles II, at a time when tea was so expensive that only the wealthy could afford it. Because the government taxed tea heavily, smuggling became a huge business: by some estimates, more tea entered Britain illegally than legally.</p>
+    <p><b>C.</b> Tea also played a surprising role in politics. In 1773, American colonists, protesting against a British tax on tea, threw chests of it into Boston Harbor — the famous Boston Tea Party, one of the events that led to the American Revolution. In the nineteenth century, fast sailing ships called clippers raced each other to bring the new season's tea from China to London, and the first ship home won higher prices for its cargo.</p>
+    <p><b>D.</b> Britain's thirst for tea changed Asia as well. To reduce dependence on Chinese supplies, the British established tea plantations in Assam, in India, which soon rivalled China as a source. The tea bag, meanwhile, was a twentieth-century American invention: around 1908, the New York merchant Thomas Sullivan sent samples of tea to customers in small silk bags, and his customers, misunderstanding the idea, put the bags straight into hot water. Today, tea is the second most consumed drink in the world, after water — a remarkable journey for a few leaves in an emperor's pot.</p>
+  </article>
+  <div id="quiz-ex3-r2" data-start="13"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-r2">صحّح النص 2</button><span class="score" id="score-quiz-ex3-r2" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Reading · النص 3: غابة الأمازون</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">الأسئلة 27–40 · ~20 دقيقة</span></div>
+  <article class="passage">
+    <h3>The Amazon: A World Within a Forest</h3>
+    <p><b>A.</b> The Amazon rainforest covers some 5.5 million square kilometres of South America — an area larger than the whole of Western Europe. Around sixty per cent of it lies within Brazil, with the rest spread across eight other countries. It is by far the largest tropical rainforest remaining on Earth, and in many places it remains almost untouched by modern development.</p>
+    <p><b>B.</b> The forest's biological wealth is unmatched. Scientists estimate that it is home to about ten per cent of all the species known on the planet, including around 40,000 plant species and 1,300 kinds of birds. New species are still being discovered at a remarkable rate — on average, one every two days during some recent surveys — and many forest organisms have never been studied at all.</p>
+    <p><b>C.</b> The Amazon is often called "the lungs of the Earth", because its trees absorb enormous quantities of carbon dioxide and store more carbon than any other forest on the planet. The nickname is slightly misleading, however: scientists point out that most of the oxygen in the atmosphere is actually produced by tiny plants in the oceans. The forest's real climate importance lies in the carbon it keeps locked away, and in the rainfall it generates for farmland far to the south.</p>
+    <p><b>D.</b> The forest is also home to people: around 400 indigenous groups live within it, many with languages and traditions found nowhere else. Its plants have given the world more than food and timber: roughly a quarter of modern medicines contain compounds that were first identified in rainforest species, and researchers believe many more remain undiscovered.</p>
+    <p><b>E.</b> Yet the forest is shrinking. The main cause of deforestation is the clearing of land for cattle ranching, followed by soybean farming, and it is estimated that about seventeen per cent of the original forest has been lost in the last fifty years. Because the Amazon stores so much carbon, its destruction would release vast amounts of greenhouse gases, which is why scientists argue that protecting it is not only Brazil's responsibility, but a global one.</p>
+  </article>
+  <div id="quiz-ex3-r3" data-start="26"></div>
+  <div class="btnrow"><button class="btn btn-primary" data-check="quiz-ex3-r3">صحّح النص 3</button><span class="score" id="score-quiz-ex3-r3" aria-live="polite"></span></div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Writing: ازدحام المدن</h2><span class="tag" style="background:var(--red-soft);color:var(--red)">Task 2 · Problem/Solution · 40 دقيقة · 250+ كلمة</span></div>
+  <div class="card">
+    <p class="en" style="font-weight:600">Traffic congestion is a growing problem in many cities. What are the causes of this problem, and what solutions can you suggest?</p>
+    <label class="flabel" for="ex3Essay">اكتب مقالك هون أولاً — وبعدين قارن مع النموذج:</label>
+    <textarea id="ex3Essay" class="exam-essay" rows="10" placeholder="Write your essay here... Causes paragraph, then Solutions paragraph."></textarea>
+    <p style="margin-top:8px">عدد الكلمات: <span class="wordcount en" id="ex3Count">0</span> / 250 على الأقل</p>
+    <details><summary>الإجابة المثالية (باند 9) — قارن، لا تحفظ</summary><div class="inside">
+      <div class="model">
+        <p>Traffic congestion has become one of the most frustrating features of modern city life. This essay will examine the main reasons behind the problem and propose several measures that could ease it.</p>
+        <p>The fundamental cause is the growth in car ownership. As incomes have risen, more families can afford one or even two cars, while city road networks have expanded far more slowly. The problem is made worse by urban design: in many cities, homes, offices and shops are spread far apart, so driving is the only practical option for most journeys. Finally, public transport in many places is overcrowded, unreliable or expensive, which pushes even reluctant drivers into their cars.</p>
+        <p>Several solutions could tackle these causes. Firstly, governments should invest in fast, affordable public transport: metro systems and dedicated bus lanes can move far more people than roads of the same width. Secondly, congestion charges, like the one introduced in London in 2003, discourage unnecessary car journeys into city centres and raise money for transport improvements. Thirdly, employers can encourage working from home and more flexible hours, which would spread demand and reduce the traditional rush hour.</p>
+        <p>In conclusion, congestion is mainly the result of rising car ownership combined with weak alternatives. A mixture of better public transport, charges for driving in city centres, and more flexible working patterns offers the most realistic way forward.</p>
+      </div>
+      <p class="small">ليش باند 9؟ انضباط Problem/Solution التام: فقرة أسباب (ثلاثة أسباب مرتبة) وفقرة حلول بترد على الأسباب نفسها نقطة بنقطة، وكل حل مدعوم بمثال أو آلية (London 2003, bus lanes). قارن مقالك: هل حلولك مرتبطة بأسبابك، ولا قائمتين منفصلتين؟</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><h2>الامتحان 3 — Speaking: شخص أثّر فيك</h2><span class="tag" style="background:var(--violet-soft);color:var(--violet)">Part 2 · دقيقة تحضير + دقيقتا كلام</span></div>
+  <div class="cuecard">
+    <p class="en" style="font-weight:700;font-size:1.08rem">Describe a person who has had a big influence on your life.</p>
+    <p class="en">You should say:</p>
+    <ul>
+      <li>who this person is</li>
+      <li>how you know them</li>
+      <li>what they have done</li>
+      <li>and explain how they have influenced you.</li>
+    </ul>
+    <p class="small">احكي عن شخص حقيقي من حياتك — الصدق بيطلع أطلق من الاختراع. سجّل وقارن مع النموذج.</p>
+  </div>
+  <details><summary>إجابة مثالية (باند 8) — اسمعها بعد محاولتك</summary><div class="inside">
+    <p class="en">"The person who has probably had the biggest influence on my life is my English teacher at secondary school, Mrs Haddad. I had her for three years, from the age of fourteen to seventeen, which, looking back, were the years when I most needed guidance.</p>
+    <p class="en">What made her different from other teachers was that she treated us like adults. She never simply gave us answers; instead, she asked questions that forced us to think for ourselves. She also noticed that I enjoyed writing, and she encouraged me to enter a national essay competition — something I would never have dared to do on my own. I didn't win, but reaching the final round completely changed how I saw myself.</p>
+    <p class="en">Her influence is still with me today. Whenever I face a difficult decision, I hear her voice asking, 'But what do you think?' She taught me that confidence isn't something you're born with — it's something you build, one brave decision at a time."</p>
+    <div class="btnrow"><button class="speak-btn" data-say="The person who has probably had the biggest influence on my life is my English teacher at secondary school, Mrs Haddad. I had her for three years, from the age of fourteen to seventeen, which, looking back, were the years when I most needed guidance. What made her different from other teachers was that she treated us like adults. She never simply gave us answers; instead, she asked questions that forced us to think for ourselves.">🔊 اسمع النموذج</button></div>
+    <p class="small">ليش باند 8؟ قصة محددة بموقف واحد لا يُنسى (مسابقة المقال) بدل صفات عامة، تراكيب متقدمة طبيعية (which, looking back… / something I would never have dared to do)، وخاتمة بتربط الماضي بالحاضر — وهاد بالضبط اللي بيميّز Part 2 القوي.</p>
+  </div></details>
+  <div class="card">
+    <h3>أسئلة Part 3 مرتبطة (تدرّب عليها بصوت عالي)</h3>
+    <ul class="tight en" style="text-align:left">
+      <li>Who has a greater influence on young people today: parents, teachers, or celebrities? Why?</li>
+      <li>What qualities make someone a good role model?</li>
+      <li>Do you think social media influencers are good role models for teenagers?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="card">
+    <h3>🏁 نتيجة الامتحان 3</h3>
+    <p>صحّحت أقسام الاستماع الأربعة ونصوص القراءة الثلاثة؟ اضغط الزر لمجموع علامتك من 80 (40 استماع + 40 قراءة) وتقدير الباند التقريبي للمهارتين. الكتابة والمحادثة قيّمهن مقابل النماذج فوق.</p>
+    <div class="btnrow"><button class="btn btn-amber" data-examscore="3">احسب نتيجة الامتحان 3</button><span class="score" id="ex3ScoreOut" aria-live="polite"></span></div>
+    <div class="tip good" style="margin-top:12px"><b>خلّصت الامتحانات الثلاثة؟</b> نمط أخطائك هو خريطتك: إذا غلطك متكرر بنوع واحد (أرقام؟ True/False/Not Given؟ مفردات؟) ارجع لقسم المهارة نفسها بالموقع واشتغل عليه أسبوع، وبعدين أعد الامتحان نفسه — المفروض علامتك تطلع بشكل واضح.</div>
+  </div>
+</section>
+</div>
+
+</div>
+
 <footer>
   <p>IELTS مكثّف — ادرس بذكاء: تقنية الامتحان أولاً، وتدريب مقاس كل يوم. بالتوفيق بالباند اللي بدك ياه 🎓</p>
 </footer>
@@ -1328,6 +1847,288 @@ var QUIZZES={
  {q:"Critics' main objection is that launches…",o:["are too slow","produce large emissions for brief entertainment","are too quiet"],a:1,e:"انبعاثات كبيرة مقابل دقائق ترفيه، وفلوس ممكن تنحل فيها مشاكل الأرض أولاً."},
  {q:"The writer presents the debate as…",o:["settled in favour of tourism","settled against tourism","an open, deeper question about exploration"],a:2,e:"النص بيعرض الطرفين وبيختم بسؤال مفتوح عن قيمة الاستكشاف نفسه."}
 ],
+"quiz-ex1-l1":[
+ {q:"The morning tour leaves at…",o:["9:30","10:30","2:00"],a:0,e:"الجولة الصباحية 9:30؛ الـ2:00 هي جولة بعد الظهر. الفخ الكلاسيكي: ذكر وقتين، وإنت بتلتقط اللي سمعته أخيراً."},
+ {q:"The group will be back by…",o:["12:30","1:30","2:00"],a:0,e:"الجولة 3 ساعات وتنطلق 9:30 — يعني الرجوع 12:30. أسئلة الحساب البسيط بتيجي كثير بـSection 1."},
+ {q:"The stop at the castle lasts…",o:["20 minutes","30 minutes","40 minutes"],a:2,e:"التوقف عند القلعة 40 دقيقة؛ الـ20 دقيقة هي توقف الجسر القديم. لا تخلط بين التوقفين."},
+ {q:"The stop at the old bridge lasts about…",o:["40 minutes","20 minutes","15 minutes"],a:1,e:"توقف أقصر (a shorter stop) مدته 20 دقيقة تقريباً عند الجسر القديم."},
+ {q:"An adult ticket costs…",o:["£12","£20","£24"],a:2,e:"الكبار 24 جنيه. الـ12 سعر الأطفال والـ20 سعر الطلاب — ثلاثة أسعار بنفس المحادثة، دوّن كل واحد مع صاحبه."},
+ {q:"A child ticket costs…",o:["£24","£12","£6"],a:1,e:"الأطفال بنصف السعر: نصف 24 = 12. الامتحان بيحب يختبر إنك حسبت النصف، مش بس سمعت الرقم."},
+ {q:"With a student card, the ticket costs…",o:["£24","£20","£18"],a:1,e:"الطلاب بيدفعوا 20 مع بطاقة طالب. معلومة إضافية انقالت بسرعة بعد سعر الأطفال — خليك مركز لآخر المحادثة."},
+ {q:"The tour starts from…",o:["the post office car park","the main bus station","the castle entrance"],a:1,e:"الانطلاق من محطة الباص الرئيسية، مقابل مكتب البريد. مكتب البريد علامة مكان، مش نقطة الانطلاق."},
+ {q:"Passengers should arrive … before departure.",o:["10 minutes","15 minutes","30 minutes"],a:1,e:"الوصول قبل 15 دقيقة على الأقل. هيك تعليمات بتيجي دايماً بنهاية حجوزات Section 1."},
+ {q:"The booking name is…",o:["Doyle","Doyel","Boyle"],a:0,e:"اتهجّت حرف حرف: D-O-Y-L-E. أسماء العائلات بالاستماع لازم تنكتب بنفس لحظة التهجئة."}
+],
+"quiz-ex1-l2":[
+ {q:"The visitor centre opened in…",o:["1998","2008","2018"],a:1,e:"افتتح المركز سنة 2008. تواريخ الافتتاح من أكثر أسئلة Section 2 تكراراً."},
+ {q:"The centre welcomes about … visitors a year.",o:["16,000","60,000","600,000"],a:1,e:"حوالي ستين ألف زائر سنوياً (sixty thousand). فرّق بين sixty وsixteen وsix hundred thousand بالنطق."},
+ {q:"The guided walks cost…",o:["nothing for everyone","£5 for adults, and are free for children under twelve","£15 for adults"],a:1,e:"دخول المركز نفسه مجاني، بس الجولات المصحوبة بـ5 جنيه للكبار ومجانية للأطفال تحت 12. الفخ: خلط «الدخول مجاني» بـ«كل شي مجاني»."},
+ {q:"In spring, visitors can see … on the cliffs.",o:["grey seals","puffins","dolphins"],a:1,e:"بالربيع بتشوف طيور البفن (puffins) على المنحدرات شمال المركز. الفقاريات الرمادية (seals) موسمها الخريف."},
+ {q:"In autumn, grey seals come to the beach…",o:["to feed on fish","to escape storms","to give birth"],a:2,e:"آلاف الفقاريات الرمادية بتيجي بالخريف للولادة على الشاطئ (to give birth)."},
+ {q:"The observation tower is open from…",o:["9 to 5","10 to 4","10 to 6"],a:1,e:"برج المراقبة من 10 الصبح لـ4 العصر. الـ5 هي وقت إغلاق محل الهدايا — أرقام الأماكن المختلفة بتتخلط بسرعة."},
+ {q:"The coastal path is closed beyond the lighthouse because of…",o:["repairs to the lighthouse","storm damage","nesting birds"],a:1,e:"المسار مقفل بعد المنارة بسبب أضرار العاصفة (storm damage)، لحد شهر مارس. المنارة علامة مكان بس، مش سبب الإغلاق."},
+ {q:"The café serves hot food until…",o:["3:30","4:00","5:00"],a:0,e:"الأكل الساخن لحد 3:30. الـ4 إغلاق برج المراقبة والـ5 إغلاق محل الهدايا — ثلاث مواعيد لثلاثة أماكن."},
+ {q:"The gift shop closes at…",o:["4 o'clock","5 o'clock","6 o'clock"],a:1,e:"محل الهدايا بيسكّر 5. آخر معلومة زمنية بالإعلان — لا تفقد تركيزك بنهاية المونولوج."},
+ {q:"Boat trip tickets are sold at…",o:["the café","the gift shop","the information desk"],a:2,e:"تذاكر رحلات القارب لجزيرة الفقاريات من مكتب المعلومات (information desk)، والقوارب بتطلع كل ساعة حسب الطقس."}
+],
+"quiz-ex1-l3":[
+ {q:"Dr Carter said the outline's structure was fine, but the students need…",o:["a new topic","more data","a shorter presentation"],a:1,e:"المشرفة قالت البنية منيحة (structure is fine) بس بدهم بيانات أكثر، واقترحت إحصاءات تقرير مجلس المدينة. لا تنخدع بكلمة structure وتختارها مشكلة."},
+ {q:"The percentage of household waste recycled in the students' city is…",o:["38%","45%","58%"],a:0,e:"مدينتهم 38% بس. الـ45% هي المعدل الوطني — سؤال المقارنة بين رقمين متقاربين."},
+ {q:"The national average recycling rate is…",o:["38%","45%","54%"],a:1,e:"المعدل الوطني 45%، وEmma لاحظت إنها مقارنة منيحة للشريحة الثانية."},
+ {q:"Emma will prepare…",o:["the section about plastic","the introduction and the conclusion","all of the slides"],a:1,e:"Emma بتعمل المقدمة والخاتمة، وBen بياخد قسم البلاستيك. توزيع المهام هو قلب أسئلة Section 3."},
+ {q:"Maya is now responsible for…",o:["plastic","the introduction","glass and metal"],a:2,e:"Maya بدّلت مع Ben وصارت مسؤولة عن الزجاج والمعدن. انتبه: كانت على البلاستيك وبدّلت — الإجابة هي المهمة النهائية."},
+ {q:"Maya swapped sections because she…",o:["visited the recycling plant last week","dislikes the plastic topic","was asked by Dr Carter"],a:0,e:"السبب المعلن: زارت مصنع إعادة التدوير الأسبوع الماضي، فصار عندها مادة جاهزة عن الزجاج والمعدن."},
+ {q:"The presentation itself takes place on…",o:["Friday the 18th","Friday the 20th","Wednesday the 22nd"],a:1,e:"العرض نفسه يوم الجمعة 20. الأربعاء هو موعد تسليم الشرائح، مش العرض."},
+ {q:"Dr Carter wants the slides by…",o:["Tuesday evening","Thursday evening","Wednesday evening"],a:2,e:"الشرائح مطلوبة مساء الأربعاء لتراجعهم. الخميس كان الموعد الأصلي واتغيّر."},
+ {q:"The deadline was moved forward because Dr Carter…",o:["booked the room earlier","is away on Thursday","wanted more data"],a:1,e:"الموعد اتقدّم لأن المشرفة مسافرة/مش موجودة الخميس (she's away on Thursday). تغيير المواعيد مع سببها فخ ثابت بـSection 3."},
+ {q:"The students agree to meet in the library on…",o:["Monday at 3","Tuesday at 3","Tuesday at 5"],a:1,e:"اتفقوا على الثلاثاء الساعة 3 بالمكتبة لتجميع الشغل، وBen بيحجز غرفة دراسة."}
+],
+"quiz-ex1-l4":[
+ {q:"The earliest bicycle appeared in…",o:["1817","1860","1885"],a:0,e:"أول نسخة ظهرت 1817 بألمانيا. محاضرات Section 4 التاريخية بتمشي زمنياً — رتّب التواريخ وانت بتسمع."},
+ {q:"The first bicycle was made entirely of…",o:["iron","wood","steel"],a:1,e:"كانت خشبية بالكامل وبدون دواسات. الحديد إجا مع تصميم boneshaker اللاحق."},
+ {q:"The rider of the first bicycle moved it…",o:["with pedals","with a small engine","with his feet"],a:2,e:"الراكب كان يدفعها برجليه (pushed it along with his feet) — عشان هيك اسمها running machine."},
+ {q:"Pedals were first attached to the front wheel in…",o:["Germany in the 1820s","France in the 1860s","Britain in the 1870s"],a:1,e:"الدواسات انضافت بفرنسا بالستينيات من القرن التاسع عشر، على العجلة الأمامية مباشرة."},
+ {q:"The design was nicknamed the 'boneshaker' because…",o:["it was made in France","its iron frame and wooden wheels made it uncomfortable on rough roads","it was extremely fast"],a:1,e:"الاسم إجا من اهتزازها المؤلم: هيكل حديد وعجلات خشب على طرق وعرة. سبب التسمية بينقال صراحة بالمحاضرة."},
+ {q:"The penny-farthing's front wheel could be up to … across.",o:["one metre","one and a half metres","two metres"],a:1,e:"العجلة الأمامية العملاقة وصلت متر ونص. الحجم الأكبر كان يعني سرعة أعلى — وخطر أعلى."},
+ {q:"The penny-farthing was dangerous because a rider who stopped suddenly could…",o:["be thrown over the handlebars","break the chain","burst a tyre"],a:0,e:"الخطر: الانقلاب فوق المقود (thrown over the handlebars) عند التوقف المفاجئ، لارتفاع مقعد الراكب."},
+ {q:"The 'safety bicycle' appeared in…",o:["1817","1870","1885"],a:2,e:"دراجة الأمان الحديثة 1885: عجلتين متساويتين وسلسلة للعجلة الخلفية. آخر تاريخ بالمحاضرة وأهمها."},
+ {q:"On the safety bicycle, the chain drove…",o:["the front wheel","the rear wheel","both wheels"],a:1,e:"السلسلة بتدير العجلة الخلفية — عكس تصميم الدواسات الأمامية القديم. قارن بين التصميمين."},
+ {q:"According to the lecture, the bicycle gave many women…",o:["cheaper transport for their children","a new sense of freedom and independent travel","jobs in bicycle factories"],a:1,e:"الأثر الاجتماعي الختامي: الدراجة منحت كثير نساء حرية التنقل باستقلالية لأول مرة."}
+],
+"quiz-ex1-r1":[
+ {q:"The Aztecs also used cacao beans as…",o:["medicine","money","jewellery"],a:1,e:"النص صريح: used the beans as money — قيمة الكاكاو العالية خلّته عملة متداولة."},
+ {q:"Cacao reached Europe in…",o:["the fifteenth century","the eighteenth century","the sixteenth century"],a:2,e:"المستكشفون الإسبان جلبوه بالقرن السادس عشر (the sixteenth century). انتبه لترتيب القرون بالإنجليزي."},
+ {q:"Europeans changed the drink by adding…",o:["milk","sugar","chilli"],a:1,e:"الأوروبيون أضافوا السكر فحوّلوا الطعم المر. الفلفل الحار (chilli) كان بوصفة الأزتك الأصلية — فخ الخلط بين الثقافتين."},
+ {q:"TRUE / FALSE / NOT GIVEN: The first modern chocolate bar was sold in 1847.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — مذكور حرفياً: شركة Fry's باعت أول لوح شوكولاتة حديث سنة 1847."},
+ {q:"Today, most of the world's cacao is grown in…",o:["South America","Europe","West Africa"],a:2,e:"غرب أفريقيا (ساحل العاج وغانا). الفخ: أصل الشجرة أمريكا الوسطى والجنوبية، بس الإنتاج الحالي الأكبر بأفريقيا — الأصل مش الإنتاج."},
+ {q:"The drink made by the Maya and Aztecs was…",o:["sweet and milky","bitter, mixed with spices and chilli","served cold with ice"],a:1,e:"مشروب مر (bitter drink) مخلوط بتوابل وفلفل حار. الحلاوة والحليب إضافات أوروبية لاحقة."},
+ {q:"TRUE / FALSE / NOT GIVEN: Cacao beans were worth more than gold to the Aztecs.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص قال الكاكاو كان قيّماً لدرجة صار عملة، بس ما قارنه بالذهب أبداً. لا تستعمل معرفتك العامة."},
+ {q:"When chocolate first arrived in Europe, it was…",o:["a drink for the rich","a cheap drink for factory workers","a medicine for children"],a:0,e:"ضل مشروب الأغنياء (a drink for the rich) بينقدّم ببيوت شوكولاتة خاصة، قبل ما الآلات ترخّصه."},
+ {q:"TRUE / FALSE / NOT GIVEN: Fry's was the first company to add sugar to chocolate.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص نسب إضافة السكر للأوروبيين عموماً؛ Fry's مذكورة بس كصاحبة أول لوح صلب حديث (1847)."},
+ {q:"The great change of the nineteenth century was that…",o:["cacao trees were planted in Europe","new machines made solid chocolate bars cheaply","sugar became free"],a:1,e:"آلات جديدة خلّت إنتاج ألواح الشوكولاتة الصلبة رخيصاً — هاد التحول اللي طلّع الشوكولاتة من بيوت الأغنياء للجميع."},
+ {q:"TRUE / FALSE / NOT GIVEN: Ivory Coast grows more cacao than Ghana.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — البلدان انذكروا كمثالين على غرب أفريقيا بدون أي مقارنة بيناتهم. المقارنة غير الموجودة = Not Given دايماً."},
+ {q:"One serious problem facing cacao farmers is…",o:["very low incomes","too much rainfall","a shortage of land"],a:0,e:"دخل المزارعين منخفض جداً (very low incomes) — مذكور بآخر فقرة مع تهديد تغيّر المناخ."},
+ {q:"TRUE / FALSE / NOT GIVEN: Climate change threatens the regions where cacao trees grow best.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — مذكور حرفياً بآخر جملة: climate change threatens the regions where cacao trees grow best."}
+],
+"quiz-ex1-r2":[
+ {q:"The Public Libraries Act was passed in…",o:["1805","1850","1905"],a:1,e:"قانون المكتبات العامة البريطاني صدر 1850 — نقطة انطلاق النص كله."},
+ {q:"The 'radical' idea behind the Act was that…",o:["libraries should be built in every town","anyone, rich or poor, could borrow books free of charge","books should be printed more cheaply"],a:1,e:"الفكرة الثورية: أي شخص — غني أو فقير — بيقدر يستعير كتب مجاناً بالكامل (entirely free of charge)."},
+ {q:"Before the Act, ordinary workers…",o:["could borrow books freely","had almost no access to books","owned most private libraries"],a:1,e:"قبل القانون، أغلب المكتبات كانت للجامعات والكنائس والأندية الخاصة، والعمال العاديين تقريباً ما إلهم وصول للكتب."},
+ {q:"Andrew Carnegie paid for the construction of more than … library buildings.",o:["250","2,500","25,000"],a:1,e:"أكثر من 2,500 مبنى مكتبة بأمريكا وبريطانيا وخارجها. أصفار الأرقام الكبيرة فخ دائم."},
+ {q:"TRUE / FALSE / NOT GIVEN: Carnegie built libraries only in the United States.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص قال: the United States, Britain and beyond. كلمة only بالجملة بتكذّبها."},
+ {q:"Carnegie's condition for funding a library was that local councils had to…",o:["provide the land and agree to run the libraries","charge a small membership fee","name the building after him"],a:0,e:"شرطه: المجالس المحلية توفّر الأرض وتدير المكتبة — عشان تضل مؤسسة عامة مش نصب خاص."},
+ {q:"Membership fell sharply in the 2000s mainly because…",o:["libraries began closing on Sundays","reference questions could suddenly be answered at home in seconds","printed books became too expensive"],a:1,e:"الإنترنت خلّى أسئلة كانت تحتاج زيارة مكتبة تنجاوب بالبيت بثوانٍ — هاد سبب التراجع المذكور."},
+ {q:"TRUE / FALSE / NOT GIVEN: Library visitor numbers have fallen every year since 2000.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — العضوية نزلت بالألفينات، بس بآخر عقد كثير أنظمة مكتبات أبلغت عن ارتفاع أعداد الزوار (rising visitor numbers)."},
+ {q:"Modern libraries attract visitors again by offering services such as…",o:["free meals for all visitors","help with job applications and language classes","cinema screenings only"],a:1,e:"خدمات جديدة: إنترنت مجاني وتدريب كمبيوتر ومساعدة بطلبات الشغل ودروس لغة ومساحات دراسة — المكتبة غيّرت عرضها."},
+ {q:"Sociologists call the modern library a 'third place', meaning it is…",o:["the third library in each town","a shared public space, neither home nor work","a place that never closes"],a:1,e:"مكان ثالث: لا بيت ولا شغل — مساحة عامة مشتركة الكل فيها متساوون. المصطلح معرّف بنفس الفقرة."},
+ {q:"TRUE / FALSE / NOT GIVEN: All public libraries now lend more e-books than printed books.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص ما ذكر الكتب الإلكترونية أصلاً. غياب المعلومة الكامل = Not Given."},
+ {q:"According to librarians, their most important modern role is…",o:["lending books","helping people judge the quality of information","repairing old books"],a:1,e:"دورهم الأهم صار مساعدة الناس يقيّموا جودة المعلومات بعصر الفائض والتضليل — مش الإعارة نفسها."},
+ {q:"The writer concludes that the library…",o:["will definitely close within a century","has a talent for reinvention","no longer needs funding"],a:1,e:"الخاتمة: تاريخ المكتبة بيقترح موهبة بإعادة اختراع نفسها (a talent for reinvention) — ماتت بالعناوين عدة مرات وضلت تفتح أبوابها."}
+],
+"quiz-ex1-r3":[
+ {q:"In the summer research season, Antarctica's population rises to about…",o:["1,000","5,000","50,000"],a:1,e:"حوالي 1,000 بيضلوا بالشتاء المظلم، والعدد بيطلع لـ5,000 تقريباً بموسم أبحاث الصيف. الرقمين بنفس الجملة — اربط كل رقم بموسمه."},
+ {q:"TRUE / FALSE / NOT GIVEN: Some Antarctic valleys have had no rain or snow for nearly two million years.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — مذكور حرفياً بأول فقرة: some valleys have seen no rain or snow for nearly two million years."},
+ {q:"The first person to reach the South Pole was…",o:["Robert Scott","Roald Amundsen","Ernest Shackleton"],a:1,e:"النرويجي أموندسن وصل 14 ديسمبر 1911. سكوت وصل بعده ومات بالرجعة — وشاكلتون ما انذكر بالنص أصلاً."},
+ {q:"TRUE / FALSE / NOT GIVEN: Scott reached the South Pole before Amundsen.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص عكسه تماماً: سكوت وصل بعد خمسة أسابيع ولقى العلم النرويجي مرفوع."},
+ {q:"Scott arrived at the Pole … after Amundsen.",o:["five days","five weeks","five months"],a:1,e:"خمسة أسابيع بعده (five weeks later). وحدة الزمن هي الفخ: days/weeks/months."},
+ {q:"The Antarctic Treaty was signed in…",o:["1959","1969","1991"],a:0,e:"المعاهدة 1959 من 12 دولة. الـ1991 هو بروتوكول مدريد اللي منع التعدين — تاريخان قريبان بنفس الفقرة."},
+ {q:"TRUE / FALSE / NOT GIVEN: The Antarctic Treaty was signed by twelve nations.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — مذكور صراحة: twelve nations signed the Antarctic Treaty."},
+ {q:"TRUE / FALSE / NOT GIVEN: The treaty system allows mining under strict environmental rules.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — بروتوكول مدريد 1991 حظر التعدين (prohibited mining)، مش نظّمه بشروط."},
+ {q:"Ice cores allow scientists to reconstruct the atmosphere of up to … ago.",o:["8,000 years","80,000 years","800,000 years"],a:2,e:"فقاعات هواء قديمة بأنوية الجليد بتوصل لـ800,000 سنة. أصفار الرقم هي السؤال فعلياً."},
+ {q:"The hole in the ozone layer was revealed by Antarctic research in…",o:["1975","1985","1995"],a:1,e:"اكتُشف ثقب الأوزون 1985 بأبحاث أنتاركتيكا، وأدى لحظر عالمي للكيماويات المسببة."},
+ {q:"Which is the best heading for paragraph D?",o:["A natural laboratory for climate science","The race to the South Pole","Rules for visitors"],a:0,e:"الفقرة D عن أنوية الجليد والأوزون — أبحاث مناخ. سباق القطب فقرة B وقواعد الزوار مش موجودة بالنص."},
+ {q:"According to the writer, the greater threat to Antarctica is…",o:["tourism","climate change","scientific research"],a:1,e:"النص صريح: السياحة مقلقة بس التهديد الأكبر (the greater threat) هو تغيّر المناخ وذوبان الرفوف الجليدية."},
+ {q:"TRUE / FALSE / NOT GIVEN: More tourists visit Antarctica each year than scientists.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص قال أعداد السياح بتنمو بسرعة، بس ما أعطى رقماً نقارنه بعدد العلماء (1,000–5,000)."},
+ {q:"The writer's main point in the final paragraph is that…",o:["Antarctica is too remote to affect anyone","what happens in Antarctica matters to coastal cities everywhere","tourism should be banned completely"],a:1,e:"جليد أنتاركتيكا بيحبس ماء بيكفي يرفع مستوى البحر أمتار — فاللي بيصير بآخر الدنيا بيهم المدن الساحلية كلها."}
+],
+"quiz-ex2-l1":[
+ {q:"The caller wants the apartment for a week in…",o:["July","August","September"],a:1,e:"أسبوع بشهر أغسطس (August). شهور الصيف بتتشابه بالنطق السريع — ركّز على أول حرف."},
+ {q:"The Rose Street apartment has … bedrooms.",o:["one","two","three"],a:1,e:"شقة روز ستريت غرفتين. شقة ليث غرفة وحدة بس أكبر — لا تبدّل المواصفات بين الشقتين."},
+ {q:"The Rose Street apartment costs … for the week.",o:["£520","£650","£750"],a:1,e:"شقة الوسط 650 جنيه للأسبوع. الـ520 سعر شقة ليث الأرخص."},
+ {q:"The Leith apartment costs … for the week.",o:["£520","£650","£420"],a:0,e:"ليث بـ520 — أرخص بـ130 من شقة الوسط رغم إنها أكبر، لأنها أبعد عن المركز."},
+ {q:"The Leith apartment is near…",o:["the city centre","the airport","the harbour"],a:2,e:"ليث جنب الميناء (near the harbour). الوسط (city centre) وصف روز ستريت — الفخ تبادل الأوصاف."},
+ {q:"For the Rose Street apartment, parking is…",o:["free and private","not provided, but there is a public car park two minutes away","available for £100"],a:1,e:"ما في موقف خاص (I'm afraid not)، بس في موقف عام على بعد دقيقتين. إجابة «مش متوفر بس في بديل» نمط ثابت."},
+ {q:"The Rose Street apartment is…",o:["on the ground floor","on the second floor, with no lift","on the third floor, and there is a lift"],a:2,e:"بالطابق الثالث وفي مصعد (there is a lift). معلومتين بجملة وحدة — دوّن الثنتين."},
+ {q:"Guests collect the keys from the office on…",o:["Rose Street","George Street","Leith harbour"],a:1,e:"المفاتيح من مكتب الشركة بشارع جورج. روز ستريت عنوان الشقة، مش المكتب — فخ عنوانين."},
+ {q:"On the last day, guests must leave by…",o:["10 a.m.","12 noon","3 p.m."],a:0,e:"المغادرة قبل 10 الصبح. الـ3 هي وقت الوصول (check-in) — أوقات الوصول والمغادرة بتتخلط دايماً."},
+ {q:"The required deposit is…",o:["£50","£100","£200"],a:1,e:"تأمين 100 جنيه بيرجع إذا ما في أضرار. شرط الإرجاع مذكور بنفس الجملة."}
+],
+"quiz-ex2-l2":[
+ {q:"The market is open every…",o:["Saturday, 9 to 3","Sunday, 8 to 2","Sunday, 9 to 2"],a:1,e:"كل يوم أحد من 8 الصباح لـ2 الظهر. خيارات متقاربة عمداً — دوّن اليوم والوقتين مع بعض."},
+ {q:"This week there are over … stalls.",o:["14","40","24"],a:1,e:"أكثر من 40 كشك ببيع أكل محلي: خبز وجبن وخضار."},
+ {q:"Parking is free before…",o:["8 o'clock","2 o'clock","10 o'clock"],a:2,e:"الوقوف مجاني قبل 10؛ بعدها بيكلف جنيهين. الـ8 والـ2 هن أوقات فتح السوق وإغلاقه — فخ إعادة تدوير الأرقام."},
+ {q:"After ten o'clock, parking costs…",o:["£1","£2","£5"],a:1,e:"جنيهين بعد العشرة. سعر صغير بينقال بسرعة بنص الجملة — لا يفوتك."},
+ {q:"The cooking demonstration starts at…",o:["11 o'clock","10 o'clock","12 o'clock"],a:0,e:"عرض الطبخ الساعة 11 عند المدخل، مع الشيف المحلي Marco Ruiz (باستا طازجة)."},
+ {q:"At the demonstration, Marco Ruiz will show how to make…",o:["fresh bread","fresh pasta","pizza"],a:1,e:"باستا طازجة. الخبز من منتجات الأكشاك، مش موضوع العرض."},
+ {q:"The new stall this week sells…",o:["honey","flowers","cheese"],a:0,e:"كشك جديد (Greenhill Farm) بيبيع عسل محلي، جنب كشك الورد. الجبن منتج قديم بالسوق."},
+ {q:"The children's storytelling session is at…",o:["11:30 in the café","12:30 in the blue tent","1:30 by the entrance"],a:1,e:"حكايات الأطفال 12:30 بالخيمة الزرقاء ومجانية. الوقت والمكان بينقالوا مع بعض — اربطهم."},
+ {q:"Next Sunday the market will close at one o'clock because of…",o:["bad weather","a charity run","a public holiday"],a:1,e:"إغلاق مبكر استثنائي بسبب سباق خيري (charity run) بمركز البلد. انتبه: هاد عن الأحد الجاي، مش اليوم."},
+ {q:"Dogs at the market…",o:["are not allowed","must stay in cars","must be kept on a lead"],a:2,e:"الكلاب مرحّب فيها بس لازم تكون مربوطة بسلسلة (on a lead) — مسموحة بشرط، مش ممنوعة."}
+],
+"quiz-ex2-l3":[
+ {q:"The topic Sara prefers is…",o:["social media and advertising","food waste in supermarkets","online shopping habits"],a:1,e:"سارة بتفضّل هدر الطعام بالسوبرماركتات. الموضوع الثاني (سوشال ميديا) كان مجرد خيار مطروح."},
+ {q:"Sara's worry about her preferred topic is that…",o:["it is too broad","there may not be enough research on it","her supervisor dislikes it"],a:1,e:"قلقها: ما في أبحاث كفاية عنه. المشرفة طمّنتها إن الأبحاث عم تتزايد."},
+ {q:"The Waste Institute report surveyed … supermarkets.",o:["20","200","2,000"],a:1,e:"تقرير معهد الهدر مسح 200 سوبرماركت. رقم دائري بينقال بنبرة عادية — دوّنه فوراً."},
+ {q:"Dr Hughes suggests … interviews.",o:["two or three, with students","five or six, with store managers","twenty, with customers"],a:1,e:"اقترحت 5–6 مقابلات مع مدراء المتاجر، بالإضافة لاستبيان للزبائن. العدد والأشخاص بينقالوا بجملة وحدة."},
+ {q:"The questionnaire should be given to…",o:["customers","lecturers","farmers"],a:0,e:"الاستبيان للزبائن (customers)، والمقابلات للمدراء — أداتين لجمهورين مختلفين."},
+ {q:"The dissertation should be … words long.",o:["6,000","8,000","10,000"],a:1,e:"ثمانية آلاف كلمة. أرقام أطوال الأبحاث من كلاسيكيات Section 3."},
+ {q:"The word limit does NOT include…",o:["the title page","the bibliography","the introduction"],a:1,e:"قائمة المراجع (bibliography) برا العدّ. فخ: «not including» — الانتباه للنفي أهم من الرقم."},
+ {q:"The draft research proposal is due on…",o:["3 November","30 November","3 December"],a:0,e:"مسودة مقترح البحث 3 نوفمبر. الـ15 مايو هو التسليم النهائي — موعدين بعيدين بنفس الحديث."},
+ {q:"The final submission date is…",o:["15 March","15 May","5 May"],a:1,e:"التسليم النهائي 15 مايو. مارس ما انذكر — اختراع الخيارات من أشهر الفخاخ."},
+ {q:"Sara can use data from her summer job if…",o:["she never can","her employer gives written permission","she changes the shop's name"],a:2,e:"مسموح بشرط إذن كتابي من صاحب الشغل (written permission). «نعم بشرط» إجابة أخلاقيات البحث النموذجية."}
+],
+"quiz-ex2-l4":[
+ {q:"Most volcanoes occur…",o:["in the middle of oceans only","at the edges of tectonic plates","under deserts"],a:1,e:"أغلب البراكين عند حواف الصفائح التكتونية، وين بتنزلق صفيحة تحت ثانية."},
+ {q:"As the lower plate sinks,…",o:["rock melts and rises","rock cools and hardens","the plates move apart"],a:0,e:"الصخر بيذوب وبيصعد لسطح الأرض وبينفجر. تسلسل العملية بترتيب المحاضرة نفسه."},
+ {q:"The Ring of Fire surrounds…",o:["the Atlantic Ocean","the Pacific Ocean","the Indian Ocean"],a:1,e:"حلقة النار حوالين المحيط الهادئ (Pacific). اسم المنطقة وموقعها بينقالوا مع بعض."},
+ {q:"The Ring of Fire contains about … of all active volcanoes.",o:["25%","50%","75%"],a:2,e:"حوالي 75% من براكين العالم النشطة. أكبر نسبة بالمحاضرة — أكيد عليها سؤال."},
+ {q:"Slow rivers of lava…",o:["kill many people every year","rarely kill people, but can destroy buildings","are completely harmless"],a:1,e:"الحمم البطيئة نادراً ما تقتل ناس، بس بتدمّر مباني. التمييز بين الخطر على الأرواح والخطر على الممتلكات."},
+ {q:"Mount St Helens erupted in…",o:["1908","1980","2008"],a:1,e:"انفجار جبل سانت هيلينز بأمريكا 1980 — المثال الرئيسي بالمحاضرة للانفجارات العنيفة."},
+ {q:"The Mount St Helens eruption killed … people.",o:["17","57","570"],a:1,e:"57 شخص. أرقام الضحايا بتتلخبط مع رقم السنة إذا ما دوّنت فوراً."},
+ {q:"Which is NOT mentioned as a way of monitoring volcanoes?",o:["measuring tiny earthquakes","measuring gases escaping from the crater","measuring rainfall in nearby towns"],a:2,e:"الطرق المذكورة: زلازل صغيرة وتغيّر شكل الجبل وغازات الفوهة. الأمطار ما انذكرت — أسئلة NOT بتختبر شو سمعت فعلاً."},
+ {q:"Warning signs often allow evacuations to be ordered…",o:["a few minutes in advance","days in advance","only after eruptions begin"],a:1,e:"علامات الرصد بتسمح بالإخلاء قبل أيام (days in advance) — هاي قيمة الرصد العملية."},
+ {q:"Millions of people live near volcanoes mainly because…",o:["the weather is warmer","volcanic soil is extremely fertile","land there is expensive"],a:1,e:"التربة البركانية خصبة جداً وممتازة للزراعة — الناس بتقبل الخطر مقابل الأرض الغنية."}
+],
+"quiz-ex2-r1":[
+ {q:"A disadvantage of papyrus was that…",o:["it was too heavy to carry","it could only be produced in Egypt and became brittle","it could not be written on"],a:1,e:"النص بيقول إنه خفيف وسهل الحمل (ميزة!)، بس عيبه: إنتاجه محصور بمصر وبيصير هشّاً (brittle) مع العمر. فخ عكس الصفة."},
+ {q:"Cai Lun is traditionally credited with inventing paper in…",o:["105 BC","850 AD","105 AD"],a:2,e:"سنة 105 ميلادية (AD). انتبه: BC يعني قبل الميلاد — حرفان بيقلبوا الإجابة كلها."},
+ {q:"Cai Lun's mixture included fibres from…",o:["bark, cloth and fishing nets","silk and bamboo only","animal skins"],a:0,e:"لحاء شجر وقماش وشباك صيد خُلطت بالماء وجُففت. الجلود الحيوانية كانت مادة كتابة أوروبية قديمة، مش مكوّن بالوصفة."},
+ {q:"TRUE / FALSE / NOT GIVEN: Papermaking reached Europe before it reached the Islamic world.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص مرتب زمنياً: العالم الإسلامي بالقرن الثامن (سمرقند)، وأوروبا بعدها بعدة قرون. الجملة عكست الترتيب."},
+ {q:"Today, the world's paper use…",o:["is higher than ever, despite computers","has almost disappeared","comes only from recycled material"],a:0,e:"رغم كل التوقعات، الاستهلاك أعلى من أي وقت مضى. التدوير حصة متنامية (an increasing share) — مش «فقط» من التدوير."},
+ {q:"Before paper, people in Europe wrote mainly on…",o:["clay tablets","animal skins","papyrus"],a:1,e:"الطين كان ببلاد ما بين النهرين والبردي بمصر؛ أوروبا استعملت جلود الحيوانات (animal skins). كل مادة مربوطة بمنطقتها."},
+ {q:"TRUE / FALSE / NOT GIVEN: Papyrus was heavy and difficult to carry.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص وصفه إنه light and easy to carry. الجملة قلبت الصفة — قارن حرفياً دايماً."},
+ {q:"TRUE / FALSE / NOT GIVEN: Cai Lun developed his paper-making method entirely on his own.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص ما قال إذا اشتغل لحاله أو بمساعدة حدا. تفصيلة معقولة بس غايبة = Not Given."},
+ {q:"Papermaking reached the Islamic world after…",o:["European traders arrived in China","Chinese prisoners taught the craft in Samarkand","paper was invented in Egypt"],a:1,e:"أسرى صينيون علّموا الحرفة بسمرقند بالقرن الثامن — هيك انتقل السر غرباً."},
+ {q:"Demand for paper exploded in the fifteenth century because…",o:["paper became cheaper to import","printing developed","schools opened across Europe"],a:1,e:"تطوّر الطباعة بالقرن الخامس عشر فجّر الطلب، وانتشرت مطاحن الورق بالقارة."},
+ {q:"TRUE / FALSE / NOT GIVEN: The first paper mill in Europe was built in Spain.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص قال المطاحن انتشرت عبر القارة بدون تحديد أول بلد أو مدينة."},
+ {q:"The paper produced by Cai Lun's method was…",o:["expensive but beautiful","cheap, smooth and easy to write on","strong but rough"],a:1,e:"النتيجة: رخيص وناعم وسهل الكتابة عليه (cheap, smooth and easy to write on) — ثلاث صفات بنهاية فقرة الطريقة."},
+ {q:"TRUE / FALSE / NOT GIVEN: Most of the world's paper now comes from recycled material.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص قال حصة متزايدة (an increasing share) من التدوير، مش الأغلبية. فرّق بين increasing وmost."}
+],
+"quiz-ex2-r2":[
+ {q:"Before printing, a hand-copied Bible could cost as much as…",o:["a horse","a house","a small village"],a:1,e:"الكتاب الواحد ممكن يكلف قد بيت، وبياخد فريق نُسّاخ ثلاث سنين. عشان هيك الكتب كانت نادرة."},
+ {q:"TRUE / FALSE / NOT GIVEN: Gutenberg was the first person in the world to use movable type.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — الحروف المتحركة سبقته: سيراميك بالصين (بي شنغ، 1040s) ومعدن بكوريا بالقرن الثالث عشر. إنجاز غوتنبرغ كان النظام الكامل."},
+ {q:"Bi Sheng's movable type was made of…",o:["wood","ceramic","gold"],a:1,e:"حروف سيراميكية بالصين بالعقد 1040. الخشب والذهب ما انذكروا كمادة حروف."},
+ {q:"Gutenberg developed his system in…",o:["Mainz","Paris","London"],a:0,e:"ماينتس بألمانيا حوالي 1440. باريس ولندن مدن انتشرت فيها الطباعة لاحقاً."},
+ {q:"Which was NOT part of Gutenberg's system?",o:["durable metal type","oil-based ink","an electric motor"],a:2,e:"نظامه: حروف معدن متين + حبر زيتي + مكبس لولبي مقتبس من عصر النبيذ. المحرك الكهربائي من قرن آخر تماماً."},
+ {q:"By 1480, presses were operating in more than … cities.",o:["20","200","2,000"],a:1,e:"أكثر من 200 مدينة بثلاثين سنة بس — سرعة الانتشار هي نقطة الفقرة C."},
+ {q:"TRUE / FALSE / NOT GIVEN: By 1500, European presses had produced more books than all the scribes of the previous thousand years.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — بين 8 و10 ملايين كتاب، أكثر مما أنتجه نُسّاخ الألف سنة السابقة مجتمعين (حسب ما بيقول النص)."},
+ {q:"TRUE / FALSE / NOT GIVEN: Gutenberg became extremely rich from his invention.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص ما تطرّق لثروته أبداً. معلومة «منطقية» تاريخياً بس مش بالنص."},
+ {q:"Print accelerated the progress of science because printed texts…",o:["were all written in Latin","could be compared and corrected exactly","were produced by scientists"],a:1,e:"النصوص المطبوعة بتتقارن وبتتصحح كلمة بكلمة — فلكي ببولندا بيقدر يدقق جداول زميله بإيطاليا بنفس النسخة."},
+ {q:"Cheap pamphlets most famously spread new arguments during…",o:["the Industrial Revolution","the Reformation","the Renaissance"],a:1,e:"الكتيبات الرخيصة حملت حجج الإصلاح الديني (the Reformation) لجماهير واسعة — المثال الأشهر بالنص."},
+ {q:"TRUE / FALSE / NOT GIVEN: Printing made most Europeans literate within a few years.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — معدلات معرفة القراءة طلعت تدريجياً عبر قرون لاحقة (only gradually). كلمة immediately/within a few years هي الكذبة."},
+ {q:"Which is the best heading for paragraph D?",o:["A revolution in ideas — and in error","How presses were built","The price of paper"],a:0,e:"الفقرة D عن آثار الطباعة: علم ودين ومحو أمية — وأيضاً نشر الخطأ والدعاية. العنوان لازم يغطي الوجهين."},
+ {q:"The writer's overall view of printing is that it…",o:["was entirely beneficial","spread truth and propaganda with equal efficiency","changed very little"],a:1,e:"الخاتمة: الطباعة نشرت الخطأ والدعاية بنفس كفاءة نشر الحقيقة — إرث ذو حدين (double-edged)."}
+],
+"quiz-ex2-r3":[
+ {q:"Coral reefs cover … of the ocean floor.",o:["less than one per cent","about ten per cent","over twenty-five per cent"],a:0,e:"أقل من 1% من قاع المحيط — ورغم هيك بتدعم ربع الأنواع البحرية. هالتناقض هو فكرة النص المركزية."},
+ {q:"Reefs support around … of all marine species.",o:["a tenth","a quarter","half"],a:1,e:"حوالي ربع (a quarter) كل الأنواع البحرية — تركيز حياة ما إله مثيل بالبحر."},
+ {q:"TRUE / FALSE / NOT GIVEN: Coral reefs are built by plants.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — بنّاؤوها حيوانات صغيرة اسمها polyps بتنتج هياكل حجرية. «المرجان نبات» مفهوم شائع وخاطئ."},
+ {q:"The Great Barrier Reef stretches for more than…",o:["230 kilometres","2,300 kilometres","23,000 kilometres"],a:1,e:"أكثر من 2,300 كم، ومكوّن من حوالي 3,000 شعبة منفصلة — أكبر بنية صنعها كائن حي."},
+ {q:"An estimated … people depend on reef fisheries for food or income.",o:["5 million","50 million","500 million"],a:2,e:"500 مليون إنسان بيعتمدوا على مصايد الشعاب ولو جزئياً. صفر زيادة أو نقص بيقلب الرقم."},
+ {q:"Reefs protect coastlines by…",o:["absorbing the energy of waves","raising the level of beaches","blocking all storms completely"],a:0,e:"بتمتص طاقة الأمواج وبتحمي الشواطئ من العواصف والتآكل — حواجز طبيعية، مش حماية مطلقة."},
+ {q:"Bleaching happens when corals…",o:["produce too many algae","expel the algae living inside their tissues","are eaten by fish"],a:1,e:"عند سخونة الماء، المرجان بيطرد الطحالب الملونة اللي عايشة بأنسجته وبتعطيه أغلب غذاءه — فبيبيضّ."},
+ {q:"The main trigger of bleaching is…",o:["unusually cold water","unusually warm water","strong winds"],a:1,e:"ماء أسخن من المعتاد (unusually warm). البرودة ما انذكرت كسبب ابيضاض."},
+ {q:"TRUE / FALSE / NOT GIVEN: Bleached coral always dies.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — بيقدر يتعافى إذا الضغط كان قصيراً (if the stress is brief)؛ الحرارة المطوّلة هي اللي بتقتل."},
+ {q:"Ocean acidification makes it harder for corals to…",o:["build their skeletons","find food","change colour"],a:0,e:"الحموضة المتزايدة بتصعّب بناء الهياكل الحجرية. الأكل واللون مشاكل من أسباب ثانية."},
+ {q:"TRUE / FALSE / NOT GIVEN: Tourism is the main cause of damage to coral reefs.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص ذكر السياحة كفائدة اقتصادية، وأسباب الضرر المذكورة: حرارة وحموضة وتلوث وصيد جائر، بدون تسمية «سبب رئيسي»."},
+ {q:"One scientific response to reef damage is…",o:["moving reefs to colder seas","breeding heat-resistant corals and replanting them","banning all fishing worldwide"],a:1,e:"تربية أصناف مرجان أقدر على تحمل الحرارة وإعادة زراعتها بالشعاب المتضررة."},
+ {q:"Evidence from marine reserves shows that reef life…",o:["never recovers","can rebound within about a decade","recovers within a week"],a:1,e:"المحميات البحرية أظهرت مراراً إن الحياة بتقدر ترجع خلال عقد تقريباً لما ينرفع الضغط."},
+ {q:"The writer's main message is that reefs are…",o:["important only for tourism","exceptionally valuable, but under serious threat","certain to disappear within ten years"],a:1,e:"قيمة استثنائية للحياة البحرية وللبشر، ومهددة جدياً — وبقاؤها مرتبط بسرعة إبطاء احترار المحيطات."}
+],
+"quiz-ex3-l1":[
+ {q:"The beginners' course starts on…",o:["2nd September","12th October","12th September"],a:2,e:"بيبدأ الثلاثاء 12 سبتمبر. September وOctober بيتشابهوا بالنطق — ركّز على بداية الكلمة."},
+ {q:"Classes run from…",o:["6 to 8 p.m.","7 to 9 p.m.","7:30 to 9:30 p.m."],a:1,e:"من 7 لـ9 مساءً، مرة وحدة بالأسبوع."},
+ {q:"The course fee is…",o:["£118","£180","£80"],a:1,e:"180 جنيه لـ12 أسبوع، وسعرها شامل كتاب الدورة. أرقام 80 و180 بتتلخبط بالسماع — اسمع الـhundred."},
+ {q:"The teacher comes from…",o:["Barcelona","Mexico City","Madrid"],a:2,e:"المعلمة Elena Vargas من مدريد تحديداً. برشلونة ومكسيكو سيتي مدن ناطقة بالإسبانية بس ما انذكروا — لا تجاوب من معرفتك."},
+ {q:"The maximum number of students per class is…",o:["12","40","14"],a:2,e:"14 طالب كحد أقصى. الـ12 هي عدد أسابيع الدورة — فخ تبادل الأرقام بين معلومتين بنفس المحادثة."},
+ {q:"Classes take place in…",o:["Room 4","Room 6","Room 16"],a:1,e:"الغرفة 6 بالطابق الثاني. أرقام الغرف والطوابق بتتلخبط — دوّن كل رقم مع مكانه."},
+ {q:"The fee can be paid…",o:["in two instalments of £90","in three instalments of £60","only in full, in advance"],a:0,e:"دفعتين: 90 هلق و90 قبل الأسبوع السادس. خيار التقسيط بينقال بعد السعر الكلي مباشرة."},
+ {q:"The school is located…",o:["next to the library","opposite the station","inside the station"],a:1,e:"المدرسة بشارع بريدج، مقابل المحطة (opposite the station). المقابلة مش المجاورة — حروف الجر المكانية أسئلة بحد ذاتها."},
+ {q:"Students need to bring…",o:["a textbook","a notebook","a dictionary"],a:1,e:"دفتر ملاحظات بس — كل المواد الثانية متوفرة، وكتاب الدورة مشمول بالرسوم أصلاً."},
+ {q:"To receive the certificate, students must attend at least…",o:["50% of classes","80% of classes","100% of classes"],a:1,e:"شهادة نهاية الدورة بتحتاج حضور 80% على الأقل. شرط النسبة بينقال بآخر المحادثة."}
+],
+"quiz-ex3-l2":[
+ {q:"The festival runs from…",o:["12 to 14 June","21 to 23 June","21 to 23 July"],a:1,e:"من الجمعة 21 للأحد 23 يونيو. الشهر واليوم بيتأكدوا بأيام الأسبوع الثلاثة اللي بتنذكر بعده."},
+ {q:"The festival opens on Friday with fireworks at…",o:["8:30","9:30","10:30"],a:1,e:"الألعاب النارية 9:30 مساء الجمعة فوق الميناء. الـ10:30 هي موكب الأطفال الأحد — وقتين لأيام مختلفة."},
+ {q:"The fireworks take place…",o:["over the harbour","over the stadium","over the town hall"],a:0,e:"فوق الميناء (over the harbour) — المهرجان كله مبني على موقع الميناء."},
+ {q:"The boat races begin on … at eleven o'clock.",o:["Friday","Saturday","Sunday"],a:1,e:"سباقات القوارب السبت 11. الجمعة للافتتاح والأحد للموكب — وزّع الفعاليات على أيامها."},
+ {q:"The number of boats taking part is…",o:["about twenty","more than thirty","over one hundred"],a:1,e:"أكثر من ثلاثين قارب هالسنة (more than thirty). كلمة over/more than جزء من الإجابة."},
+ {q:"The food market is held on…",o:["Harbour Road","Pier Road","the stadium car park"],a:1,e:"سوق الأكل بشارع الرصيف (Pier Road) بـ50 كشك. شارع الميناء هو اللي بيسكّر للمرور — لا تخلط."},
+ {q:"The children's parade leaves the town hall on … at 10:30.",o:["Saturday","Sunday","Friday"],a:1,e:"موكب الأطفال صباح الأحد 10:30 من مبنى البلدية. آخر فعالية مذكورة بترتيب الأيام."},
+ {q:"Tickets for the Saturday evening concert cost…",o:["nothing","£5","£10"],a:2,e:"أغلب حفلات المسرح الرئيسي مجانية، بس حفلة مساء السبت بـ10 جنيه من شباك التذاكر. الاستثناء هو السؤال."},
+ {q:"Park-and-ride buses run every…",o:["10 minutes","15 minutes","30 minutes"],a:1,e:"كل 15 دقيقة من موقف الاستاد. فترات التكرار (every…) من أرقام Section 2 المفضلة."},
+ {q:"The park-and-ride fare is…",o:["£3 return","£3 each way","free"],a:0,e:"3 جنيه ذهاب وعودة (return). فرّق بين return وsingle/each way دايماً بأسعار المواصلات."}
+],
+"quiz-ex3-l3":[
+ {q:"Hana is choosing between studying in…",o:["Canada and the USA","Canada and Australia","Australia and New Zealand"],a:1,e:"كندا وأستراليا — وتورونتو وملبورن هن المدينتان المقارَنتان. أمريكا ونيوزيلندا ما انذكروا."},
+ {q:"The Melbourne programme starts in…",o:["January","February","March"],a:1,e:"ملبورن بيبدأ فبراير؛ تورونتو بيناير. شهران متتاليان لدولتين — اربط كل شهر بمدينته."},
+ {q:"Hana would prefer Melbourne partly because she likes…",o:["a colder climate","a warmer climate","a very big city"],a:1,e:"بتفضّل مناخ أدفأ (a warmer climate). أستراليا صيفها بيجي بشتا الشمال — بس المعلومة من كلامها هي."},
+ {q:"Accommodation in Toronto costs about … a month.",o:["$900","$1,200","$2,000"],a:0,e:"تورونتو حوالي 900 دولار شهرياً. الـ1,200 سعر ملبورن الأغلى — سؤال مقارنة أسعار صريح."},
+ {q:"Accommodation in Melbourne costs about … a month.",o:["$900","$1,000","$1,200"],a:2,e:"ملبورن أقرب لـ1,200. لاحظ صياغة closer to — تقريب مقصود بالمحادثة وبالسؤال."},
+ {q:"The Global Exchange Scholarship covers…",o:["flights and living costs","tuition fees only","all costs"],a:1,e:"المنحة بتغطي الرسوم الدراسية بس — لا طيران ولا معيشة. «بتغطي X بس مش Y» نمط Section 3 الذهبي."},
+ {q:"The application deadline is…",o:["13 October","30 October","30 November"],a:1,e:"آخر موعد للتقديم 30 أكتوبر. نوفمبر شهر بداية البرامج؟ لا — البرامج بيناير وفبراير؛ لا تخلط المواعيد."},
+ {q:"The IELTS requirement for both universities is…",o:["6.0 overall","6.5 overall, with no section below 6","7.0 overall"],a:1,e:"6.5 بالمجمل وولا مهارة تحت 6. الشرطان بينقالوا مع بعض وبيتختبرا مع بعض."},
+ {q:"Hana's IELTS score was…",o:["6.5","7.0","7.5"],a:1,e:"جابت 7 الشهر الماضي — فوق المطلوب. الرقم بيأكد إن شرط اللغة متجاوز."},
+ {q:"In Australia, student visa holders may work up to…",o:["20 hours per week","48 hours per fortnight","any number of hours"],a:1,e:"48 ساعة كل أسبوعين (per fortnight) أثناء الدراسة. وحدة «أسبوعين» مش «أسبوع» — قلب الوحدة فخ كلاسيكي."}
+],
+"quiz-ex3-l4":[
+ {q:"The first recorded Olympic Games were held in…",o:["776 BC","AD 393","1896"],a:0,e:"أول ألعاب مسجلة 776 قبل الميلاد بأولمبيا باليونان. المحاضرة بتمشي من الأقدم للأحدث — خط زمني واحد."},
+ {q:"The ancient Games were banned in…",o:["776 BC","AD 393","1913"],a:1,e:"حظرها الإمبراطور الروماني سنة 393 ميلادية لاعتراضه على أصولها الدينية."},
+ {q:"The modern Games were revived by…",o:["a Greek king","Pierre de Coubertin","the Roman emperor"],a:1,e:"المربّي الفرنسي بيير دي كوبرتان، اللي آمن إن الرياضة بتعزز السلام بين الأمم. الإمبراطور هو اللي حظرها — أدوار متعاكسة."},
+ {q:"The first modern Olympics took place in…",o:["Paris in 1900","Athens in 1896","London in 1908"],a:1,e:"أثينا 1896 — رجوع رمزي لموطن الألعاب الأصلي. باريس 1900 كانت الألعاب الثانية."},
+ {q:"The number of athletes at the first modern Games was…",o:["241","1,241","over 10,000"],a:0,e:"241 رياضي من 14 دولة. الـ10,000+ هو عدد اليوم — فرّق بين «أول مرة» و«اليوم»."},
+ {q:"Women first competed at the Games of…",o:["Athens 1896","Paris 1900","Berlin 1936"],a:1,e:"أول مشاركة نسائية باريس 1900 (تنس وغولف). أثينا 1896 كانت رجال فقط — النص قالها صراحة."},
+ {q:"The Olympic rings were designed in…",o:["1896","1913","1936"],a:1,e:"الحلقات الخمس صُممت 1913. الـ1936 هو شعلة التتابع — تاريخان متقاربان بنهاية المحاضرة."},
+ {q:"The five rings represent…",o:["the five oceans","the inhabited continents of the world","five ancient Greek gods"],a:1,e:"قارات العالم المأهولة (the inhabited continents). تعريف الرمز بينقال بنفس الجملة."},
+ {q:"The torch relay was introduced at the … Games.",o:["1913 Athens","1936 Berlin","1924 Winter"],a:1,e:"تتابع الشعلة من أولمبيا للمدينة المضيفة بدأ برلين 1936. شاموني 1924 هي أول ألعاب شتوية — معلومة ثانية."},
+ {q:"The first separate Winter Olympics were held in…",o:["1900","1924","1960"],a:1,e:"ألعاب شتوية منفصلة بدأت 1924. والمحاضرة ذكرت كمان إن ألعاب 1916 و1940 و1944 انلغت بسبب الحربين العالميتين."}
+],
+"quiz-ex3-r1":[
+ {q:"The northern lights are caused by…",o:["reflections from ice and snow","particles from the Sun colliding with gases","city lights reflected in clouds"],a:1,e:"جسيمات من الشمس بتنجذب نحو القطبين المغناطيسيين وبتصطدم بغازات الغلاف الجوي العلوي، والاصطدام بيطلق طاقة بشكل ضوء."},
+ {q:"The lights are best viewed…",o:["in summer, near big cities","only in Norway","in winter, away from city lights"],a:2,e:"بالشتاء (أطول ليل) وبعيد عن أضواء المدن. والنرويج وحدة من أربع دول مذكورة — كلمة only بتكذّب الخيار."},
+ {q:"The strength of the displays follows…",o:["the Moon's monthly cycle","the seasons of the year","the Sun's eleven-year cycle of activity"],a:2,e:"دورة نشاط الشمس ذات الـ11 سنة — عشان هيك في سنين المشاهدة فيها أروع بكثير من سنين ثانية."},
+ {q:"TRUE / FALSE / NOT GIVEN: The Vikings believed the lights were reflections from the armour of female warriors.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — مذكورة حرفياً بفقرة الأساطير: انعكاسات من دروع محاربات."},
+ {q:"In the Finnish myth, the lights were created by…",o:["a warrior's shield","an arctic fox sweeping snow into the sky","a god carrying a torch"],a:1,e:"ثعلب قطبي بيكنس الثلج للسماء بذيله — أسطورة فنلندية. درع المحارب من أسطورة الفايكنج — فخ خلط الأسطورتين."},
+ {q:"Which colour is NOT mentioned in the passage?",o:["green","blue","purple"],a:1,e:"الألوان المذكورة: أخضر ووردي وبنفسجي. الأزرق ما انذكر — أسئلة NOT بتكافئ اللي قرأ بدقة."},
+ {q:"TRUE / FALSE / NOT GIVEN: Auroras can also be seen in a ring around the South Pole.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص حكى بس عن حلقة حوالين القطب الشمالي ودولها. معلومة صحيحة علمياً بس غايبة من النص = Not Given."},
+ {q:"TRUE / FALSE / NOT GIVEN: The displays are generally stronger at certain points in the Sun's cycle.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — النص قال قوة العرض بتتبع دورة نشاط الشمس (11 سنة)، فسنوات أحسن من سنوات. إعادة صياغة أمينة للمعنى."},
+ {q:"The lights are best viewed in winter mainly because…",o:["the Sun is more active then","nights are longest","there is more snow"],a:1,e:"النص ربطها مباشرة: best viewed in winter, when nights are longest. نشاط الشمس إله دورته الخاصة مش الموسمية."},
+ {q:"TRUE / FALSE / NOT GIVEN: In the Finnish myth, the lights were reflections from warriors' armour.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — دروع المحاربات أسطورة الفايكنج؛ الأسطورة الفنلندية عن الثعلب القطبي. تبادل الأسطورتين فخ الفقرة."},
+ {q:"The passage describes aurora tourism as…",o:["a significant industry","illegal in most viewing countries","a rapidly declining industry"],a:0,e:"صارت صناعة مهمة (a significant industry) — جملة ختامية صريحة بالفقرة الأخيرة."},
+ {q:"TRUE / FALSE / NOT GIVEN: Scientists can predict the exact night of a strong display years in advance.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص قال العلماء بيدرسوا الأضواء لفهم تأثير الشمس، بدون أي كلام عن دقة أو مدى التنبؤ."},
+ {q:"Scientists study the northern lights in order to…",o:["attract more tourists","understand the Sun's effects on our planet","improve farming weather forecasts"],a:1,e:"لفهم تأثيرات الشمس على كوكبنا (the Sun's effects on our planet) — آخر جملة بالنص."}
+],
+"quiz-ex3-r2":[
+ {q:"According to the legend, tea was discovered when…",o:["leaves from a tea bush fell into a pot of boiling water","a monk dreamed about a new drink","traders brought leaves from India"],a:0,e:"أوراق شجيرة شاي برية وقعت بماء الإمبراطور شين نونغ المغلي فأعطته نكهة طيبة — هيك بتحكي الأسطورة الصينية."},
+ {q:"TRUE / FALSE / NOT GIVEN: The story of Shen Nung is a proven historical fact.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص افتتحها بـ legend وقال whether or not the story is true؛ المؤكد بس إن الشاي كان بينشرب بالصين قبل 2000 سنة."},
+ {q:"Tea was carried to Japan by…",o:["Portuguese traders","Buddhist monks","Chinese soldiers"],a:1,e:"رهبان بوذيون نقلوه لليابان، وهناك صار مركز احتفالية متقنة. التجار البرتغاليون نقلوه لأوروبا — طريقان مختلفان."},
+ {q:"Tea was popularised in Britain in the 1660s by…",o:["Queen Victoria","Catherine of Braganza","Thomas Sullivan"],a:1,e:"كاثرين من براغانزا، زوجة الملك تشارلز الثاني البرتغالية. سوليفان صاحب أكياس الشاي بعدها بـ250 سنة."},
+ {q:"In the 1660s, tea in Britain was…",o:["drunk daily by everyone","so expensive that only the wealthy could afford it","grown in British gardens"],a:1,e:"كان غالي لدرجة بس الأغنياء بيقدروا عليه. شعبيته عند الملكة ما معناها إنه كان رخيصاً."},
+ {q:"TRUE / FALSE / NOT GIVEN: At one time, more tea entered Britain illegally than legally.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — بسبب الضريبة العالية صار التهريب ضخماً، وبتقديرات معينة فاق الشاي المهرَّب القانوني (by some estimates)."},
+ {q:"The Boston Tea Party took place in…",o:["1660","1773","1908"],a:1,e:"1773: مستعمرون أمريكان رموا شاي بالبحر احتجاجاً على ضريبة بريطانية — من أحداث ما قبل الثورة الأمريكية."},
+ {q:"The clipper ships…",o:["raced to bring the new season's tea from China to London","carried tea from Britain to America","were British warships"],a:0,e:"سفن شراعية سريعة تسابقت لتوصيل شاي الموسم الجديد من الصين للندن، وأول واصل كان بياخد أسعار أعلى لحمولته."},
+ {q:"Tea plantations were established in Assam in order to…",o:["reduce dependence on Chinese supplies","supply the Japanese market","replace tea with coffee"],a:0,e:"بريطانيا زرعت الشاي بآسام بالهند لتقليل اعتمادها على الصين — وسرعان ما نافست آسام الصين كمصدر."},
+ {q:"The tea bag came about because Sullivan's customers…",o:["asked him for a new invention","put his sample bags straight into hot water","refused to buy loose tea"],a:1,e:"سوليفان بعت عينات بأكياس حرير صغيرة، والزبائن فهموا غلط وحطوا الأكياس مباشرة بالماء الساخن — اختراع بالصدفة."},
+ {q:"Thomas Sullivan's tea samples were sent in small silk bags around…",o:["1773","1850","1908"],a:2,e:"حوالي 1908 بنيويورك. الـ1773 لحفلة شاي بوسطن — قرنان بيفرقوا بين «شاي سياسي» و«كيس شاي»."},
+ {q:"TRUE / FALSE / NOT GIVEN: Coffee is now the most widely consumed drink in the world after water.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص قال الشاي ثاني أكثر مشروب مستهلك بعد الماء؛ ترتيب القهوة ما انذكر أبداً."},
+ {q:"Today, tea is…",o:["the most consumed drink in the world","the second most consumed drink in the world, after water","less popular than it was in 1900"],a:1,e:"الخاتمة صريحة: second most consumed drink in the world, after water. «الأول» هو الماء، مش الشاي."}
+],
+"quiz-ex3-r3":[
+ {q:"The Amazon rainforest covers about…",o:["1.5 million square kilometres","5.5 million square kilometres","15 million square kilometres"],a:1,e:"5.5 مليون كم² — أكبر من أوروبا الغربية كلها. الرقم الافتتاحي للنص."},
+ {q:"About … of the rainforest lies within Brazil.",o:["40%","60%","90%"],a:1,e:"حوالي 60% بالبرازيل، والباقي موزع على ثماني دول ثانية. تسع دول بالمجموع."},
+ {q:"TRUE / FALSE / NOT GIVEN: The Amazon is the largest tropical rainforest remaining on Earth.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — مذكور حرفياً: by far the largest tropical rainforest remaining on Earth."},
+ {q:"The forest is home to about … of all known species.",o:["1%","10%","50%"],a:1,e:"حوالي 10% من كل الأنواع المعروفة بالكوكب، بينها 40,000 نوع نبات و1,300 نوع طيور."},
+ {q:"TRUE / FALSE / NOT GIVEN: Most of the oxygen in the atmosphere is produced by the Amazon rainforest.",o:["TRUE","FALSE","NOT GIVEN"],a:1,e:"FALSE — النص صحّح اللقب الشهير: أغلب الأكسجين بتنتجه نباتات دقيقة بالمحيطات. أهمية الأمازون المناخية بالكربون المخزّن والمطر."},
+ {q:"The forest's real importance for the climate lies in…",o:["producing most of the world's oxygen","the carbon it stores and the rainfall it generates","cooling the oceans"],a:1,e:"الكربون المحبوس فيها (أكثر من أي غابة) والأمطار اللي بتولّدها لمزارع بعيدة جنوباً — هاي الحجة العلمية الدقيقة."},
+ {q:"Around … indigenous groups live in the Amazon.",o:["40","400","4,000"],a:1,e:"حوالي 400 مجموعة سكان أصليين، كثير منها بلغات وتقاليد مش موجودة بأي مكان ثاني."},
+ {q:"Roughly … of modern medicines contain compounds first identified in rainforest species.",o:["a tenth","a quarter","three quarters"],a:1,e:"حوالي الربع (roughly a quarter) — ولسا كثير مركّبات ما اكتُشفت حسب الباحثين."},
+ {q:"TRUE / FALSE / NOT GIVEN: All indigenous groups in the Amazon are in regular contact with the outside world.",o:["TRUE","FALSE","NOT GIVEN"],a:2,e:"NOT GIVEN — النص ذكر عدد المجموعات ولغاتها الفريدة، بدون أي كلام عن تواصلها مع العالم الخارجي."},
+ {q:"The main cause of deforestation is clearing land for…",o:["gold mining","cattle ranching","tourism"],a:1,e:"تربية الماشية السبب الرئيسي، وبيجي بعدها زراعة الصويا. النص رتّب السببين صراحة."},
+ {q:"TRUE / FALSE / NOT GIVEN: About seventeen per cent of the original forest has been lost in the last fifty years.",o:["TRUE","FALSE","NOT GIVEN"],a:0,e:"TRUE — تقدير مذكور حرفياً بفقرة التهديدات: about seventeen per cent… in the last fifty years."},
+ {q:"New species in the Amazon are being discovered, in some surveys, at an average rate of…",o:["one every two years","one every two days","none since 2000"],a:1,e:"نوع جديد كل يومين كمعدل ببعض المسوح الحديثة — وكثير كائنات لساتها ما اندَرست أصلاً."},
+ {q:"Which is the best heading for paragraph C?",o:["'The lungs of the Earth' — with a correction","How the forest makes its own rain","The people of the forest"],a:0,e:"الفقرة C بتناقش لقب «رئتا الأرض» وبتصححه علمياً. المطر جزء صغير منها، والناس فقرة D."},
+ {q:"The writer concludes that protecting the Amazon is…",o:["only Brazil's responsibility","a global responsibility","no longer necessary"],a:1,e:"الخاتمة: تدميرها بيطلق كميات هائلة من غازات الدفيئة، فحمايتها مسؤولية عالمية مش برازيلية بس."}
+],
 "quiz-vocab":[
  {q:"Choose the closest meaning: SIGNIFICANT",o:["unimportant","important / large","temporary"],a:1,e:"significant = مهم / كبير الحجم: a significant increase."},
  {q:"Choose the closest meaning: CONSEQUENCE",o:["a result of something","a beginning","a question"],a:0,e:"consequence = نتيجة/عاقبة: as a consequence of…"},
@@ -1375,7 +2176,7 @@ function renderQuiz(id){
   var box=document.getElementById(id); if(!box)return;
   var qs=QUIZZES[id]; var html="";
   qs.forEach(function(item,qi){
-    html+='<div class="qbox"><p class="q"><span class="en">'+(qi+1)+'.</span> <span class="en">'+item.q+'</span></p><div class="opts">';
+    html+='<div class="qbox"><p class="q"><span class="en">'+(qi+1+parseInt(box.getAttribute("data-start")||"0",10))+'.</span> <span class="en">'+item.q+'</span></p><div class="opts">';
     item.o.forEach(function(opt,oi){
       html+='<label class="opt"><input type="radio" name="'+id+'-'+qi+'" value="'+oi+'"><span class="en">'+opt+'</span></label>';
     });
@@ -1812,6 +2613,60 @@ var essay=document.getElementById("essayBox");
 essay.addEventListener("input",function(){
   var words=essay.value.trim()?essay.value.trim().split(/\s+/).length:0;
   document.getElementById("wordCount").textContent=words;
+});
+
+/* ---------- Full exams (real IELTS size: Listening 40 + Reading 40) ---------- */
+var EXAM_AUDIO={
+"ex1s1":"Good morning, City Tours. How can I help you? ... Hello, I'd like to book the city bus tour for this Saturday, please. ... Certainly. We have two tours on Saturday: one at nine thirty in the morning, and another at two in the afternoon. ... The morning one, please. How long does it last? ... The tour lasts about three hours, so you will be back by half past twelve. It includes a forty-minute stop at the castle, and a shorter stop of about twenty minutes at the old bridge. ... And how much is it? ... It's twenty-four pounds for adults, and half price for children, so twelve pounds. Students pay twenty pounds with a student card. ... Great. Two adults and one child, please. Where does the tour start? ... From the main bus station, opposite the post office. Please arrive at least fifteen minutes before departure. ... My name is Karen Doyle. That's D, O, Y, L, E. ... Thank you, Mrs Doyle. You are booked for Saturday at nine thirty.",
+"ex1s2":"Welcome to the Harbour View Visitor Centre. I'm going to tell you a little about the centre and the nature reserve around it. The centre opened in 2008 and welcomes around sixty thousand visitors a year. Entry to the centre itself is free, although we do charge for the guided walks, which cost five pounds for adults and are free for children under twelve. The reserve is famous for its birds. In spring, you can see puffins on the cliffs to the north of the centre, and in autumn, thousands of grey seals come to the beach to give birth. The best place to watch wildlife is the observation tower, which is open from ten in the morning until four in the afternoon. If you are planning to walk the coastal path, please note that it is closed beyond the lighthouse until March, because of storm damage. The café, on the ground floor, serves hot food until three thirty, and the gift shop closes at five. Finally, if you would like to join a boat trip to Seal Island, tickets are sold at the information desk, and boats leave every hour, weather permitting.",
+"ex1s3":"Hi Ben, have you seen the feedback on our presentation outline? ... Yes. Dr Carter said the structure is fine, but we need more data. She suggested adding statistics from the city council report. ... I already downloaded it. Did you know only thirty-eight per cent of household waste here is recycled? ... That's lower than I expected. The national average is forty-five per cent. ... Exactly. That's a good comparison for the second slide. Now, who is doing what? I'll prepare the introduction and the conclusion, if you can handle the middle section about plastic. ... OK, but I thought Maya was doing plastic? ... She was, but she has swapped with you. She's doing glass and metal now, because she visited the recycling plant last week. ... Fair enough. When do we need the slides finished? ... The presentation is on Friday the twentieth, but Dr Carter wants the slides by Wednesday evening so she can check them. ... Wednesday? I thought Thursday. ... Thursday was the original deadline, but she moved it forward because she's away on Thursday. Let's meet in the library on Tuesday at three to put everything together. ... Tuesday at three. I'll book a study room.",
+"ex1s4":"Good morning. In today's lecture, we look at the development of the bicycle. The earliest version appeared in 1817 in Germany. It was made entirely of wood, had no pedals, and the rider pushed it along with his feet. It was known as the running machine. The next major step came in the 1860s in France, when pedals were attached directly to the front wheel. This design, nicknamed the boneshaker because of its iron frame and wooden wheels, was heavy and uncomfortable on rough roads. In the 1870s, the penny-farthing appeared in Britain, with its enormous front wheel, up to one and a half metres across. A larger wheel meant greater speed, but the machine was dangerous: if the rider stopped suddenly, he could be thrown over the handlebars. The modern bicycle only arrived in 1885, with the safety bicycle. It had two equal wheels, a chain driving the rear wheel, and later, pneumatic tyres, which made riding far more comfortable. Within a few years, the bicycle had become the most popular form of personal transport in Europe and America, and, importantly, it gave many women a new sense of freedom, as it allowed them to travel independently for the first time.",
+"ex2s1":"Good morning, Sunny Stays Apartments. How can I help you? ... Hello, I'd like to rent an apartment in Edinburgh for a week in August. ... We have two available that week. The first is on Rose Street, in the city centre: two bedrooms, at 650 pounds for the week. The second is in Leith, near the harbour: one bedroom, but larger, at 520 pounds. ... I'd prefer the city centre one. Does it have parking? ... I'm afraid not, but there's a public car park two minutes away. The apartment is on the third floor, and there is a lift. ... Is there a washing machine? ... Yes, and a dishwasher. Check-in is from three o'clock, and you collect the keys from our office on George Street. ... What time do we have to leave on the last day? ... By ten in the morning, please. A deposit of one hundred pounds is required, which we return if there is no damage. ... Perfect. My name is Peter Walsh. That's W, A, L, S, H.",
+"ex2s2":"Good morning everyone, and welcome to Mill Street Farmers' Market. Just a few announcements before you start shopping. The market is open every Sunday from eight in the morning until two in the afternoon, here in the Mill Street car park. This week we have over forty stalls selling local food, including fresh bread, cheese and vegetables. Parking is free for market visitors before ten o'clock. After that, it costs two pounds. At eleven o'clock, don't miss the cooking demonstration near the entrance, where local chef Marco Ruiz will show you how to make fresh pasta. This week we also welcome a new stall, Greenhill Farm, selling local honey, next to the flower stall. And for children, there is a free storytelling session in the blue tent at half past twelve. Finally, please note that the market will close at one o'clock next Sunday, because of a charity run through the town centre. And a reminder that dogs are welcome, but they must be kept on a lead. Enjoy the market!",
+"ex2s3":"Thanks for seeing me, Dr Hughes. I'm trying to choose my dissertation topic. ... You mentioned two ideas last week: social media and advertising, or food waste in supermarkets. Which do you prefer? ... I'm more interested in food waste, but I'm worried there isn't enough research on it. ... Actually, there's a growing amount. A report by the Waste Institute last year surveyed two hundred supermarkets. ... That sounds useful. How would I collect my own data? ... You could interview store managers. I'd suggest five or six interviews, and a questionnaire for customers. ... How long should the dissertation be? ... Eight thousand words, not including the bibliography. The first draft of your research proposal is due on the third of November, and the final submission is on the fifteenth of May. But remember, you must present your initial findings at the student conference in February. That often helps students clarify their argument. ... One more question. Can I use data from my summer job at a supermarket? ... Yes, as long as your employer gives written permission.",
+"ex2s4":"Today we examine volcanoes: how they form and why they erupt. Most volcanoes occur at the edges of tectonic plates, where one plate slides beneath another. As the lower plate sinks, rock melts and rises, eventually erupting at the surface. The largest volcanic region on Earth is the so-called Ring of Fire around the Pacific Ocean, which contains about seventy-five per cent of all active volcanoes. Volcanoes erupt in different ways. Some produce slow rivers of lava, which rarely kill people but can destroy buildings. Others explode violently. The eruption of Mount St Helens in the United States in 1980, for example, released energy equivalent to hundreds of atomic bombs and killed fifty-seven people. Scientists monitor volcanoes using several methods: they measure tiny earthquakes, changes in the shape of the mountain, and gases escaping from the crater. These signs often allow evacuations to be ordered days in advance. Despite the dangers, millions of people live near volcanoes, mainly because volcanic soil is extremely fertile and excellent for farming.",
+"ex3s1":"Good afternoon, Westfield Language School. How can I help you? ... Hello, I'm interested in your Spanish evening classes for beginners. ... Of course. The next beginners' course starts on Tuesday the twelfth of September, and classes run from seven to nine in the evening, once a week, in Room 6 on the second floor. Our school is on Bridge Street, opposite the station. ... And how long is the course? ... It's twelve weeks, and the fee is one hundred and eighty pounds, which includes the course book. You can pay in two instalments: ninety pounds now, and ninety before week six. ... Who is the teacher? ... The teacher is Mrs Elena Vargas, who comes from Madrid. Classes have a maximum of fourteen students. Please bring a notebook. All other materials are provided. And if you attend at least eighty per cent of the classes, you receive a certificate at the end of the course. ... That sounds good. My name is David Chen. That's C, H, E, N. ... Thank you, Mr Chen. You're booked in.",
+"ex3s2":"Welcome to this year's Harbour Festival, which runs from Friday the twenty-first to Sunday the twenty-third of June. The festival opens on Friday evening with a fireworks display at nine thirty, over the harbour. On Saturday, the boat races begin at eleven o'clock, with more than thirty boats taking part this year. Also on Saturday, the food market on Pier Road offers fifty stalls selling dishes from around the world. On Sunday morning, don't miss the children's parade, which leaves the town hall at half past ten. Most concerts on the main stage are free, but tickets for the Saturday evening concert cost ten pounds from the box office. If you are driving, please use the park-and-ride service from the stadium car park: buses run every fifteen minutes and cost three pounds return. Finally, please note that Harbour Road will be closed to traffic all weekend. Enjoy the festival!",
+"ex3s3":"So, Hana, you're interested in spending a semester abroad. ... Yes. I'm choosing between Canada and Australia. ... Both are popular. The University of Toronto programme starts in January, while Melbourne starts in February. ... I prefer a warmer climate, so Melbourne sounds better. ... Then consider the costs. Toronto accommodation is about nine hundred dollars a month. Melbourne is closer to one thousand two hundred. ... That's a big difference. Are there scholarships? ... Yes, the Global Exchange Scholarship covers your tuition fees, but not flights or living costs. The deadline to apply is the thirtieth of October. ... What about language requirements? ... For both universities, you need IELTS six point five overall, with no section below six. ... I got seven last month, so that's fine. One more thing. Can I work part-time there? ... In Australia, student visa holders can work up to forty-eight hours per fortnight during term time. ... Great. I'll prepare the application this week.",
+"ex3s4":"The Olympic Games have a history stretching back nearly three thousand years. The first recorded Games were held in 776 BC at Olympia in Greece, and for almost twelve centuries they took place every four years. They were finally banned in AD 393 by the Roman emperor, who disapproved of their religious origins. The Games were revived in the nineteenth century by a French educator, Pierre de Coubertin, who believed sport could promote peace between nations. The first modern Olympics took place in Athens in 1896, with 241 athletes from fourteen countries, all of them men. Women competed for the first time at the Paris Games of 1900, in sports such as tennis and golf. The famous Olympic rings were designed in 1913, their five colours representing the inhabited continents of the world. The torch relay, in which a flame is carried from Olympia to the host city, was introduced later, at the Berlin Games of 1936. Three Games were cancelled because of the two world wars: those of 1916, 1940 and 1944. And a separate Winter Olympics began in 1924. Today, the Games attract more than ten thousand athletes from over two hundred nations."
+};
+document.querySelectorAll("[data-explay]").forEach(function(b){
+  b.addEventListener("click",function(){var t=EXAM_AUDIO[b.getAttribute("data-explay")]; if(t)say(t,0.95);});
+});
+document.querySelectorAll("[data-exstop]").forEach(function(b){b.addEventListener("click",stopSay);});
+document.querySelectorAll("#examPicker .chip").forEach(function(ch){
+  ch.addEventListener("click",function(){
+    document.querySelectorAll("#examPicker .chip").forEach(function(x){x.setAttribute("aria-pressed","false");});
+    ch.setAttribute("aria-pressed","true");
+    [1,2,3].forEach(function(n){document.getElementById("exam-"+n).classList.add("hidden");});
+    document.getElementById(ch.getAttribute("data-exam")).classList.remove("hidden");
+    stopSay();
+  });
+});
+document.querySelectorAll(".exam-essay").forEach(function(t){
+  t.addEventListener("input",function(){
+    var c=document.getElementById(t.id.replace("Essay","Count"));
+    if(c)c.textContent=t.value.trim()?t.value.trim().split(/\s+/).length:0;
+  });
+});
+/* Combined Listening+Reading band, scaled from the official /40 tables (total out of 80) */
+var exBandTable80=[[78,"9.0"],[74,"8.5"],[70,"8.0"],[65,"7.5"],[60,"7.0"],[53,"6.5"],[46,"6.0"],[38,"5.5"],[32,"5.0"],[26,"4.5"],[20,"4.0"],[0,"أقل من 4.0"]];
+document.querySelectorAll("[data-examscore]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var n=btn.getAttribute("data-examscore"),total=0,max=0,lTot=0,rTot=0;
+    ["l1","l2","l3","l4"].forEach(function(s){
+      var id="quiz-ex"+n+"-"+s; if(!QUIZZES[id])return;
+      QUIZZES[id].forEach(function(item,qi){max++;var sel=document.querySelector('input[name="'+id+'-'+qi+'"]:checked');if(sel&&parseInt(sel.value,10)===item.a){total++;lTot++;}});
+    });
+    ["r1","r2","r3"].forEach(function(s){
+      var id="quiz-ex"+n+"-"+s; if(!QUIZZES[id])return;
+      QUIZZES[id].forEach(function(item,qi){max++;var sel=document.querySelector('input[name="'+id+'-'+qi+'"]:checked');if(sel&&parseInt(sel.value,10)===item.a){total++;rTot++;}});
+    });
+    var band=exBandTable80[exBandTable80.length-1][1];
+    for(var i=0;i<exBandTable80.length;i++){if(total>=exBandTable80[i][0]){band=exBandTable80[i][1];break;}}
+    var note=total>=64?"ممتاز — راجع أخطاءك القليلة نوعاً نوعاً وكرر الامتحان بعد أسبوع لتثبيت المستوى.":(total>=52?"قوي — غلطك غالباً متركز بأنواع محددة؛ راجع شرح كل سؤال غلطان واشتغل على النوع نفسه بقسم المهارة.":(total>=38?"أساس معقول: ركّز على شرح كل سؤال غلطان، وارجع لأقسام الاستماع والقراءة بالموقع قبل إعادة الامتحان.":"لا تستعجل الامتحانات الكاملة — ارجع لمرحلتي 1 و2 من الخطة وابنِ المفردات والتقنية أولاً، وبعدين ارجع."));
+    document.getElementById("ex"+n+"ScoreOut").textContent="نتيجتك: استماع "+lTot+" / 40 · قراءة "+rTot+" / 40 · المجموع "+total+" / "+max+" — تقدير باند تقريبي للمهارتين: "+band+". "+note;
+  });
 });
 </script>
 </body>
