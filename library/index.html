@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>مكتبة المواقع — المكتبة القديمة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  :root{
+    --bg:#efe3c2; --bg-paper:#f7edd1; --parchment:#fdf6dd; --parchment-2:#f3e6c0;
+    --ink:#2b1c0d; --ink-2:#5a4630; --ink-3:#8a7457;
+    --line:#d8c69a; --line-strong:#b99f68;
+    --wood:#5d3a1e; --wood-2:#3e2512; --wood-3:#7a4e28; --wood-light:#8b5e33;
+    --brass:#b8892e; --brass-2:#8f6a1f; --brass-soft:#f1dfa8;
+    --leather-green:#24473a; --shadow:0 2px 0 rgba(59,36,16,.08),0 14px 30px rgba(59,36,16,.14);
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#171009; --bg-paper:#1e150c; --parchment:#241a10; --parchment-2:#2c2013;
+      --ink:#f2e6c9; --ink-2:#cdbb96; --ink-3:#9a8668;
+      --line:#3d2c1a; --line-strong:#5a422a;
+      --wood:#3a2412; --wood-2:#241708; --wood-3:#4e3018; --wood-light:#6b4423;
+      --brass:#d3a94f; --brass-2:#e8c67a; --brass-soft:#332a15;
+      --shadow:0 10px 28px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,Tahoma,sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));background-image:radial-gradient(rgba(90,60,20,.06) 1px,transparent 1px);background-size:22px 22px}
+  a{color:inherit} .wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+
+  /* HERO — مدخل المكتبة القديمة */
+  .hero{background:linear-gradient(180deg,#2e1c0e 0%,#3e2512 58%,#2a180a 100%);color:#f7edd1;position:relative;overflow:hidden;border-bottom:6px solid var(--brass)}
+  .hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 96px),repeating-linear-gradient(0deg,transparent 0 118px,rgba(0,0,0,.28) 118px 124px);pointer-events:none}
+  .hero:after{content:"✦  ✦  ✦";position:absolute;top:14px;inset-inline:0;text-align:center;color:rgba(212,175,55,.5);letter-spacing:18px;font-size:12px}
+  .hero-inner{position:relative;padding:42px 0 30px;text-align:center}
+  .hero-arch{display:inline-block;border:1.5px solid rgba(211,169,79,.65);border-bottom:0;border-radius:180px 180px 0 0;padding:22px 34px 6px;margin-bottom:6px;background:rgba(0,0,0,.14)}
+  .hero h1{font-family:"Amiri",serif;font-size:clamp(2.6rem,7vw,4.2rem);line-height:1;margin:0;color:#fdf0c0;text-shadow:0 2px 0 rgba(0,0,0,.4)}
+  .hero .latin{letter-spacing:.35em;font-size:.72rem;color:#cdb37a;text-transform:uppercase;margin-top:8px}
+  .hero .sub{margin:14px auto 0;max-width:640px;color:#e8d9b0;font-size:1.03rem}
+  .hero-stats{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+  .stat{background:#1e1207;border:1px solid #6b4e22;border-radius:10px;padding:9px 16px;min-width:108px;text-align:center;box-shadow:inset 0 0 0 3px #2e1e0e}
+  .stat b{display:block;font-size:1.45rem;line-height:1;color:#f5d97a;font-family:"Amiri",serif}
+  .stat span{font-size:.78rem;color:#cbb98d}
+  .hero-hint{margin-top:16px;font-size:.88rem;color:#bfae84}
+
+  /* MAP — خريطة كاملة */
+  .map-section{padding:28px 0 6px}
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+  .section-head h2{font-family:"Amiri",serif;font-size:1.9rem;margin:0;line-height:1.2}
+  .section-head p{margin:4px 0 0;color:var(--ink-2);max-width:560px}
+  .compass{flex:0 0 auto;width:58px;height:58px;border-radius:50%;border:1.5px solid var(--brass);display:grid;place-items:center;background:var(--parchment);font-family:"Amiri",serif;color:var(--brass-2);font-size:.8rem;line-height:1;text-align:center}
+  .map-frame{background:var(--parchment);border:2px solid var(--line-strong);outline:6px solid var(--parchment-2);border-radius:8px;padding:16px;box-shadow:var(--shadow)}
+  .map-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;grid-template-areas:"law hall politics" "ielts hall french" "entrance entrance nursing";gap:10px}
+  .room{border:1.5px solid var(--line-strong);border-radius:10px;padding:14px 14px 12px;text-decoration:none;display:flex;flex-direction:column;gap:4px;background:var(--bg-paper);position:relative}
+  .room:hover{border-color:var(--brass);background:var(--brass-soft)}
+  .room .r-label{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--brass-2);text-transform:uppercase}
+  .room b{font-family:"Amiri",serif;font-size:1.25rem;line-height:1.2}
+  .room span{font-size:.86rem;color:var(--ink-2)}
+  .room .go{margin-top:auto;padding-top:8px;font-size:.82rem;font-weight:700;color:var(--brass-2)}
+  .room-law{grid-area:law;border-top:6px solid #7a4b21}.room-politics{grid-area:politics;border-top:6px solid #274b73}
+  .room-ielts{grid-area:ielts;border-top:6px solid #8c2f39}.room-fr{grid-area:french;border-top:6px solid #3d5a80}
+  .room-nurse{grid-area:nursing;border-top:6px solid #2e7d6b}
+  .room-hall{grid-area:hall;background:#2e4638;color:#eef3e6;border-color:#1d3328;display:grid;place-items:center;text-align:center;padding:18px}
+  .room-hall b{color:#fff;font-size:1.4rem}.room-hall span{color:#cfe0d1}.room-hall .hall-icon{font-size:28px}
+  .room-entrance{grid-area:entrance;background:transparent;border-style:dashed;text-align:center;align-items:center;justify-content:center}
+  @media(max-width:720px){.map-grid{grid-template-columns:1fr;grid-template-areas:"law" "politics" "hall" "ielts" "french" "nursing" "entrance"}}
+  .map-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .map-legend span{font-size:.8rem;border:1px solid var(--line);background:var(--parchment);border-radius:999px;padding:4px 10px;color:var(--ink-2)}
+
+  /* TOOLBAR — فهرس البطاقات */
+  .toolbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:18px}
+  .toolbar-inner{padding:12px 0;display:flex;flex-direction:column;gap:10px}
+  .toolbar-label{font-family:"Amiri",serif;font-weight:700;font-size:1rem}
+  .search{position:relative}.search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--ink-3)}
+  .search input{width:100%;height:48px;border-radius:8px;border:1.5px solid var(--line-strong);background:var(--parchment);color:var(--ink);padding:0 46px 0 14px;font:inherit;outline:none}
+  .search input:focus{border-color:var(--brass);box-shadow:0 0 0 3px var(--brass-soft)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{border:1.5px solid var(--line-strong);background:var(--parchment);color:var(--ink-2);border-radius:6px;padding:6px 14px;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;min-height:38px}
+  .chip[aria-pressed="true"]{background:var(--wood);color:#f7edd1;border-color:var(--wood)}
+
+  /* BOOKCASES — رفوف خشب */
+  main{padding:8px 0 10px}
+  .bookcase{margin-top:26px;background:linear-gradient(180deg,var(--wood-2),var(--wood));border:3px solid var(--wood-2);border-radius:12px;padding:0 14px 0;box-shadow:var(--shadow);overflow:hidden}
+  .plaque{margin:14px auto 4px;max-width:520px;text-align:center;background:linear-gradient(180deg,#e8c97a,#c9a13f);color:#2e1e05;border:1px solid #8f6a1f;border-radius:8px;padding:8px 14px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+  .plaque h2{font-family:"Amiri",serif;margin:0;font-size:1.45rem;line-height:1.2}
+  .plaque p{margin:2px 0 0;font-size:.82rem;font-weight:600}
+  .shelf-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;padding:16px 2px 0}
+  @media(max-width:560px){.shelf-books{grid-template-columns:1fr}}
+  .plank{height:18px;background:linear-gradient(180deg,var(--wood-light),var(--wood-3) 55%,var(--wood-2));margin:16px -14px 0;box-shadow:0 10px 18px rgba(0,0,0,.35);border-top:1px solid rgba(255,255,255,.18)}
+
+  /* BOOK CARD */
+  .card{background:var(--parchment);border:1px solid var(--line-strong);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+  .book-cover{padding:18px 18px 16px;color:#fff;position:relative;border-bottom:4px solid var(--brass)}
+  .book-cover:before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(255,215,110,.55);border-radius:6px;pointer-events:none}
+  .book-cover:after{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:10px;background:rgba(0,0,0,.22)}
+  .bc-law{background:linear-gradient(160deg,#7a4b21,#4e2d12)} .bc-ir{background:linear-gradient(160deg,#2f567f,#1b3350)}
+  .bc-ielts{background:linear-gradient(160deg,#9a3542,#5f1e28)} .bc-fr{background:linear-gradient(160deg,#46688f,#2c4563)}
+  .bc-nurse{background:linear-gradient(160deg,#2f8a74,#1c5446)}
+  .book-cover .num{font-size:.75rem;letter-spacing:.12em;opacity:.85;font-weight:700}
+  .book-cover h3{font-family:"Amiri",serif;margin:4px 0 2px;font-size:1.55rem;line-height:1.25;position:relative;z-index:1}
+  .book-cover .aka{margin:0;opacity:.92;font-size:.9rem;position:relative;z-index:1}
+  .book-cover .cover-icon{position:absolute;inset-inline-end:18px;top:16px;width:34px;height:34px;opacity:.95}
+  .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;position:relative;z-index:1}
+  .badge{font-size:.74rem;font-weight:700;border-radius:999px;padding:2px 9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);color:#fff}
+  .badge.gold{background:#e8c97a;color:#332200;border-color:#e8c97a}
+  .card-desc{padding:14px 18px 0;color:var(--ink-2);font-size:.94rem;margin:0}
+  .facts{list-style:none;margin:12px 18px 0;padding:12px 0 0;border-top:1px dashed var(--line-strong);display:grid;gap:7px}
+  .facts li{display:flex;gap:8px;font-size:.89rem;color:var(--ink-2)} .facts li svg{flex:0 0 auto;width:16px;height:16px;margin-top:4px;color:var(--brass-2)}
+  .card-actions{margin-top:auto;padding:16px 18px 18px;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;border-radius:8px;padding:9px 16px;font-weight:700;font-size:.93rem;min-height:44px;border:1px solid transparent;font-family:inherit}
+  .btn svg{width:16px;height:16px}.btn-main{background:var(--wood);color:#fdf0c0}.btn-main:hover{background:var(--wood-3)}
+  .btn-ghost{background:transparent;border-color:var(--line-strong);color:var(--ink)} .link-note{width:100%;font-size:.79rem;color:var(--ink-3);margin:2px 0 0}
+  .empty{display:none;text-align:center;padding:36px 18px;background:var(--parchment);border:1.5px dashed var(--line-strong);border-radius:10px;color:var(--ink-2);margin-top:20px}
+  .empty.show{display:block}.empty b{display:block;font-size:1.1rem;color:var(--ink)}
+
+  /* Future shelf */
+  .future .shelf-books{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+  .slot{border:1.5px dashed rgba(247,237,209,.45);border-radius:8px;padding:20px;color:#e8d9b0;background:rgba(0,0,0,.18);min-height:132px}
+  .slot .slot-title{font-family:"Amiri",serif;font-size:1.2rem;color:#fff}.slot p{margin:4px 0 0;font-size:.9rem}
+  footer{margin-top:34px;background:var(--wood-2);color:#cdbb96;border-top:4px solid var(--brass)}
+  .foot{padding:20px 0 28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.88rem}.foot b{color:#f7edd1}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-arch"><h1>مكتبة المواقع</h1><div class="latin">The Old Library</div></div>
+    <p class="sub">مكتبة قديمة برفوف خشب — كل موقع عندنا صار كتاب على رفّه. ادخل من الخريطة، امشِ بين الأجنحة، وافتح الكتاب اللي بدك إياه.</p>
+    <div class="hero-stats" aria-label="أرقام المكتبة">
+      <div class="stat"><b>5</b><span>كتب / مواقع</span></div>
+      <div class="stat"><b>4</b><span>رفوف رئيسية</span></div>
+      <div class="stat"><b>3</b><span>روابط نظيفة</span></div>
+      <div class="stat"><b id="resultCount">5 مواقع</b><span>تظهر الآن</span></div>
+    </div>
+    <p class="hero-hint">↓ الخريطة الكاملة تحت — اضغط على أي جناح وبتنتقل لرفّه مباشرة</p>
+  </div>
+</header>
+
+<section class="wrap map-section" aria-labelledby="mapTitle">
+  <div class="section-head">
+    <div>
+      <h2 id="mapTitle">🗺️ خريطة المكتبة الكاملة</h2>
+      <p>هيك المكتبة مرتّبة من فوق: أربع أجنحة حول قاعة المطالعة. كل جناح إله رف وكتب — اضغط عليه.</p>
+    </div>
+    <div class="compass" aria-hidden="true">شمال<br>↑<br>N</div>
+  </div>
+
+  <div class="map-frame">
+    <div class="map-grid">
+      <a class="room room-law" href="#shelf-law">
+        <span class="r-label">الجناح الشمالي الغربي · رف أ</span>
+        <b>⚖️ قانون</b>
+        <span>كتاب واحد: مدخل الى علم القانون — نظرية القانون، 12 درساً وقاعة محكمة 360°</span>
+        <span class="go">اذهب لرف القانون ←</span>
+      </a>
+      <a class="room room-politics" href="#shelf-politics">
+        <span class="r-label">الجناح الشمالي الشرقي · رف ب</span>
+        <b>🌍 سياسة</b>
+        <span>كتاب واحد: نظريات العلاقات الدولية — مكتبة المفكرين، 10 نظريات و47 مفكراً</span>
+        <span class="go">اذهب لرف السياسة ←</span>
+      </a>
+      <div class="room room-hall">
+        <div><div class="hall-icon">📖</div><b>قاعة المطالعة الرئيسية</b><span style="display:block">قلب المكتبة — منها بتتفرّع كل الأجنحة<br>ابحث بالفهرس تحت وبتوصل لأي كتاب</span></div>
+      </div>
+      <a class="room room-ielts" href="#shelf-lang">
+        <span class="r-label">جناح اللغات · رف ج-1</span>
+        <b>🇬🇧 ايلتس — IELTS</b>
+        <span>311 كلمة أكاديمية + 3 امتحانات كاملة بالحجم الحقيقي (40+40)</span>
+        <span class="go">اذهب لرف اللغات ←</span>
+      </a>
+      <a class="room room-fr" href="#shelf-lang">
+        <span class="r-label">جناح اللغات · رف ج-2</span>
+        <b>🇫🇷 فرنسي — A1</b>
+        <span>12 درساً، كل كلمة بنطق مسجل ومعنى بالعربي، قاموس وبطاقات</span>
+        <span class="go">اذهب لرف اللغات ←</span>
+      </a>
+      <a class="room room-entrance" href="#catalog">
+        <b>🚪 المدخل الرئيسي</b>
+        <span>فهرس المكتبة والبحث — تحت مباشرة</span>
+      </a>
+      <a class="room room-nurse" href="#shelf-nursing">
+        <span class="r-label">الركن الجنوبي · رف د</span>
+        <b>🩺 تمريض</b>
+        <span>مصطلحات طبية — 8 دروس ونطق لنحو 120 مصطلحاً</span>
+        <span class="go">اذهب لرف التمريض ←</span>
+      </a>
+    </div>
+    <div class="map-legend" aria-label="دليل الخريطة">
+      <span>رف أ — قانون (1)</span><span>رف ب — سياسة (1)</span><span>رف ج — لغات: ايلتس + فرنسي (2)</span><span>رف د — تمريض (1)</span><span>المجموع: 5 كتب</span>
+    </div>
+  </div>
+</section>
+
+<div class="toolbar" id="catalog">
+  <div class="wrap toolbar-inner">
+    <span class="toolbar-label">📇 فهرس المكتبة — دوّر أو صفِّ حسب الرف</span>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input type="search" id="searchInput" placeholder="دوّر على كتاب… جرّب: قانون، فرنسي، مفردات، مفكرين، ايلتس" aria-label="البحث في المواقع" />
+    </div>
+    <div class="chips" role="group" aria-label="تصنيف المواقع">
+      <button class="chip" data-filter="all" aria-pressed="true">كل الرفوف</button>
+      <button class="chip" data-filter="law" aria-pressed="false">⚖️ قانون</button>
+      <button class="chip" data-filter="politics" aria-pressed="false">🌍 سياسة</button>
+      <button class="chip" data-filter="lang" aria-pressed="false">🔤 لغات — ايلتس وفرنسي</button>
+      <button class="chip" data-filter="nursing" aria-pressed="false">🩺 تمريض</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- رف القانون -->
+  <section class="bookcase" id="shelf-law" data-shelf>
+    <div class="plaque"><h2>رف أ — القانون</h2><p>جناح القانون · كتاب واحد على الرف</p></div>
+    <div class="shelf-books">
+    <article class="card" data-cat="law" data-search="مدخل الى علم القانون نظرية القانون قانون سمرف محكمة دروس تعريفات اذكر وعدد اسئلة متوقعة كتاب">
+      <div class="book-cover bc-law">
+        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3"/><path d="M5 6h14"/><path d="M12 6v12"/><path d="M8 21h8"/><path d="M5 6l-2.5 6a3.5 3.5 0 0 0 5 0L5 6z"/><path d="M19 6l-2.5 6a3.5 3.5 0 0 0 5 0L19 6z"/></svg>
+        <span class="num">رف أ · كتاب ٠١</span>
+        <h3>مدخل الى علم القانون</h3>
+        <p class="aka">نظرية القانون — مادة السنافر</p>
+        <div class="badges"><span class="badge">قانون</span><span class="badge gold">رابط نظيف</span></div>
+      </div>
+      <p class="card-desc">موقع دراسة كامل لنظرية القانون من الكتاب حتى صفحة 186، مع شرح مرتب بالدروس وقاعة محكمة 360° وسنفور صغير ماشي على الخط الذهبي بكل درس — اضغط عليه وبيعطيك معلومة قانونية من نفس الدرس.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>12 درساً بترتيب الكتاب، مع أمثلة وأسئلة تحقق</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>13 تعريفاً و13 قائمة «اذكر وعدد» مشروحة نقطة نقطة</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>قسم «الشرح» الجديد + أسئلة متوقعة بإجابات نموذجية ومراجعة شاملة</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn btn-main" href="https://assad702u-sketch.github.io/Nasarat-alqanuan/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
+        <a class="btn btn-ghost" href="https://muse.ai/s/nmwdhj-mwq-t-lymy-xxxx7gxhxqxnxa3yx0/yzvEjRVJLeDSoJjkxm35nGsgLk7GgCUx1tccjOIRKSU" target="_blank" rel="noopener">نسخة Muse</a>
+        <p class="link-note">الرابط النظيف بدون شريط Muse — ملاحظة: قسم «الشرح» موجود بنسخة Muse، ولسا ما وصل للرابط النظيف.</p>
+      </div>
+    </article>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+  </section>
+
+  <!-- رف السياسة -->
+  <section class="bookcase" id="shelf-politics" data-shelf>
+    <div class="plaque"><h2>رف ب — السياسة</h2><p>جناح العلوم السياسية · مادة التخصص</p></div>
+    <div class="shelf-books">
+    <article class="card" data-cat="politics" data-search="نظريات العلاقات الدولية مكتبة المفكرين علوم سياسية سياسة مفكرين واقعية ليبرالية خريطة عالم خط زمني نظريات">
+      <div class="book-cover bc-ir">
+        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18"/><path d="M12 3a15 15 0 0 0 0 18"/></svg>
+        <span class="num">رف ب · كتاب ٠٢</span>
+        <h3>نظريات العلاقات الدولية</h3>
+        <p class="aka">مكتبة المفكرين — مادة التخصص</p>
+        <div class="badges"><span class="badge">علوم سياسية</span><span class="badge gold">رابط نظيف</span></div>
+      </div>
+      <p class="card-desc">شرح تفاعلي على طريقة دكتور بيفهّم طلابه: كل نظرية كتاب على رف، تضغط عليه وبتدخل عالمها. المفكرون بيحكوا عن حالهم بصيغة المتكلم، وبدون أسئلة متوقعة وبدون «اذكر وعدد».</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>10 نظريات من المعيارية لما بعد الاستعمار + 47 مفكراً</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>خريطة عالم تفاعلية بأربع عدسات وخط زمني من 431 ق.م حتى 2003</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>مختبر محاكاة لكل نظرية ومناظرة بين النظريات المتشابهة وتحدي «خمّن النظرية»</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn btn-main" href="https://assad702u-sketch.github.io/Nasarat-alqanuan/alaqat/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
+        <p class="link-note">رابط نظيف بدون شريط Muse، بيفتح عند أي حدا.</p>
+      </div>
+    </article>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+  </section>
+
+  <!-- رف اللغات -->
+  <section class="bookcase" id="shelf-lang" data-shelf>
+    <div class="plaque"><h2>رف ج — اللغات</h2><p>ايلتس وفرنسي جنب بعض على نفس الرف</p></div>
+    <div class="shelf-books">
+    <article class="card" data-cat="lang" data-search="ايلتس ielts انجليزي مفردات كلمات استماع قراءة كتابة محادثة امتحانات باند writing reading listening speaking">
+      <div class="book-cover bc-ielts">
+        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
+        <span class="num">رف ج-1 · كتاب ٠٣</span>
+        <h3>ايلتس</h3>
+        <p class="aka">تحضير IELTS مكثّف — المفردات أولاً</p>
+        <div class="badges"><span class="badge">لغات · انجليزي</span><span class="badge gold">رابط نظيف</span></div>
+      </div>
+      <p class="card-desc">موقع آيلتس مكثّف مبني على إنو المفردات هي الأساس: مئات الكلمات الأكاديمية، تدريب على المهارات الأربع، وثلاثة امتحانات كاملة بالحجم الحقيقي مع تصحيح فوري وشرح بالعربي ليه الإجابة صح أو غلط.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>311 كلمة أكاديمية بستة مواضيع، مع بحث ونطق وفلترة</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>10 أسئلة Writing بإجابات باند 9 + 10 Reading و10 Listening</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>3 امتحانات كاملة: 40 استماع + 40 قراءة لكل امتحان، وخطة 30 يوم وحاسبة باند</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn btn-main" href="https://assad702u-sketch.github.io/Nasarat-alqanuan/ielts/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
+        <p class="link-note">رابط نظيف بدون شريط Muse، بيفتح عند أي حدا.</p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="lang" data-search="اللغة الفرنسية فرنسي a1 نطق كلمات قاموس بطاقات دروس فقرات تعلم francais french">
+      <div class="book-cover bc-fr">
+        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h9a4 4 0 0 1 0 8H9"/><path d="M5 8v8"/><path d="M14 8a4 4 0 0 1 4 4"/><path d="M4 5h16"/></svg>
+        <span class="num">رف ج-2 · كتاب ٠٤</span>
+        <h3>اللغة الفرنسية</h3>
+        <p class="aka">مستوى A1 — من ملفات الكورس</p>
+        <div class="badges"><span class="badge">لغات · فرنسي</span></div>
+      </div>
+      <p class="card-desc">موقع تعلّم فرنسي مبني من 27 ملف كورس: كل كلمة فرنسية بالموقع بتضغط عليها فبيطلعلك لفظها ومعناها بالعربي مع صوت مسجل، وبكل درس فقرة تطبيقية بتساعدك تفهم الدرس.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>12 درساً مرتباً + قاموس قابل للبحث وبطاقات مراجعة</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>أكثر من 1000 مقطع صوتي مسجل للنطق الصحيح</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>4 فقرات قراءة بأسئلة فهم وتمارين وخريطة امتحان نصفي</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn btn-main" href="https://muse.ai/s/mwq-t-lm-lfrnsy-a1-xhxn7hbmyxviil/hCKkl-Xn7hwby5_rcdpgzhJpTlAbzTPDkFDeOZ_aCKw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
+      </div>
+    </article>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+  </section>
+
+  <!-- رف التمريض -->
+  <section class="bookcase" id="shelf-nursing" data-shelf>
+    <div class="plaque"><h2>رف د — التمريض</h2><p>الركن الجنوبي · مصطلحات طبية</p></div>
+    <div class="shelf-books">
+    <article class="card" data-cat="nursing" data-search="مصطلحات طبية تمريض طبي انجليزي طبي دروس نطق اسئلة متوقعة nursing medical terminology">
+      <div class="book-cover bc-nurse">
+        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.7-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.7 12C19.5 16.4 12 21 12 21z"/><path d="M12 8v6M9 11h6"/></svg>
+        <span class="num">رف د · كتاب ٠٥</span>
+        <h3>مصطلحات طبية — تمريض</h3>
+        <p class="aka">Medical Terminology للنيرسنغ</p>
+        <div class="badges"><span class="badge">تمريض</span></div>
+      </div>
+      <p class="card-desc">موقع المصطلحات الطبية لطلاب التمريض: شرح عربي بينكتب بالامتحان، وجنب كل مصطلح زر نطق ولفظه مكتوب بالعربي، وقاعة تمريض 360° بتتجول فيها بين الدروس.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>8 دروس مرتبة: من العناصر الأساسية حتى القلب والأوعية</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>نطق ولفظ عربي لنحو 120 مصطلحاً أساسياً</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>تعريفات وقوائم «اذكر وعدد» مشروحة + 23 سؤالاً متوقعاً وخطة 7 أيام</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn btn-main" href="https://muse.ai/s/mwq-mstlht-tby-tmryd-tu7gxixcdxrxp95/S0CuU-z0s0QwMW24iCyJle86H9M9d62YiPPhEyf-DfY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
+      </div>
+    </article>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+  </section>
+
+  <div class="empty" id="emptyState"><b>ما في كتاب بهالاسم على الرفوف</b>جرّب كلمة ثانية، أو ارجع لـ«كل الرفوف».</div>
+
+  <section class="bookcase future" aria-labelledby="futureTitle">
+    <div class="plaque"><h2 id="futureTitle">رف المستقبل</h2><p>رف خشب فاضي — بينضاف إله كل كتاب جديد</p></div>
+    <div class="shelf-books future-grid">
+      <div class="slot"><span class="slot-title">الكتاب الجاي…</span><p>أي مادة أو موضوع جديد بنعملّه موقع، وبتلاقي كتابه هون على رفّه بنفس الترتيب.</p></div>
+      <div class="slot"><span class="slot-title">مكان محجوز</span><p>للمواقع اللي جاية — عروض تقديمية، مواقع مراجعة، أو أي فكرة جديدة.</p></div>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>مكتبة المواقع القديمة</b> — قانون · سياسة · ايلتس · فرنسي · تمريض</span>
+    <span>آخر تحديث: 18 ديسمبر 2026 · 5 كتب على 4 رفوف</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var shelves=Array.prototype.slice.call(document.querySelectorAll('[data-shelf]'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var count=document.getElementById('resultCount');
+  var empty=document.getElementById('emptyState');
+  var activeFilter='all';
+  function normalize(s){return (s||'').toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/إ|أ|آ/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').trim()}
+  function apply(){
+    var q=normalize(input.value);var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.getAttribute('data-cat')===activeFilter;
+      var text=normalize(card.textContent+' '+(card.getAttribute('data-search')||''));
+      var show=catOk&&(!q||text.indexOf(q)!==-1);
+      card.style.display=show?'':'none'; if(show)visible++;
+    });
+    shelves.forEach(function(shelf){
+      var any=Array.prototype.some.call(shelf.querySelectorAll('.card'),function(c){return c.style.display!=='none'});
+      shelf.style.display=any?'':'none';
+    });
+    count.textContent=visible===1?'موقع واحد':visible+' مواقع';
+    empty.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){chip.addEventListener('click',function(){chips.forEach(function(c){c.setAttribute('aria-pressed','false')});chip.setAttribute('aria-pressed','true');activeFilter=chip.getAttribute('data-filter');apply()})});
+  input.addEventListener('input',apply); apply();
+})();
+</script>
+</body>
+</html>
