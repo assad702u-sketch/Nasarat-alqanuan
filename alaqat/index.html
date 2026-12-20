@@ -43,6 +43,22 @@ button{font-family:inherit;cursor:pointer}
 .topnav .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
 .topnav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 14px;border-radius:999px;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
 .topnav a:hover{color:var(--ink);background:var(--surface2)}
+.topnav a.active{color:var(--gold-ink);background:var(--gold)}
+
+/* ---------- independent pages: one section per page ---------- */
+.page{display:none}
+.page.active{display:block}
+body.in-theory .page{display:none!important}
+.index-sec{padding-top:10px}
+.index-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:16px}
+.index-card{text-align:right;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;color:var(--ink);text-decoration:none;display:block;transition:transform .18s ease,border-color .18s}
+.index-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.index-card .num{font-family:"Noto Kufi Arabic";color:var(--gold);font-weight:800;font-size:.9rem}
+.index-card h3{margin:4px 0 2px;font-size:1.28rem}
+.index-card .en{color:var(--muted);font-size:.85rem;letter-spacing:.03em}
+.index-card p{color:var(--muted);font-size:.96rem;margin:10px 0 14px}
+.index-card .go{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:700}
+@media (prefers-reduced-motion: reduce){.index-card{transition:none}.index-card:hover{transform:none}}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding:64px 0 30px;overflow:hidden;background:
@@ -156,7 +172,6 @@ section{padding:44px 0}
 /* ---------- theory view ---------- */
 #theoryView{display:none}
 #theoryView.open{display:block}
-body.in-theory #homeView{display:none}
 .t-hero{padding:38px 0 8px}
 .t-hero .back{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 18px;font-weight:700}
 .t-hero h2{font-size:clamp(1.8rem,5vw,2.7rem);margin:14px 0 4px}
@@ -486,17 +501,18 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 </head>
 <body>
 
-<nav class="topnav"><div class="wrap">
-  <a href="#mapSec">الخريطة التفاعلية</a>
-  <a href="#theoriesSec">رفوف المكتبة</a>
-  <a href="#debatesSec">مسرح المناظرات</a>
-  <a href="#crisisSec">مختبر الأزمات</a>
-  <a href="#labsSec">المختبرات التعليمية</a>
-  <a href="#timelineSec">الخط الزمني</a>
-  <a href="#quizSec">تحدي «خمّن النظرية»</a>
+<nav class="topnav" aria-label="أقسام الموقع"><div class="wrap">
+  <a href="#home" data-nav="home" class="active" aria-current="page">الرئيسية</a>
+  <a href="#theories" data-nav="theories">النظريات والمفكرون</a>
+  <a href="#map" data-nav="map">الخريطة التفاعلية</a>
+  <a href="#debates" data-nav="debates">مسرح المناظرات</a>
+  <a href="#crisis" data-nav="crisis">مختبر الأزمات</a>
+  <a href="#labs" data-nav="labs">المختبرات التعليمية</a>
+  <a href="#timeline" data-nav="timeline">الخط الزمني</a>
+  <a href="#quiz" data-nav="quiz">تحدي «خمّن النظرية»</a>
 </div></nav>
 
-<div id="homeView">
+<div id="homeView" class="page active" data-page="home">
 <header class="hero"><div class="wrap">
   <h1>نظريات <span class="gold">العلاقات الدولية</span></h1>
   <p class="lede">أهلاً بك في مكتبة المفكرين. هنا لا تحفظ النظرية… تعيشها: كل نظرية كتاب على الرف، ومفكروها جالسون في أماكنهم تحت ضوء المصابيح، يحدثونك بأنفسهم، ثم يضعونك أمام موقف حقيقي ويتركون القرار لك.</p>
@@ -506,10 +522,45 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
     <div class="stat"><b>٢٤٠٠</b><span>عام من ثيوسيديدس إلى اليوم</span></div>
     <div class="stat"><b>١٠</b><span>أزمات تعيشها مكان صانع القرار</span></div>
   </div>
-  <p class="hero-note">ابدأ من <b>الخريطة</b> لترى أين وُلدت الأفكار، أو ادخل أي نظرية من الأسفل. المحتوى مبني بالكامل على محاضرات مقررك وفصل الكتاب المقرر.</p>
+  <p class="hero-note">اختر قسماً من <b>الفهرس</b> تحت أو من القائمة فوق، وكل قسم بصفحة لحاله. المحتوى مبني بالكامل على محاضرات مقررك وفصل الكتاب المقرر.</p>
 </div></header>
 
-<section id="mapSec"><div class="wrap">
+<section class="index-sec"><div class="wrap">
+  <div class="sec-head"><h2>فهرس المكتبة</h2><span class="en">CHOOSE A ROOM</span></div>
+  <div class="index-grid">
+    <a class="index-card" href="#theories" data-nav="theories">
+      <span class="num">١</span><h3>النظريات والمفكرون</h3><span class="en">THE SHELVES</span>
+      <p>عشر نظريات كتب على الرف، و٤٧ مفكراً يتكلم بنفسه ويضعك أمام موقف حقيقي.</p>
+      <span class="go">ادخل ←</span></a>
+    <a class="index-card" href="#map" data-nav="map">
+      <span class="num">٢</span><h3>الخريطة التفاعلية</h3><span class="en">THE WORLD THROUGH THEIR EYES</span>
+      <p>أين وُلدت الأفكار، وكيف يتلوّن العالم بعدسات النظريات من ١٨١٥ إلى اليوم.</p>
+      <span class="go">ادخل ←</span></a>
+    <a class="index-card" href="#debates" data-nav="debates">
+      <span class="num">٣</span><h3>مسرح المناظرات</h3><span class="en">THE DEBATE THEATRE</span>
+      <p>نظريات تتشابه وتختلف، تتواجه أمام الموقف نفسه، وأنت تحكم وتتدخل.</p>
+      <span class="go">ادخل ←</span></a>
+    <a class="index-card" href="#crisis" data-nav="crisis">
+      <span class="num">٤</span><h3>مختبر تحويل الأزمات</h3><span class="en">THE CRISIS LAB</span>
+      <p>عشر أزمات حقيقية تعيشها مكان صانع القرار، وقراراتك تصطدم بمصالح القوى العظمى.</p>
+      <span class="go">ادخل ←</span></a>
+    <a class="index-card" href="#labs" data-nav="labs">
+      <span class="num">٥</span><h3>المختبرات التعليمية</h3><span class="en">LEARNING LABS</span>
+      <p>قارن بين النظريات، اختبر مفاهيمها، حلّل الأحداث بعدستها، وابنِ نظريتك.</p>
+      <span class="go">ادخل ←</span></a>
+    <a class="index-card" href="#timeline" data-nav="timeline">
+      <span class="num">٦</span><h3>الخط الزمني</h3><span class="en">FROM THUCYDIDES TO BAGHDAD</span>
+      <p>٢٤٠٠ عام من الكتب والأحداث التي غيّرت طريقة فهم العالم.</p>
+      <span class="go">ادخل ←</span></a>
+    <a class="index-card" href="#quiz" data-nav="quiz">
+      <span class="num">٧</span><h3>تحدي «خمّن النظرية»</h3><span class="en">WHO SAID IT?</span>
+      <p>موقف أو مقولة وأربع عدسات: اعرف صاحب العدسة من كلامه.</p>
+      <span class="go">ادخل ←</span></a>
+  </div>
+</div></section>
+</div>
+
+<section id="mapSec" class="page" data-page="map"><div class="wrap">
   <div class="sec-head"><h2>خريطة العالم التفاعلية</h2><span class="en">THE WORLD THROUGH THEIR EYES</span></div>
   <p class="sec-sub">الأفكار لا تولد في الفراغ. كبس على أي نقطة ذهبية لتلتقي بالمفكر في مدينته، وبدّل العدسة لترى كيف يتلوّن العالم حين تنظر إليه بعين توازن القوى والحرب الباردة والهيمنة — وفي أي عدسة، <b>كبس على أي دولة على الخريطة نفسها</b> وسيظهر لك اسمها ومعلومة سريعة عنها ودورها في تلك العدسة.</p>
   <div class="map-card">
@@ -528,45 +579,44 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   </div>
 </div></section>
 
-<section id="theoriesSec"><div class="wrap">
+<section id="theoriesSec" class="page" data-page="theories"><div class="wrap">
   <div class="sec-head"><h2>رفوف المكتبة: عشر نظريات، عشرة كتب</h2><span class="en">TAKE A BOOK OFF THE SHELF</span></div>
   <p class="sec-sub">كل نظرية كتاب قائم بذاته على الرف، مرتبة من النظرية المعيارية إلى ما بعد الاستعمار. اسحب أي كتاب بضغطة واحدة — وتبدأ رحلته: مفكروه جالسون في أماكنهم، بانتظار أن يحدثوك.</p>
   <div class="shelf" id="theoryGrid"></div>
 </div></section>
 
-<section id="debatesSec"><div class="wrap">
+<section id="debatesSec" class="page" data-page="debates"><div class="wrap">
   <div class="sec-head"><h2>مسرح المناظرات: نظريات تتشابه… وتختلف</h2><span class="en">THE DEBATE THEATRE</span></div>
   <p class="sec-sub">أكثر ما يربك الطلاب: أسماء متقاربة ونظريات تبدو توائم. هنا يتواجه مفكران من مدرستين متشابهتين أمام الموقف نفسه — شاهد الحوار يتحرك جملة جملة على مهل، وسترى الفرق بعينك لا بحفظك. بتقدر توقف المناظرة أو تسرّعها أو تنتقل للسطر التالي بنفسك، وتتدخل بسؤال من الجمهور، وبعد الحكم الأكاديمي تدافع أنت بنفسك في المناظرة المفتوحة.</p>
   <div class="debate-tabs" id="debateTabs"></div>
   <div class="debate-stage" id="debateStage"></div>
 </div></section>
 
-<section id="crisisSec"><div class="wrap">
+<section id="crisisSec" class="page" data-page="crisis"><div class="wrap">
   <div class="sec-head"><h2>مختبر تحويل الأزمات</h2><span class="en">THE CRISIS LAB</span></div>
   <p class="sec-sub">هان ما بتحفظ النظريات، بتعيشها. اختر عدستك النظرية وفاعلك، وادخل أزمة حقيقية مكان صانع القرار: كوبا والسويس والخليج وكوسوفو وبرلين وأوكرانيا وإيران النووية وبحر الصين الجنوبي وفلسطين والبوسنة. ثمانية مؤشرات تتحرك مع قراراتك، وحدث مفاجئ في الطريق، وبعد كل خيار نشرح لك شو بمثل وأي نظرية وراه وليش — ووين اصطدم بمصالح قوة عظمى عطّلت تنفيذه. نهايات الأزمات مراجعة بمعيار الواقع حتى 20/12/2026 — إيران انتهت بحرب لا احتواء، وأوكرانيا بلا تسوية ولا تجميد، وفلسطين بلا دولة — وفي النهاية تقرير أكاديمي يقارن عدستك بما فعلته فعلاً وبما صار فعلياً.</p>
   <div id="crisisStage" aria-live="polite"></div>
 </div></section>
 
-<section id="labsSec"><div class="wrap">
+<section id="labsSec" class="page" data-page="labs"><div class="wrap">
   <div class="sec-head"><h2>المختبرات التعليمية</h2><span class="en">LEARNING LABS</span></div>
   <p class="sec-sub">هان ما بتقرأ النظريات، بتشتغل فيها: قارن بينها، اختبر مفاهيمها، حلّل حدثاً بعدستها، ابنِ نظريتك من افتراضاتك، حاكم نظرية، أو قد سياسة خارجية بنفسك.</p>
   <div class="lab-tabs" id="labTabs" role="group" aria-label="اختر مختبراً"></div>
   <div id="labBody"></div>
 </div></section>
 
-<section id="timelineSec"><div class="wrap">
+<section id="timelineSec" class="page" data-page="timeline"><div class="wrap">
   <div class="sec-head"><h2>الخط الزمني للأفكار والأحداث</h2><span class="en">FROM THUCYDIDES TO BAGHDAD</span></div>
   <p class="sec-sub">انزل ببطء: الخط الذهبي يمتلئ معك، وكل محطة كتاب أو حدث غيّر طريقة فهم العالم. صفِّ حسب النظرية إن أردت.</p>
   <div class="tl-filters" id="tlFilters"></div>
   <ol class="timeline" id="timeline"><span class="fill" id="tlFill"></span></ol>
 </div></section>
 
-<section id="quizSec"><div class="wrap">
+<section id="quizSec" class="page" data-page="quiz"><div class="wrap">
   <div class="sec-head"><h2>تحدي «خمّن النظرية»</h2><span class="en">WHO SAID IT?</span></div>
   <p class="sec-sub">موقف أو مقولة، وأربع عدسات. إن عرفت صاحب العدسة من كلامه، فقد فهمت النظرية فعلاً.</p>
   <div class="quiz-card" id="quizCard"></div>
 </div></section>
-</div>
 
 <main id="theoryView" aria-live="polite"></main>
 
@@ -1431,24 +1481,19 @@ function openTheory(id){
 
     <div class="step" style="display:flex;gap:10px;flex-wrap:wrap">
       <button class="btn ghost" id="backBtn2">→ كل النظريات</button>
-      ${nextTheory(t) ? `<button class="btn" id="nextBtn">الكتاب التالي: ${nextTheory(t).title} ←</button>` : `<a class="btn" href="#quizSec" id="toQuiz">انتهت الكتب — إلى تحدي «خمّن النظرية» ←</a>`}
+      ${nextTheory(t) ? `<button class="btn" id="nextBtn">الكتاب التالي: ${nextTheory(t).title} ←</button>` : `<a class="btn" href="#quiz" id="toQuiz">انتهت الكتب — إلى تحدي «خمّن النظرية» ←</a>`}
     </div>
   </div>`;
   v.classList.add("open");
-  window.scrollTo({top:0});
+  window.scrollTo({top:0, behavior:"instant"});
   $("#backBtn").onclick = closeTheory;
   $("#backBtn2").onclick = closeTheory;
   const nx = $("#nextBtn"); if (nx) nx.onclick = () => openTheory(nextTheory(t).id);
-  const tq = $("#toQuiz"); if (tq) tq.onclick = closeTheory;
+  const tq = $("#toQuiz"); if (tq) tq.onclick = e => { e.preventDefault(); showPage("quiz"); };
   buildStage(t); buildSim(t); buildConcepts(t); buildScenario(t);
 }
 function nextTheory(t){ const i = THEORIES.indexOf(t); return THEORIES[i+1] || null; }
-function closeTheory(){
-  clearInterval(typeTimer);
-  document.body.classList.remove("in-theory");
-  $("#theoryView").classList.remove("open");
-  const el = $("#theoriesSec"); el && el.scrollIntoView({behavior: reduced ? "auto" : "smooth"});
-}
+function closeTheory(){ showPage("theories"); }
 
 function buildStage(t){
   const row = $("#thinkerRow");
@@ -3058,7 +3103,7 @@ function labEvent(box){
     </div>`;
     $$("[data-crisis]", box).forEach(btn => btn.onclick = () => { crisisSlug = btn.dataset.crisis; done = false; render(); });
     bindPicker(box, "lens", v => { lens = v; render(); });
-    $("#eventPlay", box).onclick = () => { playCrisis(crisis); crisisScroll(); };
+    $("#eventPlay", box).onclick = () => { showPage("crisis"); playCrisis(crisis); };
     fields.forEach(([key]) => {
       $("#event-" + key, box).addEventListener("input", e => {
         notes[key] = e.target.value;
@@ -3199,14 +3244,41 @@ function labPolicy(box){
   render();
 }
 
-/* ---------- init ---------- */
-$$(".topnav a").forEach(a => a.addEventListener("click", () => {
-  if (document.body.classList.contains("in-theory")){
-    clearInterval(typeTimer);
-    document.body.classList.remove("in-theory");
-    $("#theoryView").classList.remove("open");
+/* ---------- independent pages: one section per page, nav only ---------- */
+const PAGE_ALIASES = {home:"home", theories:"theories", theoriesSec:"theories",
+  map:"map", mapSec:"map", debates:"debates", debatesSec:"debates",
+  crisis:"crisis", crisisSec:"crisis", labs:"labs", labsSec:"labs",
+  timeline:"timeline", timelineSec:"timeline", quiz:"quiz", quizSec:"quiz"};
+let currentPage = "home";
+function showPage(name, opts){
+  const page = PAGE_ALIASES[name] || "home";
+  currentPage = page;
+  clearInterval(typeTimer);
+  document.body.classList.remove("in-theory");
+  $("#theoryView").classList.remove("open");
+  $$(".page").forEach(el => el.classList.toggle("active", el.dataset.page === page));
+  $$(".topnav [data-nav]").forEach(a => {
+    const on = a.dataset.nav === page;
+    a.classList.toggle("active", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  if (!opts || !opts.keepHash){
+    if (location.hash !== "#" + page) location.hash = page;
   }
+  window.scrollTo({top:0, behavior:"instant"});
+  window.dispatchEvent(new Event("scroll"));
+}
+$$("[data-nav]").forEach(a => a.addEventListener("click", e => {
+  e.preventDefault(); showPage(a.dataset.nav);
 }));
+window.addEventListener("hashchange", () => {
+  const page = PAGE_ALIASES[location.hash.replace("#","")] || "home";
+  if (page !== currentPage || document.body.classList.contains("in-theory"))
+    showPage(page, {keepHash:true});
+});
+
+/* ---------- init ---------- */
+showPage(location.hash.replace("#","") || "home", {keepHash:true});
 renderShelf();
 buildMap();
 renderTimeline();
