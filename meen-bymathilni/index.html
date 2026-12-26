@@ -13,6 +13,7 @@
 <meta property="og:title" content="مين بمثّلني؟">
 <meta property="og:description" content="12 سؤالًا تكشف موقعك السياسي وأقرب حزب أردني إليك ولماذا، مع الأحزاب الـ29 ونواب المجلس الحالي وتصويتاتهم. إجاباتك محفوظة على جهازك فقط.">
 <meta property="og:url" content="https://assad702u-sketch.github.io/Nasarat-alqanuan/meen-bymathilni/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&display=swap">
 <style>
 /* «مين بمثّلني؟» design system — Jordanian civic paper: warm paper, deep green, black ink, sparse red accent. No gradients, no glass, no glow. */
 :root{
@@ -155,6 +156,23 @@ th{color:var(--green-2);border-bottom:2px solid var(--line-2);background:var(--p
  html{scroll-behavior:auto}
 }
 @media print{header,footer,.nextlinks,.row .btn,.tabs,.controls{display:none!important}body{background:#fff}.page{display:none!important}#page-closest{display:block!important}.card,.party{box-shadow:none;break-inside:avoid}details{display:block}details>*{display:block}}
+
+/* تحديث الشكل */
+:root{--font-body:"Readex Pro",system-ui,Tahoma,sans-serif;--font-head:"Readex Pro",system-ui,Tahoma,sans-serif;--radius:12px}
+h2{font-size:1.5rem}.qtitle{font-size:1.35rem}.match{font-size:1.45rem}
+.intro{display:none;text-align:center}.intro h1{font-size:2.4rem;line-height:1.4;margin:24px 0 8px;color:var(--green-2)}
+.intro p{font-size:1.1rem;color:var(--muted);margin:0 0 28px}.intro .btn{width:100%;font-size:1.2rem;min-height:58px}
+.qwrap.start>*{display:none}.qwrap.start>.intro{display:block}
+.qwrap{min-height:100vh;min-height:100dvh}
+@media(max-width:560px){.nav{flex-wrap:nowrap;overflow-x:auto}.brand{width:auto;flex:none}.nav a{flex:none;white-space:nowrap}}
+
+/* تهدئة الشكل */
+header{background:var(--green-2);border-bottom:0}
+h2{border-bottom:1px solid var(--line)}
+.card,.party,.mp,.vcard{border:1px solid var(--line);box-shadow:none}
+details{border-top-style:solid;border-top-color:var(--line)}
+:focus-visible{outline-color:var(--green)}
+.party h3{font-size:1.45rem}.match{font-size:1.9rem}.party .note,.party .rank{font-size:.84rem}
 </style>
 </head>
 <body>
@@ -170,6 +188,7 @@ th{color:var(--green-2);border-bottom:2px solid var(--line-2);background:var(--p
 
 <section class="page" id="page-questions" aria-label="الأسئلة">
   <div class="qwrap">
+    <div class="intro"><h1>مين بمثّلني؟</h1><p>12 سؤالًا، وتعرف أي حزب أقرب إليك ولماذا.<br>إجاباتك محفوظة على جهازك فقط.</p><button class="btn" id="startBtn">ابدأ</button></div>
     <div class="qmeta" id="qMeta">السؤال 1 من 12</div>
     <div class="progresswrap" role="progressbar" aria-label="تقدم الأسئلة" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1" id="progressWrap"><div class="progress" id="progress"></div></div>
     <div class="qtitle" id="qTitle"></div>
@@ -192,8 +211,10 @@ th{color:var(--green-2);border-bottom:2px solid var(--line-2);background:var(--p
       <div class="bar"><div class="marker" id="socMarker"></div></div>
       <div class="scale"><span>محافظ</span><span>وسط</span><span>تقدمي</span></div>
       <p id="socLabel"></p></div>
-    <p class="note">طريقة الحساب بشفافية: كل خيار أ=0، ب=1، ج=2. المحور الاقتصادي من الأسئلة 1–6، والاجتماعي السياسي من 7–12، والنسبة = المجموع ÷ 12 × 100. النطاقات: 0–33 يمين/محافظ، 34–66 وسط، 67–100 يسار/تقدمي. إجاباتك محفوظة على جهازك فقط، ولا تُرسل إلى أي خادم. هذه خريطة تقريبية لموقعك السياسي، وليست حكمًا نهائيًا عليك.</p>
+    <p class="note">طريقة الحساب بشفافية: لكل خيار قيمة ثابتة (0 أو 1 أو 2)، وترتيب ظهور الخيارات عشوائي. المحور الاقتصادي من الأسئلة 1–6، والاجتماعي السياسي من 7–12، والنسبة = المجموع ÷ 12 × 100. النطاقات: 0–33 يمين/محافظ، 34–66 وسط، 67–100 يسار/تقدمي. إجاباتك محفوظة على جهازك فقط، ولا تُرسل إلى أي خادم. هذه خريطة تقريبية لموقعك السياسي، وليست حكمًا نهائيًا عليك.</p>
     <div class="row">
+      <button class="btn" id="imgBtn">صورة النتيجة</button>
+      <button class="btn" id="waBtn">شارك على واتساب</button>
       <button class="btn secondary" id="shareBtn">انسخ نتيجتي وشاركها</button>
       <button class="btn secondary" id="printBtn">اطبع النتيجة</button>
       <button class="btn secondary" id="editBtn">تعديل إجاباتي</button>
@@ -202,7 +223,7 @@ th{color:var(--green-2);border-bottom:2px solid var(--line-2);background:var(--p
     </div>
   </div>
   <h3 style="color:var(--green-2)">أقرب الأحزاب إليك، ولماذا وكيف يتشابه معك كل منها؟</h3>
-  <p>مرتّبة بحسب تطابق إجاباتك مع مواقف كل حزب <strong>الموثقة</strong> من برنامجه أو مواقفه المعلنة كما دخلت انتخابات 2024. افتح أي حزب لترى التفاصيل قضيةً قضية: إجابتك، وموقف الحزب، وأين اتفقتما وأين اختلفتما. والقضية التي لم نجد لها موقفًا موثقًا مكتوب عنها «غير موثق» ولا تدخل في نسبة القرب أبدًا، فانتبه إلى عدد القضايا الموثقة إلى جانب كل نسبة. والحزب الذي تقل مواقفه الموثقة عن 3 قضايا لا يدخل الترتيب العادل. وتجد جميع الأحزاب الأردنية ببطاقاتها الكاملة في الصفحة التالية.</p>
+  <details style="margin:0;border:0"><summary>كيف رتّبنا الأحزاب؟</summary><p>مرتّبة بحسب تطابق إجاباتك مع مواقف كل حزب <strong>الموثقة</strong> من برنامجه أو مواقفه المعلنة كما دخلت انتخابات 2024. افتح أي حزب لترى التفاصيل قضيةً قضية: إجابتك، وموقف الحزب، وأين اتفقتما وأين اختلفتما. والقضية التي لم نجد لها موقفًا موثقًا مكتوب عنها «غير موثق» ولا تدخل في نسبة القرب أبدًا، فانتبه إلى عدد القضايا الموثقة إلى جانب كل نسبة. والحزب الذي تقل مواقفه الموثقة عن 3 قضايا لا يدخل الترتيب العادل. وتجد جميع الأحزاب الأردنية ببطاقاتها الكاملة في الصفحة التالية.</p></details>
   <div id="closest"></div>
   <div class="nextlinks"><a class="btn" href="#/parties">الصفحة التالية: جميع الأحزاب الأردنية ←</a></div>
 </section>
@@ -280,6 +301,7 @@ th{color:var(--green-2);border-bottom:2px solid var(--line-2);background:var(--p
 </section>
 
 <section class="page" id="page-methodology" aria-label="المنهجية والمصادر">
+  <p style="margin-top:20px"><a class="btn" href="https://github.com/assad702u-sketch/Nasarat-alqanuan/issues/new?title=%D8%A8%D9%84%D8%A7%D8%BA%20%D8%B9%D9%86%20%D8%AE%D8%B7%D8%A3" target="_blank" rel="noopener">بلّغ عن خطأ</a></p>
   <h2>المنهجية والمصادر</h2>
   <div class="card" id="methodCard"></div>
   <div class="card">
@@ -362,14 +384,19 @@ function renderQuestion(){
   qMeta.textContent='السؤال '+(idx+1)+' من 12';document.getElementById('progressWrap').setAttribute('aria-valuenow',idx+1);
   progress.style.width=(idx/12*100)+'%';
   qTitle.textContent=q.t;optionsEl.innerHTML='';
-  q.o.forEach(function(text,i){
+  if(!ORDER[idx]){var o=q.o.map(function(_,k){return k;});
+    for(var n=o.length-1;n>0;n--){var j=Math.floor(Math.random()*(n+1)),t=o[n];o[n]=o[j];o[j]=t;}ORDER[idx]=o;}
+  ORDER[idx].forEach(function(i){var text=q.o[i];
     var b=document.createElement('button');b.className='opt'+(answers[idx]===i?' selected':'');
     b.textContent=text;b.setAttribute('aria-pressed',answers[idx]===i?'true':'false');b.setAttribute('aria-label',QUESTIONS[idx].t+': '+text);
     b.onclick=function(){answers[idx]=i;
       if(idx<11){idx++;saveState();renderQuestion();}
       else{completed=true;editing=false;saveState();progress.style.width='100%';location.hash='#/closest';route();}};
     optionsEl.appendChild(b);});
-  backBtn.disabled=idx===0;}
+  backBtn.disabled=idx===0;
+  document.querySelector('.qwrap').classList.toggle('start',!started&&!editing&&answers.every(function(a){return a===null;}));}
+var started=false,ORDER=[];
+document.getElementById('startBtn').onclick=function(){started=true;renderQuestion();};
 backBtn.onclick=function(){if(idx>0){idx--;saveState();renderQuestion();}};
 
 function renderClosest(isReturn){
@@ -390,7 +417,7 @@ function renderClosest(isReturn){
   document.getElementById('closest').innerHTML=top.map(function(x,rank){
     var p=x.p,m=x.m;
     return '<div class="party"><span class="rank">الأقرب '+(rank+1)+'</span>'
-      +'<div class="match">نسبة القرب '+m.pct+'٪</div><h3>'+esc(p.name)+'</h3>'
+      +'<div class="match">'+m.pct+'٪ في '+m.documented+' من 12 قضية</div><h3>'+esc(p.successor?p.successor+' (سابقًا: '+p.name.split(' (')[0]+')':p.name)+'</h3>'
       +(p.successor?'<p class="note">تنبيه: هذا هو الكيان كما دخل انتخابات 2024 ثم اندمج لاحقًا؛ وخلفه الحالي <strong>'+esc(p.successor)+'</strong>، والمطابقة مبنية على برنامج 2024 لا على برنامج الخلف الحالي.</p>':'')
       +'<p class="note">موثق في '+m.documented+' من 12 قضية، والنسبة محسوبة على الموثق فقط.</p>'
       +'<p><span class="agree">اتفقتما في:</span> '+esc(topList(m.agree))+'<br><span class="near">تقاربتما في:</span> '+esc(topList(m.near))+'<br><span class="diff">اختلفتما في:</span> '+esc(topList(m.diffs))+'</p>'
@@ -404,6 +431,31 @@ document.getElementById('restartBtn').onclick=function(){
   clearState();answers=new Array(12).fill(null);idx=0;completed=false;resumed=false;editing=false;
   location.hash='#/questions';route();};
 
+document.getElementById('waBtn').onclick=function(){
+  var t=lastSummary.indexOf('http')<0?lastSummary+'\n'+location.href.split('#')[0]:lastSummary;
+  window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank','noopener');};
+/* أقرب الأحزاب أولاً ثم تفاصيل المحاور */
+(function(){var page=document.getElementById('page-closest'),card=page.querySelector('.card'),list=document.getElementById('closest');
+  page.insertBefore(card,list.nextSibling);})();
+document.getElementById('imgBtn').onclick=function(){
+  var r=computeAxes(answers),top=PARTIES.map(function(p){return{p:p,m:matchParty(answers,p)};})
+    .filter(function(x){return x.m.documented>=3;})
+    .sort(function(a,b){return (b.m.pct-a.m.pct)||(b.m.documented-a.m.documented);}).slice(0,3);
+  var c=document.createElement('canvas');c.width=1080;c.height=1920;var g=c.getContext('2d');
+  function text(t,y,size,color,w){g.fillStyle=color;g.font=(w||400)+' '+size+'px "Readex Pro",Tahoma,sans-serif';g.fillText(t,540,y,960);}
+  function draw(){g.fillStyle='#f6f1e5';g.fillRect(0,0,1080,1920);g.fillStyle='#14532d';g.fillRect(0,0,1080,24);
+    g.direction='rtl';g.textAlign='center';
+    text('مين بمثّلني؟',220,96,'#0d3d21',700);text('أقرب الأحزاب إلى إجاباتي',330,48,'#5d574c');
+    top.forEach(function(x,k){var y=520+k*310;g.fillStyle='#fffdf8';g.fillRect(70,y-90,940,260);
+      text(x.p.name,y,52,'#1b1a17',700);text('نسبة القرب '+x.m.pct+'٪',y+75,46,'#14532d',600);
+      text('موثق في '+x.m.documented+' من 12 قضية',y+135,32,'#5d574c');});
+    text('اقتصاديًا '+r.econ+'٪ يسار، اجتماعيًا '+r.soc+'٪ تقدمي',1540,38,'#1b1a17');
+    text('جرّب بنفسك:',1700,40,'#5d574c');text('assad702u-sketch.github.io/Nasarat-alqanuan/meen-bymathilni',1770,30,'#14532d');
+    c.toBlob(function(b){var f=new File([b],'natijati.png',{type:'image/png'});
+      function save(){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click();}
+      if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(function(e){if(e.name!=='AbortError')save();});else save();},'image/png');}
+  (document.fonts?document.fonts.load('700 48px "Readex Pro"','مين'):Promise.resolve()).then(draw,draw);
+};
 /* parties page */
 var partySearch=document.getElementById('partySearch'),partyFilter=document.getElementById('partyFilter');
 document.getElementById('partyCoverage').textContent=META.partyCoverage;
