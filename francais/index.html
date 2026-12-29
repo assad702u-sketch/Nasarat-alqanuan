@@ -6,6 +6,14 @@
 <meta name="color-scheme" content="light dark"/>
 <link rel="icon" href="data:,"/>
 <title>اللغة الفرنسية</title>
+<meta name="description" content="تعلّم الفرنسي A1 بالعربي: 18 درس على خريطة طريق، نطق مسجّل لكل كلمة، ألعاب وإملاء وقصص.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تعلّم الفرنسي — كلمة كلمة">
+<meta property="og:description" content="18 درس على خريطة طريق، نطق مسجّل لكل كلمة، ألعاب وإملاء وقصص.">
+<meta property="og:url" content="https://assad702u-sketch.github.io/Nasarat-alqanuan/francais/">
+<meta property="og:image" content="https://assad702u-sketch.github.io/Nasarat-alqanuan/francais/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script src="audio/index.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -489,8 +497,10 @@ nav.main a.on{background:var(--navy);color:#fff}
 
   <section class="block" id="quiz">
     <h2 class="sec"><span class="no">ت</span> تمارين تفاعلية</h2>
+    <p class="sec-sub">10 أسئلة بالجولة. اختار جولة أو كمّل من وين وقفت.</p>
+    <div class="chips" id="quizRounds"></div>
     <div id="quizList"></div>
-    <div class="scorebar"><span id="scoreTxt">النتيجة: 0 / 74</span><button class="btn" id="quizReset">إعادة التمرين</button></div>
+    <div class="scorebar"><span id="scoreTxt">النتيجة: 0 / 74</span><button class="btn" id="quizReset">عيد الجولة</button></div>
   </section>
 
   <section class="block" id="corrector">
@@ -1325,20 +1335,42 @@ function speakTTS(text){
     window.speechSynthesis.speak(u);
   }catch(e){}
 }
-function speak(text){
-  if(!text) return;
-  var seg=null;
-  if(typeof AUDIO_MAP!=="undefined"){
-    seg=AUDIO_MAP[akey(text)]||AUDIO_MAP[akey(text.replace(/[.,!?;:]/g,""))]||null;
-  }
-  if(seg){
-    if(window.speechSynthesis) window.speechSynthesis.cancel();
-    playSeg(seg, text);
-    return;
-  }
-  playToken++; stopCurrent();
-  speakTTS(text);
+/* تسجيلات: ملف صغير لكل كلمة وجملة، اسمه من نص الكلمة نفسه. اللي ما إله تسجيل بينقرأ بصوت الجهاز */
+var recEl=null, recTok=0;
+function recKey(t){
+  t=String(t||"").toLowerCase().replace(/’/g,"'").replace(/\s+/g," ").trim();
+  return (t.split(" ").length>3&&/[?!]/.test(t))?t:t.replace(/[.,!?;:»«"…]/g,"").replace(/\s+/g," ").trim();
 }
+function recId(t){
+  var k=recKey(t),a=0x811c9dc5,b=0x1000193^0x5bd1e995; if(!k) return null;
+  for(var i=0;i<k.length;i++){ var c=k.charCodeAt(i); a=Math.imul(a^c,0x01000193)>>>0; b=(Math.imul(b^c,0x01000193)+7)>>>0; }
+  var id=("0000000"+a.toString(16)).slice(-8)+("000"+(b&0xffff).toString(16)).slice(-4);
+  return (window.FR_REC&&window.FR_REC[id])?id:null;
+}
+function stopRec(){ recTok++; if(recEl){ recEl.onended=recEl.onerror=null; try{ recEl.pause(); }catch(e){} } }
+function playRec(ids,rate,text){
+  stopRec(); stopCurrent(); if(window.speechSynthesis) window.speechSynthesis.cancel();
+  var my=recTok,i=0; if(!recEl) recEl=new Audio();
+  function fail(){ if(my!==recTok) return; recTok++; speakTTS(text); }
+  function next(){
+    if(my!==recTok||i>=ids.length) return;
+    recEl.src="audio/"+ids[i++]+".mp3"; recEl.defaultPlaybackRate=recEl.playbackRate=rate||1;
+    var pr=recEl.play(); if(pr&&pr.catch) pr.catch(function(e){ if(e&&e.name==="NotSupportedError") fail(); });
+  }
+  recEl.onended=function(){ setTimeout(next,280); }; recEl.onerror=fail; next();
+}
+function speak(text,rate){
+  if(!text) return;
+  var id=recId(text), ids=id?[id]:null;
+  if(!ids){
+    var parts=String(text).match(/[^.!?…]+[.!?…]*/g)||[];
+    parts=parts.map(function(x){return x.trim();}).filter(function(x){return /[A-Za-zÀ-ÿ]/.test(x);});
+    if(parts.length>1){ ids=parts.map(recId); if(ids.indexOf(null)>=0) ids=null; }
+  }
+  if(ids){ playRec(ids,rate,text); return; }
+  stopRec(); stopCurrent(); speakTTS(text);
+}
+function speakAll(list,rate){ var ids=list.map(recId); if(ids.indexOf(null)<0) playRec(ids,rate,list.join(" ")); else speak(list.join(" "),rate); }
 if('speechSynthesis' in window){ window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged=function(){ window.speechSynthesis.getVoices(); }; }
 /* ============ نافذة الكلمة ============ */
 var overlay=document.getElementById('overlay');
@@ -1792,28 +1824,45 @@ var QUIZ=[
  {q:"___ ? — Il a 5 ans. (لاقي السؤال)",opts:["Quel âge a-t-il ?","Quelle est sa profession ?","Il habite où ?","Comment il s'appelle ?"],ans:0,ex:"الجواب عمر، فالسؤال: Quel âge a-t-il ? وانتبه: العمر دايماً مع avoir."},
  {q:"Carla vient du Mexique et elle chante. Elle est ___ et ___. (من fiche pédagogique)",opts:["mexicaine / chanteuse","mexicain / chanteur","mexicaine / chanteur","mexicaines / chanteuses"],ans:0,ex:"مؤنث مفرد: mexicain → mexicaine، و chanteur → chanteuse (نهاية -eur بتصير -euse)."}
 ];
-var answered={}, score=0;
+var QSTEP=10, qRound=0, answered={}, score=0;
+try{ answered=JSON.parse(localStorage.getItem("frA1QuizV1")||"{}")||{}; }catch(e){}
 var quizList=document.getElementById('quizList');
+function qIdx(r){ var o=[]; for(var i=r*QSTEP;i<Math.min(QUIZ.length,(r+1)*QSTEP);i++) o.push(i); return o; }
+function qStat(r){ var ix=qIdx(r),a=0,k=0; ix.forEach(function(i){ if(answered[i]!==undefined){ a++; if(answered[i]===QUIZ[i].ans) k++; } }); return {n:ix.length,a:a,k:k}; }
+function qSave(){ try{ localStorage.setItem("frA1QuizV1",JSON.stringify(answered)); }catch(e){} }
+function qText(q){
+  var m=/^(.*?)\s*\(([^()]*[\u0600-\u06FF][^()]*)\)\s*$/.exec(q);
+  if(m&&/[A-Za-zÀ-ÿ_]/.test(m[1])&&!/[\u0600-\u06FF]/.test(m[1])) return '<span class="fr qfr">'+esc(m[1])+'</span><small class="qhint">'+esc(m[2])+'</small>';
+  return '<bdi>'+esc(q)+'</bdi>';
+}
 function renderQuiz(){
-  quizList.innerHTML=QUIZ.map(function(item,qi){
+  var R=Math.ceil(QUIZ.length/QSTEP), st=qStat(qRound);
+  document.getElementById('quizRounds').innerHTML=Array.apply(null,Array(R)).map(function(_,r){
+    var x=qStat(r); return '<button type="button" class="chip'+(r===qRound?' on':'')+'" data-round="'+r+'" aria-pressed="'+(r===qRound)+'">'+(r+1)+(x.a===x.n?' · '+x.k+'/'+x.n:'')+'</button>'; }).join('');
+  quizList.innerHTML=qIdx(qRound).map(function(qi,n){
+    var item=QUIZ[qi];
     var opts=item.opts.map(function(o,oi){
       var cls='opt', dis='';
       if(answered[qi]!==undefined){ dis='disabled'; if(oi===item.ans) cls+=' correct'; else if(oi===answered[qi]) cls+=' wrong'; }
       return '<button type="button" class="'+cls+'" data-q="'+qi+'" data-o="'+oi+'" '+dis+'><span class="fr">'+esc(o)+'</span></button>';
     }).join('');
     var ex=(answered[qi]!==undefined)?'<div class="qexp show">'+(answered[qi]===item.ans?'✓ صح! ':'✗ مش هيك. ')+esc(item.ex)+'</div>':'<div class="qexp"></div>';
-    return '<div class="qcard"><div class="qq"><span class="qnum">'+(qi+1)+'.</span> <bdi>'+esc(item.q)+'</bdi></div><div class="opts">'+opts+'</div>'+ex+'</div>';
-  }).join('');
-  document.getElementById('scoreTxt').textContent="النتيجة: "+score+" / "+QUIZ.length+" · أجبت عن "+Object.keys(answered).length+" سؤال";
+    return '<div class="qcard"><div class="qq"><span class="qnum">سؤال '+(n+1)+'</span> '+qText(item.q)+'</div><div class="opts">'+opts+'</div>'+ex+'</div>';
+  }).join('')+(st.a===st.n?'<div class="panel" style="text-align:center"><h3>خلّصت الجولة '+(qRound+1)+': '+st.k+' من '+st.n+'</h3>'+(qRound<R-1?'<button type="button" class="btn primary" data-round="'+(qRound+1)+'">الجولة '+(qRound+2)+' ←</button>':'<p class="note">هاي آخر جولة. راجع أخطاءك من «دفتر أخطائي».</p>')+'</div>':'');
+  document.getElementById('scoreTxt').textContent="الجولة "+(qRound+1)+" من "+R+" · صح "+st.k+" · جاوبت "+st.a+" من "+st.n;
 }
+(function(){ var R=Math.ceil(QUIZ.length/QSTEP); for(var r=0;r<R;r++){ if(qStat(r).a<qStat(r).n){ qRound=r; break; } } })();
 quizList.addEventListener('click',function(e){
   var b=e.target.closest('.opt'); if(!b||b.disabled) return;
   var qi=+b.getAttribute('data-q'), oi=+b.getAttribute('data-o');
   if(answered[qi]!==undefined) return;
-  answered[qi]=oi; if(oi===QUIZ[qi].ans) score++;
-  renderQuiz();
+  answered[qi]=oi; qSave(); renderQuiz();
 });
-document.getElementById('quizReset').addEventListener('click',function(){ answered={}; score=0; renderQuiz(); document.getElementById('quiz').scrollIntoView({behavior:'smooth'}); });
+document.getElementById('quiz').addEventListener('click',function(e){
+  var b=e.target.closest('[data-round]'); if(!b) return;
+  qRound=+b.getAttribute('data-round'); renderQuiz(); window.scrollTo({top:0,behavior:'instant'});
+});
+document.getElementById('quizReset').addEventListener('click',function(){ qIdx(qRound).forEach(function(i){ delete answered[i]; }); qSave(); renderQuiz(); window.scrollTo({top:0,behavior:'instant'}); });
 renderQuiz();
 /* ============ خريطة الامتحان ============ */
 var EXAM=[
@@ -1946,7 +1995,7 @@ function renderReadings(){
 }
 readingList.addEventListener('click',function(e){
   var lb=e.target.closest('[data-listen]');
-  if(lb){ var P=READINGS[+lb.getAttribute('data-listen')]; speak(P.s.map(function(s){return s.fr;}).join(' ')); return; }
+  if(lb){ var P=READINGS[+lb.getAttribute('data-listen')]; speakAll(P.s.map(function(s){return s.fr;})); return; }
   var tb=e.target.closest('[data-tr]');
   if(tb){ var pi2=+tb.getAttribute('data-tr'); rTr[pi2]=!rTr[pi2]; var art=document.getElementById('passage-'+pi2); art.classList.toggle('showtr',rTr[pi2]); tb.textContent=rTr[pi2]?'إخفاء الترجمة':'إظهار الترجمة'; return; }
   var b=e.target.closest('.opt'); if(!b||b.disabled) return;
@@ -3017,7 +3066,7 @@ function renderStories(){
 }
 document.getElementById('storyList').addEventListener('click',function(e){
   var lb=e.target.closest('[data-story-listen]');
-  if(lb){ var P=STORIES[+lb.getAttribute('data-story-listen')]; speak(P.s.map(function(s){return s.fr;}).join(' ')); return; }
+  if(lb){ var P=STORIES[+lb.getAttribute('data-story-listen')]; speakAll(P.s.map(function(s){return s.fr;})); return; }
   var tb=e.target.closest('[data-story-tr]');
   if(tb){ var pi=+tb.getAttribute('data-story-tr'); storyTr[pi]=!storyTr[pi]; renderStories(); return; }
   var b=e.target.closest('.opt'); if(!b||b.disabled) return;
@@ -4632,6 +4681,7 @@ function normSkillText(s){
   return stripAccents(String(s).toLowerCase().replace(/[’]/g,"'")).replace(/\s+/g," ").trim();
 }
 function speakSlow(text){
+  if(recId(text)){ speak(text,.7); return; }
   try{
     window.speechSynthesis.cancel();
     var u=new SpeechSynthesisUtterance(text);
@@ -4777,11 +4827,11 @@ document.getElementById('lessonList').addEventListener('click',function(e){
     return;
   }
   var play=e.target.closest('[data-sk-play]');
-  if(play){ var pid=play.getAttribute('data-sk-play'); speak(SKILLS[pid].listen.s.map(function(s){return s[0];}).join(' ')); return; }
+  if(play){ var pid=play.getAttribute('data-sk-play'); speakAll(SKILLS[pid].listen.s.map(function(s){return s[0];})); return; }
   var slow=e.target.closest('[data-sk-slow]');
   if(slow){ var sid=slow.getAttribute('data-sk-slow'); speakSlow(SKILLS[sid].listen.s.map(function(s){return s[0];}).join(' ')); return; }
   var rl=e.target.closest('[data-sk-readlisten]');
-  if(rl){ var rid=rl.getAttribute('data-sk-readlisten'); speak(SKILLS[rid].read.s.map(function(s){return s[0];}).join(' ')); return; }
+  if(rl){ var rid=rl.getAttribute('data-sk-readlisten'); speakAll(SKILLS[rid].read.s.map(function(s){return s[0];})); return; }
   var trb=e.target.closest('[data-sk-tr]');
   if(trb){
     var panel=trb.closest('.skill-panel');
@@ -5022,7 +5072,7 @@ document.getElementById('lessonList').addEventListener('click',function(e){
     var navEl=document.querySelector('nav.main');
     if(navEl) navEl.classList.remove('open');
     try{ if(window.speechSynthesis) window.speechSynthesis.cancel(); }catch(e){}
-    try{ if(typeof stopCurrent==='function') stopCurrent(); }catch(e){}
+    try{ stopRec(); stopCurrent(); }catch(e){}
     try{ window.scrollTo({top:0,left:0,behavior:'instant'}); }catch(e){ window.scrollTo(0,0); }
     if(window.requestAnimationFrame) requestAnimationFrame(function(){
       try{ window.scrollTo({top:0,left:0,behavior:'instant'}); }catch(e){ window.scrollTo(0,0); }
@@ -5096,6 +5146,15 @@ document.getElementById('lessonList').addEventListener('click',function(e){
 
 <style>
 .mid-sec{margin-top:1.4rem}
+.mid-table{table-layout:fixed;width:100%}
+.mid-table td,.mid-table th{overflow-wrap:anywhere}
+.mid-table .mid-in,.mid-table .mid-in.short{width:100%;min-width:0;box-sizing:border-box}
+.qnum{display:block;color:var(--red);font-size:.85rem;font-weight:900}
+.qfr{display:block;direction:ltr;text-align:left;font-size:1.12rem}
+.qhint{display:block;color:var(--muted);font-weight:700}
+#quiz .scorebar{flex-wrap:nowrap;align-items:center;gap:.6rem;font-size:.92rem}
+#quiz .scorebar .btn{flex:none}
+#quizList .opt{direction:ltr;text-align:left}
 .mid-sec>h3{font-size:1.15rem;margin:.2rem 0 .15rem}
 .mid-sec .mid-fr{direction:ltr;text-align:left;font-weight:700;color:var(--navy)}
 .mid-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.7rem .95rem;margin:.5rem 0}
