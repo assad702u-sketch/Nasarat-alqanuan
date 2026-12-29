@@ -15,7 +15,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Archivo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>try{var _t=localStorage.getItem("ielts-theme");document.documentElement.setAttribute("data-theme",_t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));}catch(e){document.documentElement.setAttribute("data-theme","light");}</script>
 <style>
 :root{
   --bg:#f4f6f9; --surface:#ffffff; --surface2:#eef1f6; --ink:#101c30; --muted:#5a6a82;
@@ -23,14 +24,6 @@
   --red:#c0392b; --red-soft:#fdecea; --blue:#1d5fc4; --blue-soft:#e6eefc; --violet:#6a3ec9; --violet-soft:#efe9fb;
   --green:#1e7d32; --green-soft:#e6f4e8; --radius:14px;
   --bottom-padding:0px;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#0b111d; --surface:#141d2e; --surface2:#1a2639; --ink:#eef2f8; --muted:#9fb0c7;
-    --line:#2a3a54; --navy:#dbe7fa; --teal:#2fbfA5; --teal-soft:#123730; --amber:#f0a832; --amber-soft:#3a2c10;
-    --red:#ff8a7a; --red-soft:#3d1d18; --blue:#7fb0ff; --blue-soft:#16294d; --violet:#bb9dff; --violet-soft:#271b4d;
-    --green:#7bd88f; --green-soft:#173a20;
-  }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -60,7 +53,6 @@ a{color:var(--blue)}
 .tabs-inner{display:flex;flex-wrap:wrap;gap:8px}
 .tab{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:.95rem;font-weight:600;min-height:44px}
 .tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-@media (prefers-color-scheme: dark){.tab[aria-selected="true"]{background:#eef2f8;color:#101c30;border-color:#eef2f8}}
 .tab .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
 
 /* ===== Generic ===== */
@@ -97,7 +89,6 @@ details .inside{padding-bottom:14px}
 .btn{border:0;border-radius:10px;padding:10px 20px;font-weight:700;font-size:.98rem;min-height:44px}
 .btn-primary{background:var(--teal);color:#fff}
 .btn-navy{background:var(--navy);color:#fff}
-@media (prefers-color-scheme: dark){.btn-navy{background:#eef2f8;color:#101c30}}
 .btn-ghost{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
 .btn-amber{background:var(--amber);color:#fff}
 .btn:disabled{opacity:.45;cursor:not-allowed}
@@ -198,42 +189,152 @@ section.block.fold{margin-top:12px}
 body.playing{--bottom-padding:84px}
 .qbox .q,.qbox .opts{direction:ltr;text-align:left}
 #scoresCard td.b{direction:ltr;white-space:nowrap}
+
+/* ===== London road map theme (sister of the French site) ===== */
+html[data-theme="light"]{color-scheme:light;--bg:#FBF3E2;--surface:#FFFFFF;--surface2:#F4EAD3;--ink:#16213C;--muted:#5B657D;--line:#E4D8BE;--navy:#1B2F5E;--teal:#0F6B4F;--teal-soft:#E6F4EC;--amber:#A86A00;--amber-soft:#FFF6DC;--red:#C8102E;--red-soft:#FDECEF;--blue:#1D4FA8;--blue-soft:#E8EDF9;--violet:#5E37B5;--violet-soft:#EFE9FB;--green:#177245;--green-soft:#E6F4EC;--accent:#C8102E;--on-accent:#fff;--gold:#B8860B;--gold-soft:#FFF6DC;--shadow:0 10px 30px rgba(22,33,60,.10);--radius:18px}
+html[data-theme="dark"]{color-scheme:dark;--bg:#0E1322;--surface:#171E33;--surface2:#1E2742;--ink:#EEF1FA;--muted:#A7B0C6;--line:#2C3654;--navy:#8FA8E8;--teal:#5FD598;--teal-soft:#173528;--amber:#F0B84A;--amber-soft:#332A12;--red:#FF7C8E;--red-soft:#3A1E28;--blue:#8FB4FF;--blue-soft:#1E2A4D;--violet:#BB9DFF;--violet-soft:#271B4D;--green:#5FD598;--green-soft:#173528;--accent:#FF6B81;--on-accent:#1A0B10;--gold:#E8C15A;--gold-soft:#332A12;--shadow:0 10px 30px rgba(0,0,0,.35);--radius:18px}
+body{font-family:'Cairo',system-ui,sans-serif}
+h1,h2,h3{font-weight:900}
+.en,.flash .w,.srs .w,.bandtable td.b{font-family:'Poppins','Cairo',sans-serif}
+.card,.qbox,.flash,.passage,details{box-shadow:var(--shadow)}
+.qbox .opt,.flash{box-shadow:none}
+.opt{background:var(--surface2)}
+.btn{border-radius:12px;font-weight:800}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-navy{background:var(--navy);color:#fff}
+html[data-theme="dark"] .btn-navy{color:#0E1322}
+.btn-amber{background:var(--accent);color:var(--on-accent)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+html[data-theme="dark"] .chip[aria-pressed="true"]{color:#0E1322}
+.sec-head h2{font-weight:900}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.05rem;border:0;background:none;color:var(--ink);padding:0;min-height:44px;margin-inline-end:auto}
+.brand svg{width:34px;height:26px;flex:none}
+.hchip{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);color:var(--ink);border-radius:999px;padding:3px 11px;font-weight:900;font-size:.88rem;white-space:nowrap}
+.tbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;min-width:44px;min-height:44px;padding:4px 14px;font-weight:800}
+.tabs{position:static;background:none;padding:0;flex:1 1 100%}
+.tabs-inner{display:flex;flex-wrap:wrap;gap:6px;overflow:visible;margin:0;padding:0}
+.tab{background:var(--surface2);border:1px solid var(--line);padding:6px 14px;font-size:.92rem;font-weight:800}
+.tab[aria-selected="true"],html[data-theme="dark"] .tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+html[data-theme="dark"] .tab[aria-selected="true"]{color:#0E1322}
+#menuBtn{display:none}
+@media(max-width:899px){
+  #menuBtn{display:inline-flex;align-items:center;gap:6px}
+  .tabs{display:none}.topbar.open .tabs{display:block;padding:4px 0 6px}
+  .tabs-inner{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .tab{white-space:normal}
+}
+@media(max-width:400px){.tb-in{gap:6px;padding:8px 12px}.brand span{display:none}.hchip{padding:3px 9px}}
+.hero{background:#1B2F5E;border-radius:24px!important;margin:16px 0 0;padding:22px 20px}
+html[data-theme="dark"] .hero{background:#1E2A4D}
+.hero h1 .en{color:#FFD166}
+.hero .sub{color:#D7DFF5}
+.hero-stats{display:flex!important;gap:8px}
+.hstat{min-width:0;padding:5px 12px;display:inline-flex;gap:6px;align-items:baseline}
+.hstat b{display:inline;font-size:1.05rem}
+body.sub .hero{display:none}
+section.block{margin-top:26px}
+.today{border:2px solid color-mix(in srgb,var(--navy) 38%,transparent);box-shadow:var(--shadow)}
+.task input{accent-color:var(--green)}
+.task button{background:var(--blue-soft);color:var(--navy)}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.phases button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:8px 4px;font-weight:800;font-size:.86rem;line-height:1.5;min-height:56px}
+.phases small{display:block;color:var(--muted);font-weight:700}
+.phases button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.phases button[aria-pressed="true"] small{color:inherit;opacity:.85}
+html[data-theme="dark"] .phases button[aria-pressed="true"]{color:#0E1322}
+.road{position:relative;max-width:640px;margin:14px auto 0;direction:ltr;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--surface2);background-image:radial-gradient(color-mix(in srgb,var(--navy) 14%,transparent) 1.3px,transparent 1.4px);background-size:22px 22px}
+.road>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stn{position:absolute;width:54px;height:54px;transform:translate(-50%,-50%);border-radius:50%;border:4px solid var(--surface);background:var(--navy);color:#fff;font-family:'Poppins',sans-serif;font-weight:800;font-size:1.05rem;padding:0;z-index:2;box-shadow:0 4px 12px rgba(0,0,0,.22)}
+html[data-theme="dark"] .stn{color:#0E1322}
+.stn.done{background:var(--green)}
+.stn.now{background:var(--accent);color:var(--on-accent);width:62px;height:62px;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 50%,transparent)}50%{box-shadow:0 0 0 12px transparent}}
+.lbl{position:absolute;transform:translateY(-50%);z-index:2;direction:rtl;text-align:right;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:7px 11px;font-family:inherit;font-weight:800;font-size:.88rem;line-height:1.5;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.lbl small{display:block;color:var(--muted);font-weight:700;font-size:.78rem}
+.lbl.now{border:2px solid var(--accent)}.lbl.now small{color:var(--accent)}
+.lbl.done small{color:var(--green)}
+.owl{position:absolute;width:54px;height:70px;transform:translate(-50%,-82%);z-index:3;pointer-events:none}
+@media (prefers-reduced-motion: no-preference){.owl{animation:bob 2.6s ease-in-out infinite}}
+@keyframes bob{50%{transform:translate(-50%,-88%)}}
+@media (prefers-reduced-motion: reduce){.stn.now{animation:none}}
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.rooms button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:18px;padding:14px;text-align:right;font-weight:900;font-size:1.02rem;box-shadow:var(--shadow);line-height:1.5}
+.rooms i{display:block;font-style:normal;font-size:1.5rem;line-height:1.3}
+.rooms small{display:block;color:var(--muted);font-weight:600;font-size:.86rem}
+/* map drawing colours */
+.r-base{fill:none;stroke:var(--surface);stroke-width:32;stroke-linecap:round}
+.r-done{fill:none;stroke:color-mix(in srgb,var(--green) 38%,var(--surface));stroke-width:32;stroke-linecap:round}
+.r-dash{fill:none;stroke:var(--muted);stroke-width:3;stroke-dasharray:3 10;stroke-linecap:round;opacity:.75}
+.g-red{fill:#C8102E}.g-red2{fill:#9E0C24}.g-glass{fill:#DCE9F5}.g-dark{fill:#24304F}.g-stone{fill:#D9BF8C}.g-stone2{fill:#B99A60}.g-green{fill:#1F7A4D}.g-trunk{fill:#8A5A34}.g-gold{fill:#E0A526}.g-white{fill:#fff}.g-cloud{fill:var(--surface);opacity:.8}.g-water{fill:none;stroke:color-mix(in srgb,#4F86C6 55%,var(--surface2));stroke-width:34}
+.g-txt{font:700 11px 'Poppins',sans-serif;fill:#24304F;text-anchor:middle}
+.g-line{fill:none;stroke:#24304F;stroke-width:2.4;stroke-linecap:round}
+html[data-theme="dark"] .road .g-dark{fill:#465784}
 </style>
 </head>
 <body>
+<header class="topbar" id="topbar"><div class="tb-in">
+  <button type="button" class="brand" id="brandBtn" aria-label="آيلتس — خريطة الطريق"><svg viewBox="0 0 68 50" aria-hidden="true"><rect class="g-red" x="2" y="2" width="64" height="40" rx="7"/><rect class="g-glass" x="8" y="8" width="52" height="10" rx="2"/><rect class="g-glass" x="8" y="24" width="38" height="10" rx="2"/><rect class="g-red2" x="50" y="23" width="10" height="19" rx="2"/><circle class="g-dark" cx="17" cy="43" r="6"/><circle class="g-dark" cx="47" cy="43" r="6"/></svg><span>آيلتس</span></button>
+  <span class="hchip" id="streakChip" title="أيام متتالية"></span>
+  <span class="hchip" id="pointsChip" title="نقاطك"></span>
+  <button type="button" class="tbtn" id="themeBtn"></button>
+  <button type="button" class="tbtn" id="menuBtn" aria-expanded="false" aria-controls="topbar">الأقسام ☰</button>
+<nav class="tabs" aria-label="أقسام الموقع">
+  <div class="tabs-inner" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-panel="p-overview">خريطة الطريق</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-listening">Listening</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-reading">Reading</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-writing">Writing</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-speaking">Speaking</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-vocab">مفردات وقواعد</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-mock">الاختبار التجريبي</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-exams">الامتحانات الكاملة (3)</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="p-about">عن الامتحان والباند</button>
+  </div>
+</nav>
+</div></header>
 <div class="wrap">
 
 <header class="hero">
-  <h1><span class="en">IELTS</span> مكثّف — من الصفر بالامتحان لباند 7+</h1>
-  <p class="sub">برنامج دراسة كامل ومضغوط للي ما عنده أي خبرة سابقة بامتحان IELTS نفسه: شرح بالعربي لكل مهارة، استراتيجيات الامتحان الحقيقي، تدريبات بتصحيح فوري، نماذج إجابات باند 9، بنك مفردات أكاديمية، واختبارات تجريبية بمؤقّت. الخطة بتفترض أساس إنجليزي متوسط (B1 على الأقل) — إذا مستواك تحت هيك، ابدأ بتأسيس اللغة أولاً وبعدين ارجع لهاي الخطة المكثفة. ادرس بالترتيب أو اقفز لأي مهارة من الأزرار تحت.</p>
+  <h1><span class="en">IELTS</span> — محطة محطة لباند <span dir="ltr">7+</span></h1>
+  <p class="sub">خطة 30 يوم بالعربي: كل يوم محطة، وكل محطة شغلتين أو ثلاث.</p>
   <div class="hero-stats">
-    <div class="hstat"><b class="en">4</b><span>مهارات كاملة</span></div>
-    <div class="hstat"><b class="en">30</b><span>يوم خطة مكثفة</span></div>
-    <div class="hstat"><b class="en">380+</b><span>سؤال تدريبي بتصحيح فوري</span></div>
-    <div class="hstat"><b class="en">3</b><span>امتحانات كاملة بنظام IELTS</span></div>
-    <div class="hstat"><b class="en">310</b><span>كلمة أكاديمية</span></div>
-    <div class="hstat"><b class="en">10+10+10</b><span>نماذج كتابة وقراءة واستماع</span></div>
-    <div class="hstat"><b class="en">9.0</b><span>نماذج إجابات كاملة</span></div>
+    <div class="hstat"><b class="en" dir="ltr">380+</b><span>سؤال بتصحيح فوري</span></div>
+    <div class="hstat"><b class="en">3</b><span>امتحانات كاملة</span></div>
+    <div class="hstat"><b class="en">310</b><span>كلمة</span></div>
   </div>
-  <p class="goal">🎯 الهدف الواقعي: طالب مستواه متوسط (B1–B2) يلتزم بساعتين–٣ ساعات يومياً على هاي الخطة، بيقدر يوصل باند 6.5–7.5 خلال ٤–٦ أسابيع. السر مش بعدد الساعات — بالتدريب على طريقة الامتحان نفسه.</p>
 </header>
 
-<nav class="tabs" aria-label="أقسام الموقع">
-  <div class="tabs-inner" role="tablist">
-    <button class="tab" role="tab" aria-selected="true" data-panel="p-overview">نظرة عامة والخطة</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-listening"><span class="dot" style="background:#1d5fc4"></span>Listening</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-reading"><span class="dot" style="background:#0b7a68"></span>Reading</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-writing"><span class="dot" style="background:#c0392b"></span>Writing</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-speaking"><span class="dot" style="background:#6a3ec9"></span>Speaking</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-vocab"><span class="dot" style="background:#d98a06"></span>مفردات وقواعد</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-mock">الاختبار التجريبي</button>
-    <button class="tab" role="tab" aria-selected="false" data-panel="p-exams"><span class="dot" style="background:#c0392b"></span>الامتحانات الكاملة (3)</button>
-  </div>
-</nav>
 
 <!-- ================= OVERVIEW ================= -->
 <div class="panel active" id="p-overview" role="tabpanel">
-<section class="block" aria-label="درس اليوم"><div class="card today" id="todayCard" style="margin-top:0"></div><div id="scoresCard"></div></section>
+<section class="block" aria-label="درس اليوم"><div class="card today" id="todayCard" style="margin-top:0"></div></section>
+<section class="block" aria-label="خريطة الطريق">
+  <div class="sec-head"><h2>خريطة الطريق</h2></div>
+  <p class="lead">كل المحطات مفتوحة. اضغط أي محطة وبتطلعلك مهامها فوق.</p>
+  <div class="phases" id="phases"></div>
+  <div class="road" id="road"></div>
+</section>
+<div id="scoresCard"></div>
+<section class="block">
+  <div class="sec-head"><h2>كل الأقسام</h2></div>
+  <div class="rooms">
+    <button type="button" data-go="p-listening"><i>🎧</i>الاستماع<small>10 تدريبات مسجّلة</small></button>
+    <button type="button" data-go="p-reading"><i>📖</i>القراءة<small>10 نصوص بأسئلتها</small></button>
+    <button type="button" data-go="p-writing"><i>✍️</i>الكتابة<small>10 نماذج باند 9</small></button>
+    <button type="button" data-go="p-speaking"><i>💬</i>المحادثة<small>بطاقات ومؤقّت</small></button>
+    <button type="button" data-go="p-vocab"><i>🃏</i>المفردات والقواعد<small>بطاقات كل يوم</small></button>
+    <button type="button" data-go="p-mock"><i>⏱️</i>حدّد مستواك<small>20 سؤال بربع ساعة</small></button>
+    <button type="button" data-go="p-exams"><i>🎓</i>امتحانات كاملة<small>3 بالحجم الحقيقي</small></button>
+    <button type="button" data-go="p-about"><i>ℹ️</i>عن الامتحان<small>الباند والخطة بالتفصيل</small></button>
+  </div>
+</section>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="panel" id="p-about" role="tabpanel">
+<div class="tip good" style="margin-top:22px">🎯 الهدف الواقعي: طالب مستواه متوسط (B1–B2) يلتزم بساعتين–٣ ساعات يومياً على هاي الخطة، بيقدر يوصل باند 6.5–7.5 خلال ٤–٦ أسابيع. السر مش بعدد الساعات — بالتدريب على طريقة الامتحان نفسه.</div>
 
 <section class="block">
   <div class="sec-head"><h2>شو هو IELTS بالضبط؟</h2></div>
@@ -1712,11 +1813,18 @@ function openPanel(id,keepHash){
   tabs.forEach(function(x){x.setAttribute("aria-selected",x===t?"true":"false")});
   document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("active",p.id===id)});
   document.body.classList.toggle("sub",id!=="p-overview");
-  var row=t.parentNode; if(row.scrollWidth>row.clientWidth){var r=t.getBoundingClientRect(),q=row.getBoundingClientRect();row.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2);}
+  setMenu(false);
   if(!keepHash&&location.hash!=="#"+id.slice(2))location.hash=id.slice(2);
   window.scrollTo({top:0,behavior:"instant"});
   if(typeof stopSay==="function")stopSay();
+  if(id==="p-overview"&&PLAN)drawRoad();
 }
+function setMenu(on){document.getElementById("topbar").classList.toggle("open",on);var b=document.getElementById("menuBtn");b.setAttribute("aria-expanded",String(on));b.textContent=on?"سكّر ✕":"الأقسام ☰";}
+document.getElementById("menuBtn").addEventListener("click",function(){setMenu(!document.getElementById("topbar").classList.contains("open"));});
+document.getElementById("brandBtn").addEventListener("click",function(){openPanel("p-overview");});
+function drawTheme(){var d=document.documentElement.getAttribute("data-theme")==="dark",b=document.getElementById("themeBtn");b.textContent=d?"☀️":"🌙";b.setAttribute("aria-label",d?"الوضع الفاتح":"الوضع الليلي");}
+document.getElementById("themeBtn").addEventListener("click",function(){var n=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("ielts-theme",n);}catch(e){}drawTheme();});
+drawTheme();
 tabs.forEach(function(t){t.addEventListener("click",function(){openPanel(t.getAttribute("data-panel"));});});
 window.addEventListener("hashchange",function(){
   var id="p-"+(location.hash.slice(1)||"overview"),el=document.getElementById(id);
@@ -1724,10 +1832,20 @@ window.addEventListener("hashchange",function(){
 });
 
 /* ---------- Saved progress (this device only) ---------- */
-var STORE_KEY="ielts-progress-v1";
+var PLAN,PH,STORE_KEY="ielts-progress-v1";
 var ST={day:1,tasks:{},ans:{},best:{},exams:[],cards:{},text:{}};
 try{var _s=JSON.parse(localStorage.getItem(STORE_KEY)||"{}");Object.keys(_s).forEach(function(k){ST[k]=_s[k];});}catch(e){}
 function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(ST));}catch(e){}}
+/* points and daily streak */
+function drawChips(){
+  var t=dayNo(),live=ST.lastDay===t||ST.lastDay===t-1;
+  document.getElementById("streakChip").textContent="🔥 "+(live?ST.streak||0:0)+" يوم";
+  document.getElementById("pointsChip").textContent="⭐ "+(ST.points||0)+" نقطة";
+}
+function earn(n){
+  var t=dayNo(); if(ST.lastDay!==t){ST.streak=ST.lastDay===t-1?(ST.streak||0)+1:1;ST.lastDay=t;}
+  ST.points=Math.max(0,(ST.points||0)+n);save();drawChips();
+}
 function dayNo(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000);}
 
 /* ---------- Speech ---------- */
@@ -2794,7 +2912,7 @@ document.querySelectorAll("[data-check]").forEach(function(btn){
   btn.addEventListener("click",function(){
     var sc=0,n=0; QUIZZES[id].forEach(function(it,q){var x=document.querySelector('input[name="'+id+'-'+q+'"]:checked');if(x){n++;if(+x.value===it.a)sc++;}});
     if(!n)return;
-    var o=ST.best[id]; ST.best[id]=[Math.max(sc,o?o[0]:0),sc,QUIZZES[id].length]; save(); bestBadge(id);
+    var o=ST.best[id]; earn(Math.max(0,sc-(o?o[0]:0))*2); ST.best[id]=[Math.max(sc,o?o[0]:0),sc,QUIZZES[id].length]; save(); bestBadge(id);
   });
   var r=document.createElement("button");r.type="button";r.className="btn btn-ghost";r.textContent="امسح وعيد";
   r.addEventListener("click",function(){
@@ -2819,7 +2937,7 @@ Object.keys(ST.best).forEach(bestBadge);
 /* ---------- 30-day plan, one day at a time ---------- */
 var C=["احفظ بطاقات اليوم","p-vocab"];
 var PLAN=[
- ["حدّد مستواك",[["اقرأ النظرة العامة تحت","p-overview"],["اعمل الاختبار التجريبي بدون دراسة","p-mock"]]],
+ ["حدّد مستواك",[["اقرأ عن الامتحان والباند","p-about"],["اعمل الاختبار التجريبي بدون دراسة","p-mock"]]],
  ["الاستماع: أنواع الأسئلة",[["اقرأ أنواع الأسئلة الستة","p-listening"],["تدريب 1 وتدريب 3","p-listening"],C]],
  ["القراءة: Skimming و Scanning",[["اقرأ التقنيتين","p-reading"],["التدريب الكامل بـ18 دقيقة","p-reading"],C]],
  ["الكتابة: Task 1",[["بنية Task 1","p-writing"],["حلّل نموذج باند 9 سطر سطر","p-writing"],C]],
@@ -2854,15 +2972,78 @@ function drawToday(){
   var d=Math.max(1,Math.min(30,ST.day||1)),P=PLAN[d-1],box=document.getElementById("todayCard");
   var full=PLAN.filter(function(p,i){return p[1].every(function(_,k){return ST.tasks[(i+1)+"-"+k];});}).length;
   var all=P[1].every(function(_,k){return ST.tasks[d+"-"+k];});
-  box.innerHTML='<div class="dayrow"><button class="daynav" data-d="-1" aria-label="اليوم اللي قبل"'+(d===1?" disabled":"")+'>→</button><div style="text-align:center"><p class="small">اليوم '+d+' من 30</p><h3>'+P[0]+'</h3></div><button class="daynav" data-d="1" aria-label="اليوم اللي بعد"'+(d===30?" disabled":"")+'>←</button></div>'
+  box.innerHTML='<div class="dayrow"><button class="daynav" data-d="-1" aria-label="المحطة اللي قبل"'+(d===1?" disabled":"")+'>→</button><div style="text-align:center"><p class="small">المحطة '+d+' من 30</p><h3>'+P[0]+'</h3></div><button class="daynav" data-d="1" aria-label="المحطة اللي بعد"'+(d===30?" disabled":"")+'>←</button></div>'
    +P[1].map(function(t,k){var id=d+"-"+k,on=ST.tasks[id];return '<div class="task'+(on?" done":"")+'"><input type="checkbox" id="tk'+id+'" data-t="'+id+'"'+(on?" checked":"")+'><label for="tk'+id+'">'+t[0]+'</label>'+(t[1]==="p-overview"?"":'<button type="button" data-go="'+t[1]+'">افتح</button>')+'</div>';}).join("")
-   +(all?'<div class="btnrow">'+(d<30?'<button class="btn btn-primary" data-d="1">خلّصت اليوم! يوم '+(d+1)+' ←</button>':'<b>خلّصت الخطة كاملة. بالتوفيق بالامتحان!</b>')+'</div>':"")
+   +(all?'<div class="btnrow">'+(d<30?'<button class="btn btn-primary" data-d="1">خلّصت! للمحطة '+(d+1)+' ←</button>':'<b>خلّصت الخطة كاملة. بالتوفيق بالامتحان!</b>')+'</div>':"")
    +'<div class="progressbar" style="margin-top:14px" role="progressbar" aria-label="تقدمك بالخطة" aria-valuemin="0" aria-valuemax="30" aria-valuenow="'+full+'"><i style="width:'+full/30*100+'%"></i></div><p class="small" style="margin-top:6px">خلّصت '+full+' من 30 يوم</p>';
-  box.querySelectorAll("[data-d]").forEach(function(b){b.onclick=function(){ST.day=d+(+b.getAttribute("data-d"));save();drawToday();};});
-  box.querySelectorAll("[data-t]").forEach(function(c){c.onchange=function(){var i=c.getAttribute("data-t");if(c.checked)ST.tasks[i]=1;else delete ST.tasks[i];save();drawToday();var n=document.getElementById("tk"+i);if(n)n.focus({preventScroll:true});};});
+  box.querySelectorAll("[data-d]").forEach(function(b){b.onclick=function(){ST.day=d+(+b.getAttribute("data-d"));save();drawToday();PH=phaseOf(ST.day);drawRoad();};});
+  box.querySelectorAll("[data-t]").forEach(function(c){c.onchange=function(){var i=c.getAttribute("data-t");if(c.checked)ST.tasks[i]=1;else delete ST.tasks[i];earn(c.checked?5:-5);drawToday();drawRoad();var n=document.getElementById("tk"+i);if(n)n.focus({preventScroll:true});};});
   box.querySelectorAll("[data-go]").forEach(function(b){b.onclick=function(){openPanel(b.getAttribute("data-go"));};});
 }
 drawToday();
+document.querySelectorAll(".rooms [data-go]").forEach(function(b){b.addEventListener("click",function(){openPanel(b.getAttribute("data-go"));});});
+
+/* ---------- The road map ---------- */
+var PHASES=[[1,7,"الأساس"],[8,16,"مهارة مهارة"],[17,24,"تحت الضغط"],[25,30,"المحاكاة"]];
+function phaseOf(d){for(var i=0;i<4;i++)if(d<=PHASES[i][1])return i;return 3;}
+function dayDone(d){return PLAN[d-1][1].every(function(_,k){return ST.tasks[d+"-"+k];});}
+function nextDay(){for(var d=1;d<=30;d++)if(!dayDone(d))return d;return 31;}
+var PH=phaseOf(Math.min(30,ST.day||1));
+function at(x,y,g,k){return '<g transform="translate('+x.toFixed(0)+' '+y.toFixed(0)+') scale('+(k||1)+')">'+g+'</g>';}
+var ART={
+ tree:'<rect class="g-trunk" x="-3" y="4" width="6" height="16" rx="2"/><circle class="g-green" cy="-6" r="14"/><circle class="g-green" cx="-10" cy="3" r="10" opacity=".8"/><circle class="g-green" cx="10" cy="3" r="10" opacity=".8"/>',
+ bus:'<rect class="g-red" x="-34" y="-28" width="68" height="46" rx="8"/><rect class="g-glass" x="-28" y="-22" width="56" height="11" rx="2"/><rect class="g-glass" x="-28" y="-4" width="40" height="10" rx="2"/><rect class="g-red2" x="17" y="-4" width="11" height="22" rx="2"/><circle class="g-dark" cx="-18" cy="19" r="7"/><circle class="g-dark" cx="16" cy="19" r="7"/><circle class="g-white" cx="-18" cy="19" r="2.5"/><circle class="g-white" cx="16" cy="19" r="2.5"/>',
+ phone:'<rect class="g-red2" x="-17" y="30" width="34" height="6" rx="2"/><rect class="g-red" x="-15" y="-34" width="30" height="66" rx="4"/><path class="g-red" d="M-15 -30Q0 -46 15 -30Z"/><rect class="g-white" x="-11" y="-29" width="22" height="6" rx="1"/><g class="g-glass"><rect x="-10" y="-19" width="9" height="9"/><rect x="1" y="-19" width="9" height="9"/><rect x="-10" y="-7" width="9" height="9"/><rect x="1" y="-7" width="9" height="9"/><rect x="-10" y="5" width="9" height="9"/><rect x="1" y="5" width="9" height="9"/></g>',
+ tower:'<rect class="g-stone" x="-15" y="-40" width="30" height="92" rx="2"/><path class="g-stone2" d="M-19 -40H19L0 -78Z"/><rect class="g-stone2" x="-18" y="-10" width="36" height="5"/><rect class="g-stone2" x="-18" y="48" width="36" height="7" rx="2"/><circle class="g-white" cy="-25" r="11"/><path class="g-line" d="M0 -25V-32M0 -25L5 -22"/><g class="g-dark"><rect x="-8" y="4" width="5" height="16" rx="2"/><rect x="3" y="4" width="5" height="16" rx="2"/><rect x="-8" y="26" width="5" height="16" rx="2"/><rect x="3" y="26" width="5" height="16" rx="2"/></g>',
+ tea:'<rect class="g-white" x="-30" y="-10" width="60" height="42" rx="4"/><path class="g-dark" d="M-35 -10H35L28 -26H-28Z"/><rect class="g-dark" x="-8" y="8" width="16" height="24" rx="3"/><rect class="g-glass" x="-25" y="1" width="12" height="12" rx="2"/><rect class="g-glass" x="13" y="1" width="12" height="12" rx="2"/><text class="g-txt" y="-32" style="fill:currentColor">Tea Room</text>',
+ books:'<path class="g-stone2" d="M-38 -12H38L0 -36Z"/><rect class="g-stone" x="-34" y="-12" width="68" height="42"/><g class="g-white"><rect x="-27" y="-7" width="7" height="32"/><rect x="-11" y="-7" width="7" height="32"/><rect x="5" y="-7" width="7" height="32"/><rect x="21" y="-7" width="7" height="32"/></g><rect class="g-stone2" x="-38" y="28" width="76" height="6" rx="2"/><text class="g-txt" y="-42" style="fill:currentColor">Library</text>',
+ lamp:'<path class="g-line" style="stroke-width:4" d="M0 32V-16"/><rect class="g-gold" x="-7" y="-34" width="14" height="18" rx="3"/><path class="g-dark" d="M-10 -34H10L0 -43Z"/><rect class="g-dark" x="-9" y="30" width="18" height="5" rx="2"/>',
+ cloud:'<g class="g-cloud"><ellipse rx="24" ry="11"/><ellipse cx="-14" cy="4" rx="16" ry="8"/><ellipse cx="15" cy="4" rx="17" ry="8"/></g>',
+ flag:'<path class="g-line" style="stroke-width:3" d="M0 20V-30"/><path class="g-red" d="M0 -30L30 -21L0 -11Z"/>'
+};
+function sign(t){return '<rect class="g-trunk" x="-2.5" y="-6" width="5" height="34" rx="2"/><rect class="g-white" x="-33" y="-28" width="66" height="25" rx="7"/><text class="g-txt" y="-11">'+t+'</text>';}
+/* one landmark beside every second station, on its free side */
+var SCENE=[[sign("Start"),ART.phone,ART.tea,ART.tree],[ART.bus,ART.lamp,ART.books,ART.tree,ART.phone],[ART.tree,ART.bus,ART.lamp,ART.tea],[ART.books,ART.tree,ART.tower]];
+function pathD(P){
+  var d="M"+P[0][0]+" "+P[0][1];
+  for(var i=0;i<P.length-1;i++){var m=(P[i][1]+P[i+1][1])/2;d+=" C"+P[i][0]+" "+m+" "+P[i+1][0]+" "+m+" "+P[i+1][0]+" "+P[i+1][1];}
+  return d;
+}
+function owlSVG(){return '<svg viewBox="0 0 64 82" width="54" height="70" aria-hidden="true"><ellipse cx="30" cy="78" rx="17" ry="4" opacity=".18"/>'
+ +'<path class="g-line" d="M52 74V34"/><path class="g-red" d="M36 36Q39 17 52 15Q63 17 64 33Q58 29 52 34Q44 29 36 36Z"/><path class="g-line" d="M52 74q0 5 -5 4"/>'
+ +'<ellipse fill="#8A5A34" cx="29" cy="52" rx="19" ry="23"/><ellipse fill="#F1DEBB" cx="29" cy="58" rx="12" ry="15"/><path d="M23 54l3 3 3-3 3 3 3-3M23 62l3 3 3-3 3 3 3-3" fill="none" stroke="#C9A26B" stroke-width="1.8" stroke-linecap="round"/>'
+ +'<circle class="g-white" cx="21.500" cy="38" r="8"/><circle class="g-white" cx="36.500" cy="38" r="8"/><circle class="g-dark" cx="22.500" cy="38" r="3.600"/><circle class="g-dark" cx="35.500" cy="38" r="3.600"/><circle class="g-white" cx="23.700" cy="36.700" r="1.200"/><circle class="g-white" cx="36.700" cy="36.700" r="1.200"/><path class="g-gold" d="M26 43h6l-3 6z"/>'
+ +'<path fill="#24304F" d="M14 27Q14 9 29 9Q44 9 44 27Z"/><rect fill="#C8102E" x="14" y="22" width="30" height="5"/><rect fill="#24304F" x="8" y="26" width="42" height="4.500" rx="2.200"/>'
+ +'<path fill="#6F4526" d="M46 46Q55 48 52 55Q46 58 43 54Z"/><path class="g-gold" d="M21 74h6v4h-6zM32 74h6v4h-6z"/></svg>';}
+function drawRoad(){
+  var box=document.getElementById("road"),W=box.clientWidth; if(W<60)return;
+  var p=PHASES[PH],n=p[1]-p[0]+1,ROW=112,TOP=92,H=TOP+ROW*(n-1)+78,XS=[50,73,50,27],P=[],nx=nextDay(),i;
+  document.getElementById("phases").innerHTML=PHASES.map(function(q,k){var c=0;for(var d=q[0];d<=q[1];d++)if(dayDone(d))c++;return '<button type="button" data-ph="'+k+'" aria-pressed="'+(k===PH)+'">'+q[2]+'<small>'+c+' من '+(q[1]-q[0]+1)+'</small></button>';}).join("");
+  document.querySelectorAll("[data-ph]").forEach(function(b){b.onclick=function(){PH=+b.getAttribute("data-ph");drawRoad();document.querySelector('[data-ph="'+PH+'"]').focus({preventScroll:true});};});
+  for(i=0;i<n;i++)P.push([W*XS[i%4]/100,TOP+ROW*i]);
+  var ext=P.slice(); ext.unshift([P[0][0],-20]); if(PH<3)ext.push([W/2,H+20]);
+  var reach=Math.min(n,Math.max(0,nx-p[0]+1)),full=nx>p[1];
+  var g=at(W*.87,38,ART.cloud)+at(W*.2,TOP+ROW*2.55,ART.cloud,.8);
+  if(PH===2){var y=TOP+ROW*4.5;g+='<path class="g-water" d="M-10 '+y+'C'+W*.25+' '+(y-18)+' '+W*.4+' '+(y+16)+' '+W*.6+' '+y+'S'+W*.9+' '+(y+12)+' '+(W+10)+' '+(y-6)+'"/>';}
+  g+='<path class="r-base" d="'+pathD(ext)+'"/>';
+  if(reach>0&&nx>1){var q=full?ext:ext.slice(0,reach+1);if(q.length>1)g+='<path class="r-done" d="'+pathD(q)+'"/>';}
+  g+='<path class="r-dash" d="'+pathD(ext)+'"/>';
+  SCENE[PH].forEach(function(a,k){var j=k*2;if(j>=n)return;var left=k%2===0;g+=at(W*(left?.14:.86),P[j][1]+(k?10:4),a,W<430?.88:1.1);});
+  for(i=1;i<n;i+=4)g+=at(W*.95,P[i][1]+58,ART.tree,.75);
+  for(i=3;i<n;i+=4)g+=at(W*.05,P[i][1]+58,ART.tree,.75);
+  if(PH===3)g+=at(P[n-1][0]+W*.14,P[n-1][1]+34,ART.flag);
+  var h='<svg viewBox="0 0 '+W+' '+H+'" aria-hidden="true" style="color:var(--ink)">'+g+'</svg>';
+  P.forEach(function(c,i){
+    var d=p[0]+i,st=dayDone(d)?"done":d===nx?"now":"",x=XS[i%4],right=x<45||(x===50&&i%4===0),r=st==="now"?31:27;
+    h+='<button type="button" class="stn '+st+'" data-day="'+d+'" style="left:'+c[0]+'px;top:'+c[1]+'px" aria-label="المحطة '+d+': '+PLAN[d-1][0]+(st==="done"?" — خلصتها":"")+'">'+(st==="done"?"✓":d)+'</button>'
+     +'<button type="button" class="lbl '+st+'" data-day="'+d+'" tabindex="-1" aria-hidden="true" style="top:'+c[1]+'px;max-width:'+(W*(x===50?.5:.52)-r-12)+'px;'+(right?'left:'+(c[0]+r+9):'right:'+(W-c[0]+r+9))+'px">'+PLAN[d-1][0]+'<small>'+(st==="done"?"خلصتها ✓":st==="now"?"محطتك هسا":"المحطة "+d)+'</small></button>';
+    if(d===nx||(nx===31&&d===30))h+='<div class="owl" style="left:'+(c[0]+(right?-1:1)*(r+27))+'px;top:'+(c[1]+22)+'px"><div'+(right?' style="transform:scaleX(-1)"':'')+'>'+owlSVG()+'</div></div>';
+  });
+  box.style.height=H+"px";box.innerHTML=h;
+  box.querySelectorAll("[data-day]").forEach(function(b){b.onclick=function(){ST.day=+b.getAttribute("data-day");save();drawToday();document.getElementById("todayCard").scrollIntoView({behavior:"smooth",block:"center"});};});
+}
+drawRoad();
+var _rw=window.innerWidth;window.addEventListener("resize",function(){if(Math.abs(window.innerWidth-_rw)>2){_rw=window.innerWidth;drawRoad();}});
 
 /* ---------- Exam log ---------- */
 function drawScores(){
@@ -2908,12 +3089,13 @@ function drawSrs(open){
     var ok=b.getAttribute("data-k")==="1",c=ST.cards[v[0]],t=dayNo();
     if(!c){if(ST.newDay!==t){ST.newDay=t;ST.newN=0;}ST.newN=(ST.newN||0)+1;}
     var lv=ok?Math.min(5,(c?c[0]:0)+1):0;
-    ST.cards[v[0]]=[lv,t+GAP[lv]];save();
+    ST.cards[v[0]]=[lv,t+GAP[lv]];earn(ok?1:0);
     Q.shift();if(!ok)Q.push(v);
     drawSrs();
   };});
 }
 drawSrs();
+drawChips();
 
 document.getElementById("resetAll").addEventListener("click",function(){
   if(confirm("متأكد؟ رح تنمسح علاماتك وبطاقاتك وإجاباتك من هالجهاز.")){try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();}
