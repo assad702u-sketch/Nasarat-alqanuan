@@ -56,7 +56,7 @@
   .section-head p{margin:4px 0 0;color:var(--ink-2);max-width:560px}
   .compass{flex:0 0 auto;width:58px;height:58px;border-radius:50%;border:1.5px solid var(--brass);display:grid;place-items:center;background:var(--parchment);font-family:"Amiri",serif;color:var(--brass-2);font-size:.8rem;line-height:1;text-align:center}
   .map-frame{background:var(--parchment);border:2px solid var(--line-strong);outline:6px solid var(--parchment-2);border-radius:8px;padding:16px;box-shadow:var(--shadow)}
-  .map-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;grid-template-areas:"law hall politics" "ielts hall french" "entrance entrance nursing";gap:10px}
+  .map-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;grid-template-areas:"politics politics politics" "ielts hall french" "entrance entrance entrance";gap:10px}
   .room{border:1.5px solid var(--line-strong);border-radius:10px;padding:14px 14px 12px;text-decoration:none;display:flex;flex-direction:column;gap:4px;background:var(--bg-paper);position:relative}
   .room:hover{border-color:var(--brass);background:var(--brass-soft)}
   .room .r-label{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--brass-2);text-transform:uppercase}
@@ -69,7 +69,7 @@
   .room-hall{grid-area:hall;background:#2e4638;color:#eef3e6;border-color:#1d3328;display:grid;place-items:center;text-align:center;padding:18px}
   .room-hall b{color:#fff;font-size:1.4rem}.room-hall span{color:#cfe0d1}.room-hall .hall-icon{font-size:28px}
   .room-entrance{grid-area:entrance;background:transparent;border-style:dashed;text-align:center;align-items:center;justify-content:center}
-  @media(max-width:720px){.map-grid{grid-template-columns:1fr;grid-template-areas:"law" "politics" "hall" "ielts" "french" "nursing" "entrance"}}
+  @media(max-width:720px){.map-grid{grid-template-columns:1fr;grid-template-areas:"politics" "hall" "ielts" "french" "entrance"}}
   .map-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
   .map-legend span{font-size:.8rem;border:1px solid var(--line);background:var(--parchment);border-radius:999px;padding:4px 10px;color:var(--ink-2)}
 
@@ -135,10 +135,10 @@
     <div class="hero-arch"><h1>مكتبة المواقع</h1><div class="latin">The Old Library</div></div>
     <p class="sub">مكتبة قديمة برفوف خشب — كل موقع عندنا صار كتاب على رفّه. ادخل من الخريطة، امشِ بين الأجنحة، وافتح الكتاب اللي بدك إياه.</p>
     <div class="hero-stats" aria-label="أرقام المكتبة">
-      <div class="stat"><b>5</b><span>كتب / مواقع</span></div>
-      <div class="stat"><b>4</b><span>رفوف رئيسية</span></div>
+      <div class="stat"><b>4</b><span>كتب / مواقع</span></div>
+      <div class="stat"><b>2</b><span>رفوف رئيسية</span></div>
       <div class="stat"><b>3</b><span>روابط نظيفة</span></div>
-      <div class="stat"><b id="resultCount">5 مواقع</b><span>تظهر الآن</span></div>
+      <div class="stat"><b id="resultCount">4 مواقع</b><span>تظهر الآن</span></div>
     </div>
     <p class="hero-hint">↓ الخريطة الكاملة تحت — اضغط على أي جناح وبتنتقل لرفّه مباشرة</p>
   </div>
@@ -148,19 +148,13 @@
   <div class="section-head">
     <div>
       <h2 id="mapTitle">🗺️ خريطة المكتبة الكاملة</h2>
-      <p>هيك المكتبة مرتّبة من فوق: أربع أجنحة حول قاعة المطالعة. كل جناح إله رف وكتب — اضغط عليه.</p>
+      <p>هيك المكتبة مرتّبة من فوق: جناح السياسة وجناح اللغات حول قاعة المطالعة. كل جناح إله رف وكتب — اضغط عليه.</p>
     </div>
     <div class="compass" aria-hidden="true">شمال<br>↑<br>N</div>
   </div>
 
   <div class="map-frame">
     <div class="map-grid">
-      <a class="room room-law" href="#shelf-law">
-        <span class="r-label">الجناح الشمالي الغربي · رف أ</span>
-        <b>⚖️ قانون</b>
-        <span>كتاب واحد: مدخل الى علم القانون — نظرية القانون، 12 درساً وقاعة محكمة 360°</span>
-        <span class="go">اذهب لرف القانون ←</span>
-      </a>
       <a class="room room-politics" href="#shelf-politics">
         <span class="r-label">الجناح الشمالي الشرقي · رف ب</span>
         <b>🌍 سياسة</b>
@@ -186,15 +180,9 @@
         <b>🚪 المدخل الرئيسي</b>
         <span>فهرس المكتبة والبحث — تحت مباشرة</span>
       </a>
-      <a class="room room-nurse" href="#shelf-nursing">
-        <span class="r-label">الركن الجنوبي · رف د</span>
-        <b>🩺 تمريض</b>
-        <span>مصطلحات طبية — 8 دروس ونطق لنحو 120 مصطلحاً</span>
-        <span class="go">اذهب لرف التمريض ←</span>
-      </a>
     </div>
     <div class="map-legend" aria-label="دليل الخريطة">
-      <span>رف أ — قانون (1)</span><span>رف ب — سياسة (2)</span><span>رف ج — لغات: ايلتس + فرنسي (2)</span><span>رف د — تمريض (1)</span><span>المجموع: 6 كتب</span>
+      <span>رف ب — سياسة (2)</span><span>رف ج — لغات: ايلتس + فرنسي (2)</span><span>المجموع: 4 كتب</span>
     </div>
   </div>
 </section>
@@ -204,47 +192,18 @@
     <span class="toolbar-label">📇 فهرس المكتبة — دوّر أو صفِّ حسب الرف</span>
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-      <input type="search" id="searchInput" placeholder="دوّر على كتاب… جرّب: قانون، فرنسي، مفردات، مفكرين، ايلتس" aria-label="البحث في المواقع" />
+      <input type="search" id="searchInput" placeholder="دوّر على كتاب… جرّب: أحزاب، فرنسي، مفردات، مفكرين، ايلتس" aria-label="البحث في المواقع" />
     </div>
     <div class="chips" role="group" aria-label="تصنيف المواقع">
       <button class="chip" data-filter="all" aria-pressed="true">كل الرفوف</button>
-      <button class="chip" data-filter="law" aria-pressed="false">⚖️ قانون</button>
       <button class="chip" data-filter="politics" aria-pressed="false">🌍 سياسة</button>
       <button class="chip" data-filter="lang" aria-pressed="false">🔤 لغات — ايلتس وفرنسي</button>
-      <button class="chip" data-filter="nursing" aria-pressed="false">🩺 تمريض</button>
     </div>
   </div>
 </div>
 
 <main class="wrap">
 
-  <!-- رف القانون -->
-  <section class="bookcase" id="shelf-law" data-shelf>
-    <div class="plaque"><h2>رف أ — القانون</h2><p>جناح القانون · كتاب واحد على الرف</p></div>
-    <div class="shelf-books">
-    <article class="card" data-cat="law" data-search="مدخل الى علم القانون نظرية القانون قانون سمرف محكمة دروس تعريفات اذكر وعدد اسئلة متوقعة كتاب">
-      <div class="book-cover bc-law">
-        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3"/><path d="M5 6h14"/><path d="M12 6v12"/><path d="M8 21h8"/><path d="M5 6l-2.5 6a3.5 3.5 0 0 0 5 0L5 6z"/><path d="M19 6l-2.5 6a3.5 3.5 0 0 0 5 0L19 6z"/></svg>
-        <span class="num">رف أ · كتاب ٠١</span>
-        <h3>مدخل الى علم القانون</h3>
-        <p class="aka">نظرية القانون — مادة السنافر</p>
-        <div class="badges"><span class="badge">قانون</span><span class="badge gold">رابط نظيف</span></div>
-      </div>
-      <p class="card-desc">موقع دراسة كامل لنظرية القانون من الكتاب حتى صفحة 186، مع شرح مرتب بالدروس وقاعة محكمة 360° وسنفور صغير ماشي على الخط الذهبي بكل درس — اضغط عليه وبيعطيك معلومة قانونية من نفس الدرس.</p>
-      <ul class="facts">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>12 درساً بترتيب الكتاب، مع أمثلة وأسئلة تحقق</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>13 تعريفاً و13 قائمة «اذكر وعدد» مشروحة نقطة نقطة</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>قسم «الشرح» الجديد + أسئلة متوقعة بإجابات نموذجية ومراجعة شاملة</li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn btn-main" href="https://assad702u-sketch.github.io/Nasarat-alqanuan/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
-        <a class="btn btn-ghost" href="https://muse.ai/s/nmwdhj-mwq-t-lymy-xxxx7gxhxqxnxa3yx0/yzvEjRVJLeDSoJjkxm35nGsgLk7GgCUx1tccjOIRKSU" target="_blank" rel="noopener">نسخة Muse</a>
-        <p class="link-note">الرابط النظيف بدون شريط Muse — ملاحظة: قسم «الشرح» موجود بنسخة Muse، ولسا ما وصل للرابط النظيف.</p>
-      </div>
-    </article>
-    </div>
-    <div class="plank" aria-hidden="true"></div>
-  </section>
 
   <!-- رف السياسة -->
   <section class="bookcase" id="shelf-politics" data-shelf>
@@ -338,31 +297,6 @@
     <div class="plank" aria-hidden="true"></div>
   </section>
 
-  <!-- رف التمريض -->
-  <section class="bookcase" id="shelf-nursing" data-shelf>
-    <div class="plaque"><h2>رف د — التمريض</h2><p>الركن الجنوبي · مصطلحات طبية</p></div>
-    <div class="shelf-books">
-    <article class="card" data-cat="nursing" data-search="مصطلحات طبية تمريض طبي انجليزي طبي دروس نطق اسئلة متوقعة nursing medical terminology">
-      <div class="book-cover bc-nurse">
-        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.7-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.7 12C19.5 16.4 12 21 12 21z"/><path d="M12 8v6M9 11h6"/></svg>
-        <span class="num">رف د · كتاب ٠٥</span>
-        <h3>مصطلحات طبية — تمريض</h3>
-        <p class="aka">Medical Terminology للنيرسنغ</p>
-        <div class="badges"><span class="badge">تمريض</span></div>
-      </div>
-      <p class="card-desc">موقع المصطلحات الطبية لطلاب التمريض: شرح عربي بينكتب بالامتحان، وجنب كل مصطلح زر نطق ولفظه مكتوب بالعربي، وقاعة تمريض 360° بتتجول فيها بين الدروس.</p>
-      <ul class="facts">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>8 دروس مرتبة: من العناصر الأساسية حتى القلب والأوعية</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>نطق ولفظ عربي لنحو 120 مصطلحاً أساسياً</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>تعريفات وقوائم «اذكر وعدد» مشروحة + 23 سؤالاً متوقعاً وخطة 7 أيام</li>
-      </ul>
-      <div class="card-actions">
-        <a class="btn btn-main" href="https://muse.ai/s/mwq-mstlht-tby-tmryd-tu7gxixcdxrxp95/S0CuU-z0s0QwMW24iCyJle86H9M9d62YiPPhEyf-DfY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
-      </div>
-    </article>
-    </div>
-    <div class="plank" aria-hidden="true"></div>
-  </section>
 
   <div class="empty" id="emptyState"><b>ما في كتاب بهالاسم على الرفوف</b>جرّب كلمة ثانية، أو ارجع لـ«كل الرفوف».</div>
 
@@ -378,8 +312,8 @@
 
 <footer>
   <div class="wrap foot">
-    <span><b>مكتبة المواقع القديمة</b> — قانون · سياسة وأحزاب · ايلتس · فرنسي · تمريض</span>
-    <span>آخر تحديث: 18 ديسمبر 2026 · 5 كتب على 4 رفوف</span>
+    <span><b>مكتبة المواقع القديمة</b> — سياسة وأحزاب · ايلتس · فرنسي</span>
+    <span>آخر تحديث: 29 ديسمبر 2026 · 4 كتب على رفّين</span>
   </div>
 </footer>
 
