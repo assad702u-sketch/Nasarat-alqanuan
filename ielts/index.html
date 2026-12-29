@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>ايلتس</title>
+<title>آيلتس مكثّف — IELTS بالعربي</title>
+<meta name="description" content="تحضير IELTS بالعربي: خطة 30 يوم، استماع مسجّل، 3 امتحانات كاملة، و310 كلمة ببطاقات مراجعة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="آيلتس مكثّف — IELTS بالعربي">
+<meta property="og:description" content="خطة 30 يوم، استماع مسجّل، 3 امتحانات كاملة، و310 كلمة ببطاقات مراجعة.">
+<meta property="og:url" content="https://assad702u-sketch.github.io/Nasarat-alqanuan/ielts/">
+<meta property="og:image" content="https://assad702u-sketch.github.io/Nasarat-alqanuan/ielts/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Archivo:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -145,6 +152,52 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
 .cuecard{background:linear-gradient(135deg,var(--amber-soft),var(--surface));border:2px dashed var(--amber);border-radius:var(--radius);padding:18px;margin-top:14px}
 .cuecard ul{direction:ltr;text-align:left}
 .small{font-size:.9rem;color:var(--muted)}
+
+/* ===== phone tabs, today, folds, cards, player ===== */
+@media(max-width:719px){
+  .tabs-inner{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+  .tabs-inner::-webkit-scrollbar{display:none}
+  .tab{flex:none}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr 1fr}
+  .hstat{min-width:0;padding:8px 10px}
+  .hstat:nth-child(n+7){display:none}
+}
+body.sub .hero{padding:12px 16px}
+body.sub .hero h1{font-size:1.15rem}
+body.sub .hero .sub,body.sub .hero .hero-stats,body.sub .hero .goal{display:none}
+.today{border:2px solid var(--teal)}
+.today .dayrow{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.today h3{font-size:1.3rem;margin:0}
+.daynav{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;min-width:44px;min-height:44px;font-size:1.1rem;font-weight:700}
+.daynav:disabled{opacity:.35}
+.task{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:4px 12px;background:var(--surface)}
+.task input{width:22px;height:22px;flex:none;accent-color:var(--teal);margin:0}
+.task label{flex:1;padding:8px 0;cursor:pointer}
+.task.done label{text-decoration:line-through;color:var(--muted)}
+.task button{border:0;background:var(--teal-soft);color:var(--teal);border-radius:8px;font-weight:700;min-height:40px;padding:4px 14px;flex:none}
+.fold>.sec-head{cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:0;align-items:center}
+.fold>.sec-head h2{font-size:1.1rem;flex:1 1 auto;max-width:calc(100% - 34px)}
+.fold>.sec-head::after{content:"+";font-size:1.5rem;font-weight:700;line-height:1;color:var(--teal);order:1;width:22px;text-align:center}
+.fold>.sec-head .tag,.fold>.sec-head .best{order:2}
+.fold.open>.sec-head::after{content:"\2212"}
+.fold:not(.open)>*:not(.sec-head){display:none}
+section.block.fold{margin-top:12px}
+.fold.open{margin-bottom:26px}
+.best{font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.srs{text-align:center;max-width:460px;margin-inline:auto}
+.srs .w{font-family:"Archivo",sans-serif;font-weight:800;font-size:2rem;direction:ltr;overflow-wrap:anywhere}
+.srs .mean{font-size:1.25rem;font-weight:700;margin-top:10px}
+.srs .ex{direction:ltr;color:var(--muted);margin-top:6px}
+.srs .btnrow{justify-content:center}
+.player{position:fixed;inset-inline:0;bottom:0;z-index:60;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.18);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));direction:ltr}
+.player .in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.player button{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;min-width:44px;min-height:44px;font-weight:700}
+.player .t{font-variant-numeric:tabular-nums;font-size:.85rem;color:var(--muted);flex:none}
+.player input[type=range]{flex:1;min-width:0;accent-color:var(--teal)}
+.player .exnote{flex:1;text-align:right;direction:rtl;font-size:.92rem}
+body.playing{--bottom-padding:84px}
+.qbox .q,.qbox .opts{direction:ltr;text-align:left}
+#scoresCard td.b{direction:ltr;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -158,7 +211,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
     <div class="hstat"><b class="en">30</b><span>يوم خطة مكثفة</span></div>
     <div class="hstat"><b class="en">380+</b><span>سؤال تدريبي بتصحيح فوري</span></div>
     <div class="hstat"><b class="en">3</b><span>امتحانات كاملة بنظام IELTS</span></div>
-    <div class="hstat"><b class="en">311</b><span>كلمة أكاديمية</span></div>
+    <div class="hstat"><b class="en">310</b><span>كلمة أكاديمية</span></div>
     <div class="hstat"><b class="en">10+10+10</b><span>نماذج كتابة وقراءة واستماع</span></div>
     <div class="hstat"><b class="en">9.0</b><span>نماذج إجابات كاملة</span></div>
   </div>
@@ -180,6 +233,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
 
 <!-- ================= OVERVIEW ================= -->
 <div class="panel active" id="p-overview" role="tabpanel">
+<section class="block" aria-label="درس اليوم"><div class="card today" id="todayCard" style="margin-top:0"></div><div id="scoresCard"></div></section>
 
 <section class="block">
   <div class="sec-head"><h2>شو هو IELTS بالضبط؟</h2></div>
@@ -290,7 +344,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
     <ul class="tight">
       <li>كل يوم مهارة وحدة <b>بوقت الامتحان الحقيقي بالضبط</b> — ممنوع الإيقاف المؤقت.</li>
       <li>سجّل كل خطأ بدفتر: نوعه وسببه (مفردات؟ تركيز؟ وقت؟). 80% من أخطائك رح تتكرر من ٣ أسباب بس — عالج الأسباب مش الأسئلة.</li>
-      <li>مفردات: خلّص الـ311 كلمة (10–15 باليوم) + راجعها بنظام التكرار (بعد يوم، بعد ٣ أيام، بعد أسبوع).</li>
+      <li>مفردات: خلّص الـ310 كلمة (10–15 باليوم) + راجعها بنظام التكرار (بعد يوم، بعد ٣ أيام، بعد أسبوع).</li>
       <li>يوم 24: امتحان تجريبي كامل (Listening + Reading + Writing ورا بعض = ٣ ساعات تقريباً).</li>
     </ul>
   </div>
@@ -357,7 +411,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
 
 <section class="block">
   <div class="sec-head"><h2>تدريب 1 — Section 1: حجز دورة سباحة</h2><span class="tag" style="background:var(--blue-soft);color:var(--blue)">استمع وجوّب</span></div>
-  <p class="lead">اضغط «استمع للمحادثة» (نطق آلي إنجليزي)، وبعدها جاوب الأسئلة الخمسة من الذاكرة ومن ملاحظاتك — مثل الامتحان الحقيقي. ما توقف الصوت بنصه.</p>
+  <p class="lead">اضغط «استمع للمحادثة» (تسجيل بلهجة بريطانية)، وبعدها جاوب الأسئلة الخمسة من الذاكرة ومن ملاحظاتك — مثل الامتحان الحقيقي. ما توقف الصوت بنصه.</p>
   <div class="card">
     <div class="btnrow">
       <button class="btn btn-navy" id="listenPlay1">▶ استمع للمحادثة</button>
@@ -1030,13 +1084,18 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
 <!-- ================= VOCAB & GRAMMAR ================= -->
 <div class="panel" id="p-vocab" role="tabpanel">
 <section class="block">
-  <div class="sec-head"><h2>المفردات الأكاديمية — 311 كلمة</h2><span class="tag" style="background:var(--amber-soft);color:var(--amber)">اضغط البطاقة للمعنى والمثال</span></div>
-  <p class="lead">المفردات هي أهم إشي بالآيلتس — هي ربع علامة الكتابة والمحادثة، ومفتاح القراءة والاستماع. هون 311 كلمة من قائمة المفردات الأكاديمية (AWL) وأكثر مواضيع الامتحان تكراراً، مرتبة بـ6 مواضيع. اضغط البطاقة للمعنى والمثال، وزر الصوت للنطق. ابحث عن كلمة أو صفِّ حسب الموضوع:</p>
+  <div class="sec-head"><h2>بطاقات اليوم</h2><span class="tag" style="background:var(--teal-soft);color:var(--teal)">12 كلمة جديدة + مراجعة</span></div>
+  <p class="lead">الكلمة اللي بتعرفها بترجعلك بعد يوم، وبعدها 3 أيام، وبعدها أسبوع. واللي ما بتعرفها بترجعلك بنفس الجلسة.</p>
+  <div class="card srs" id="srsBox"></div>
+</section>
+<section class="block">
+  <div class="sec-head"><h2>المفردات الأكاديمية — 310 كلمة</h2><span class="tag" style="background:var(--amber-soft);color:var(--amber)">اضغط البطاقة للمعنى والمثال</span></div>
+  <p class="lead">المفردات هي أهم إشي بالآيلتس — هي ربع علامة الكتابة والمحادثة، ومفتاح القراءة والاستماع. هون 310 كلمة من قائمة المفردات الأكاديمية (AWL) وأكثر مواضيع الامتحان تكراراً، مرتبة بـ6 مواضيع. اضغط البطاقة للمعنى والمثال، وزر الصوت للنطق. ابحث عن كلمة أو صفِّ حسب الموضوع:</p>
   <label class="flabel" for="vocabSearch">ابحث عن كلمة (إنجليزي أو عربي)</label>
   <input type="text" id="vocabSearch" placeholder="مثال: environment أو بيئة…">
   <p class="small" id="vocabCount" aria-live="polite"></p>
   <div class="chips" id="vocabFilters">
-    <button class="chip" data-filter="all" aria-pressed="true">الكل (311)</button>
+    <button class="chip" data-filter="all" aria-pressed="true">الكل (310)</button>
     <button class="chip" data-filter="education" aria-pressed="false">تعليم</button>
     <button class="chip" data-filter="environment" aria-pressed="false">بيئة</button>
     <button class="chip" data-filter="technology" aria-pressed="false">تكنولوجيا</button>
@@ -1638,20 +1697,38 @@ footer{margin-top:40px;color:var(--muted);font-size:.88rem;text-align:center}
 
 <footer>
   <p>IELTS مكثّف — ادرس بذكاء: تقنية الامتحان أولاً، وتدريب مقاس كل يوم. بالتوفيق بالباند اللي بدك ياه 🎓</p>
+  <p style="margin-top:10px">تقدّمك محفوظ على هالجهاز بس.</p>
+  <button type="button" class="btn btn-ghost" id="resetAll" style="margin-top:8px">امسح تقدّمي</button>
 </footer>
+<div class="player hidden" id="player" role="region" aria-label="مشغّل الصوت"></div>
 </div>
 
 <script>
 "use strict";
 /* ---------- Tabs ---------- */
 var tabs=document.querySelectorAll(".tab");
-tabs.forEach(function(t){t.addEventListener("click",function(){
-  tabs.forEach(function(x){x.setAttribute("aria-selected","false")});
-  t.setAttribute("aria-selected","true");
-  document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("active")});
-  document.getElementById(t.getAttribute("data-panel")).classList.add("active");
-  window.scrollTo({top:0,behavior:"smooth"});
-});});
+function openPanel(id,keepHash){
+  var t=document.querySelector('.tab[data-panel="'+id+'"]'); if(!t)return;
+  tabs.forEach(function(x){x.setAttribute("aria-selected",x===t?"true":"false")});
+  document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("active",p.id===id)});
+  document.body.classList.toggle("sub",id!=="p-overview");
+  var row=t.parentNode; if(row.scrollWidth>row.clientWidth){var r=t.getBoundingClientRect(),q=row.getBoundingClientRect();row.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2);}
+  if(!keepHash&&location.hash!=="#"+id.slice(2))location.hash=id.slice(2);
+  window.scrollTo({top:0,behavior:"instant"});
+  if(typeof stopSay==="function")stopSay();
+}
+tabs.forEach(function(t){t.addEventListener("click",function(){openPanel(t.getAttribute("data-panel"));});});
+window.addEventListener("hashchange",function(){
+  var id="p-"+(location.hash.slice(1)||"overview"),el=document.getElementById(id);
+  if(el&&el.classList.contains("panel")&&!el.classList.contains("active"))openPanel(id,true);
+});
+
+/* ---------- Saved progress (this device only) ---------- */
+var STORE_KEY="ielts-progress-v1";
+var ST={day:1,tasks:{},ans:{},best:{},exams:[],cards:{},text:{}};
+try{var _s=JSON.parse(localStorage.getItem(STORE_KEY)||"{}");Object.keys(_s).forEach(function(k){ST[k]=_s[k];});}catch(e){}
+function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(ST));}catch(e){}}
+function dayNo(){var d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000);}
 
 /* ---------- Speech ---------- */
 function say(text,rate){
@@ -1660,18 +1737,44 @@ function say(text,rate){
     var u=new SpeechSynthesisUtterance(text);
     u.lang="en-GB"; u.rate=rate||0.95;
     var vs=window.speechSynthesis.getVoices();
-    for(var i=0;i<vs.length;i++){if(vs[i].lang&&vs[i].lang.indexOf("en")===0){u.voice=vs[i];break;}}
+    for(var i=0;i<vs.length;i++){if(vs[i].lang&&vs[i].lang.replace("_","-").indexOf("en-GB")===0){u.voice=vs[i];break;}}
     window.speechSynthesis.speak(u);
   }catch(e){}
 }
 if(window.speechSynthesis){window.speechSynthesis.getVoices();}
 document.querySelectorAll("[data-say]").forEach(function(b){b.addEventListener("click",function(){say(b.getAttribute("data-say"),0.92);});});
-function stopSay(){try{window.speechSynthesis.cancel();}catch(e){}}
+function stopSay(){try{window.speechSynthesis.cancel();}catch(e){} closePlayer();}
+/* recorded listening: practice has a seek bar, exams play straight through */
+var AU=null;
+function mmss(x){x=Math.max(0,Math.floor(x||0));return Math.floor(x/60)+":"+(x%60<10?"0":"")+x%60;}
+function closePlayer(){
+  if(AU){var a=AU;AU=null;a.onerror=null;a.pause();a.removeAttribute("src");}
+  document.getElementById("player").classList.add("hidden");document.body.classList.remove("playing");
+}
+function playRec(key,text,exam){
+  stopSay();
+  var a=AU=new Audio("audio/"+key+".mp3"),box=document.getElementById("player");
+  box.innerHTML=(exam?'<div class="in"><button type="button" data-x aria-label="إيقاف">✕</button><span class="t"></span><span class="exnote">🎧 مرة وحدة وبدون إيقاف، زي الامتحان</span></div>'
+    :'<div class="in"><button type="button" data-p aria-label="تشغيل أو إيقاف مؤقت">❚❚</button><input type="range" min="0" max="100" value="0" step="0.1" aria-label="مكانك بالتسجيل"><span class="t"></span><button type="button" data-r aria-label="سرعة الصوت">1×</button><button type="button" data-x aria-label="سكّر">✕</button></div>');
+  box.classList.remove("hidden");document.body.classList.add("playing");
+  var t=box.querySelector(".t"),r=box.querySelector("input"),pb=box.querySelector("[data-p]"),rb=box.querySelector("[data-r]");
+  t.textContent="...";
+  a.ontimeupdate=function(){t.textContent=mmss(a.currentTime)+" / "+mmss(a.duration);if(r&&a.duration)r.value=a.currentTime/a.duration*100;};
+  a.onended=function(){if(exam)closePlayer();};
+  a.onplay=a.onpause=function(){if(pb)pb.textContent=a.paused?"▶":"❚❚";};
+  var failed=false;function fail(){if(failed||AU!==a)return;failed=true;closePlayer();say(text,0.95);}
+  a.onerror=fail;
+  if(r)r.oninput=function(){if(a.duration)a.currentTime=r.value/100*a.duration;};
+  if(pb)pb.onclick=function(){a.paused?a.play():a.pause();};
+  if(rb)rb.onclick=function(){a.playbackRate=a.playbackRate===1?0.85:1;rb.textContent=a.playbackRate+"×";};
+  box.querySelector("[data-x]").onclick=closePlayer;
+  a.play().catch(function(e){if(e&&e.name==="NotSupportedError")fail();});
+}
 
 var script1="Good morning, Riverside Sports Centre. How can I help you? ... Hi, I'd like to join the swimming course for beginners, please. ... Of course. Can I take your name? ... It's Layla Haddad. That's H, A, D, D, A, D. ... Thank you. The beginners' course runs on Tuesday and Thursday evenings at 6:30. There's also a Saturday morning group at 9:00, but that one is full now. ... Tuesday and Thursday is fine. How much is it? ... It's 45 pounds per month, but students get a discount. It's 36 pounds for students. ... Great, I am a student. What do I need to bring? ... Just your swimsuit, a towel, and a swimming cap. We provide the goggles. And please arrive 15 minutes before the first class for registration. ... When does the course start? ... The next course starts on the 14th of March. Shall I book you in? ... Yes please.";
 var script2="Good afternoon. Today's lecture is about sleep and memory. For many years, scientists believed that sleep was simply a period of rest for the brain. However, recent research shows that sleep plays an active role in learning. While we sleep, the brain processes information from the day and moves it from short-term memory into long-term memory. This process is called consolidation. Studies show that students who sleep for eight hours after studying remember up to 40 percent more than students who stay awake all night. Interestingly, it is not only the length of sleep that matters, but also its quality. Deep sleep, which usually occurs in the first half of the night, is especially important for remembering facts, such as vocabulary and dates. So, what can students do to improve their sleep? First, avoid screens for at least one hour before bed, because the light from phones reduces the production of melatonin, the hormone that makes us feel sleepy. Second, keep a regular sleep schedule, even at weekends. Finally, avoid drinking coffee after midday, as caffeine can stay in the body for up to eight hours.";
-document.getElementById("listenPlay1").addEventListener("click",function(){say(script1,0.92);});
-document.getElementById("listenPlay2").addEventListener("click",function(){say(script2,0.95);});
+document.getElementById("listenPlay1").addEventListener("click",function(){playRec("l1",script1);});
+document.getElementById("listenPlay2").addEventListener("click",function(){playRec("l2",script2);});
 document.getElementById("listenStop").addEventListener("click",stopSay);
 document.getElementById("listenStop2").addEventListener("click",stopSay);
 var script3="Grand Hotel, good afternoon. ... Hello, I'd like to book a room for two nights, from the 9th to the 11th of June. ... Certainly. A single room is 70 pounds a night, and a double is 95. Breakfast is included in both. ... I'll take the double, please. My name is Omar Nasser. That's N, A, S, S, E, R. ... Thank you, Mr Nasser. Check-in is from 2 p.m., and the room has a view of the garden. Would you like parking? It's 8 pounds per night. ... Yes, please. I'll be driving.";
@@ -1685,7 +1788,7 @@ var script10="Every year, an estimated eight million tonnes of plastic enter the
 var extraScripts={3:script3,4:script4,5:script5,6:script6,7:script7,8:script8,9:script9,10:script10};
 Object.keys(extraScripts).forEach(function(n){
   var p=document.getElementById("listenPlay"+n), s=document.getElementById("listenStop"+n);
-  if(p)p.addEventListener("click",function(){say(extraScripts[n],0.95);});
+  if(p)p.addEventListener("click",function(){playRec("l"+n,extraScripts[n]);});
   if(s)s.addEventListener("click",stopSay);
 });
 
@@ -2631,7 +2734,7 @@ var EXAM_AUDIO={
 "ex3s4":"The Olympic Games have a history stretching back nearly three thousand years. The first recorded Games were held in 776 BC at Olympia in Greece, and for almost twelve centuries they took place every four years. They were finally banned in AD 393 by the Roman emperor, who disapproved of their religious origins. The Games were revived in the nineteenth century by a French educator, Pierre de Coubertin, who believed sport could promote peace between nations. The first modern Olympics took place in Athens in 1896, with 241 athletes from fourteen countries, all of them men. Women competed for the first time at the Paris Games of 1900, in sports such as tennis and golf. The famous Olympic rings were designed in 1913, their five colours representing the inhabited continents of the world. The torch relay, in which a flame is carried from Olympia to the host city, was introduced later, at the Berlin Games of 1936. Three Games were cancelled because of the two world wars: those of 1916, 1940 and 1944. And a separate Winter Olympics began in 1924. Today, the Games attract more than ten thousand athletes from over two hundred nations."
 };
 document.querySelectorAll("[data-explay]").forEach(function(b){
-  b.addEventListener("click",function(){var t=EXAM_AUDIO[b.getAttribute("data-explay")]; if(t)say(t,0.95);});
+  b.addEventListener("click",function(){var t=EXAM_AUDIO[b.getAttribute("data-explay")]; if(t)playRec(b.getAttribute("data-explay"),t,true);});
 });
 document.querySelectorAll("[data-exstop]").forEach(function(b){b.addEventListener("click",stopSay);});
 document.querySelectorAll("#examPicker .chip").forEach(function(ch){
@@ -2668,6 +2771,154 @@ document.querySelectorAll("[data-examscore]").forEach(function(btn){
     document.getElementById("ex"+n+"ScoreOut").textContent="نتيجتك: استماع "+lTot+" / 40 · قراءة "+rTot+" / 40 · المجموع "+total+" / "+max+" — تقدير باند تقريبي للمهارتين: "+band+". "+note;
   });
 });
+
+/* ---------- Keep answers, scores and essays ---------- */
+function bestBadge(id){
+  var sc=document.getElementById("score-"+id),b=ST.best[id]; if(!sc||!b)return;
+  var sec=sc.closest(".fold"); if(!sec)return;
+  var h=sec.querySelector(".sec-head"),e=h.querySelector(".best");
+  if(!e){e=document.createElement("span");e.className="best";h.appendChild(e);}
+  e.textContent="✓ أحسن علامة "+b[0]+" / "+b[2];
+}
+Object.keys(ST.text).forEach(function(id){var t=document.getElementById(id);if(t){t.value=ST.text[id];t.dispatchEvent(new Event("input"));}});
+document.querySelectorAll("#essayBox,.exam-essay").forEach(function(t){t.addEventListener("input",function(){ST.text[t.id]=t.value;save();});});
+Object.keys(ST.ans).forEach(function(id){Object.keys(ST.ans[id]).forEach(function(q){
+  var i=document.querySelector('input[name="'+id+'-'+q+'"][value="'+ST.ans[id][q]+'"]'); if(i)i.checked=true;});});
+document.addEventListener("change",function(e){
+  var m=e.target.type==="radio"&&/^(quiz-.+)-(\d+)$/.exec(e.target.name||""); if(!m)return;
+  (ST.ans[m[1]]=ST.ans[m[1]]||{})[m[2]]=e.target.value;save();
+});
+document.querySelectorAll("[data-check]").forEach(function(btn){
+  var id=btn.getAttribute("data-check"),out=document.getElementById("score-"+id);
+  if(ST.best[id]&&out&&!out.textContent)out.textContent="آخر علامة: "+ST.best[id][1]+" / "+ST.best[id][2];
+  btn.addEventListener("click",function(){
+    var sc=0,n=0; QUIZZES[id].forEach(function(it,q){var x=document.querySelector('input[name="'+id+'-'+q+'"]:checked');if(x){n++;if(+x.value===it.a)sc++;}});
+    if(!n)return;
+    var o=ST.best[id]; ST.best[id]=[Math.max(sc,o?o[0]:0),sc,QUIZZES[id].length]; save(); bestBadge(id);
+  });
+  var r=document.createElement("button");r.type="button";r.className="btn btn-ghost";r.textContent="امسح وعيد";
+  r.addEventListener("click",function(){
+    delete ST.ans[id];save();renderQuiz(id);if(out)out.textContent="";
+    if(id==="quiz-mock")document.getElementById("mockVerdict").classList.add("hidden");
+  });
+  btn.insertAdjacentElement("afterend",r);
+});
+
+/* ---------- Drills and exam parts open one at a time ---------- */
+document.querySelectorAll("#p-listening>section,#p-reading>section,#p-exams .exam>section").forEach(function(sec){
+  var h=sec.querySelector(":scope>.sec-head"),t=h&&h.querySelector("h2"); if(!t)return;
+  if(!/^(تدريب|نص|الامتحان) /.test(t.textContent.trim())||sec.querySelector("[data-examscore]"))return;
+  sec.classList.add("fold");h.setAttribute("role","button");h.tabIndex=0;h.setAttribute("aria-expanded","false");
+  function tog(){var on=sec.classList.toggle("open");h.setAttribute("aria-expanded",String(on));}
+  h.addEventListener("click",tog);
+  h.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tog();}});
+});
+["#p-listening","#p-reading","#exam-1","#exam-2","#exam-3"].forEach(function(q){var f=document.querySelector(q+" .fold>.sec-head");if(f)f.click();});
+Object.keys(ST.best).forEach(bestBadge);
+
+/* ---------- 30-day plan, one day at a time ---------- */
+var C=["احفظ بطاقات اليوم","p-vocab"];
+var PLAN=[
+ ["حدّد مستواك",[["اقرأ النظرة العامة تحت","p-overview"],["اعمل الاختبار التجريبي بدون دراسة","p-mock"]]],
+ ["الاستماع: أنواع الأسئلة",[["اقرأ أنواع الأسئلة الستة","p-listening"],["تدريب 1 وتدريب 3","p-listening"],C]],
+ ["القراءة: Skimming و Scanning",[["اقرأ التقنيتين","p-reading"],["التدريب الكامل بـ18 دقيقة","p-reading"],C]],
+ ["الكتابة: Task 1",[["بنية Task 1","p-writing"],["حلّل نموذج باند 9 سطر سطر","p-writing"],C]],
+ ["الكتابة: Task 2",[["بنية الأربع فقرات","p-writing"],["اكتب أول مقال بالمؤقّت","p-writing"],C]],
+ ["المحادثة",[["اقرأ الأجزاء الثلاثة","p-speaking"],["سجّل صوتك على 10 أسئلة Part 1","p-speaking"],C]],
+ ["مراجعة الأسبوع",[["اختبار المفردات السريع","p-vocab"],["راجع أخطاءك بالاستماع والقراءة","p-listening"],C]],
+ ["الاستماع: محاضرات",[["تدريب 2 وتدريب 9","p-listening"],["دوّن كلمات التحويل: however, actually, but","p-listening"],C]],
+ ["الاستماع: حوار أكاديمي",[["تدريب 7 وتدريب 8","p-listening"],["تدريب 10","p-listening"],C]],
+ ["القراءة: True / False / Not Given",[["نص 2 ونص 3","p-reading"],["نص 4","p-reading"],C]],
+ ["القراءة: Matching Headings",[["نص 5 ونص 6","p-reading"],["اقترح عنوان لكل فقرة بنص 7","p-reading"],C]],
+ ["كتابة بمؤقّت",[["Task 1 بـ20 دقيقة","p-writing"],["قارنه مع النموذج","p-writing"],C]],
+ ["كتابة بمؤقّت",[["Task 2 بـ40 دقيقة","p-writing"],["قارنه مع النموذج","p-writing"],C]],
+ ["محادثة: Cue Cards",[["بطاقتين مع المؤقّت","p-speaking"],["3 أسئلة Part 3","p-speaking"],C]],
+ ["محادثة: Cue Cards",[["بطاقتين جداد مع المؤقّت","p-speaking"],["سجّل صوتك واسمع حالك","p-speaking"],C]],
+ ["قواعد الباند العالي",[["الشرطيات والمبني للمجهول والجمل المعقدة","p-vocab"],["تدريبات القواعد","p-vocab"],C]],
+ ["استماع تحت الضغط",[["تدريب 4 و5 و6 ورا بعض بدون إيقاف","p-listening"],["سجّل سبب كل غلطة","p-listening"],C]],
+ ["قراءة تحت الضغط",[["نص 7 و8 بـ15 دقيقة","p-reading"],["سجّل سبب كل غلطة","p-reading"],C]],
+ ["كتابة تحت الضغط",[["Task 1 و Task 2 بساعة وحدة","p-writing"],C]],
+ ["محادثة تحت الضغط",[["الأجزاء الثلاثة كاملة بـ14 دقيقة","p-speaking"],C]],
+ ["استماع: عيد الأصعب",[["عيد التدريب اللي علامته أقل إشي","p-listening"],C]],
+ ["قراءة تحت الضغط",[["نص 9 و10 بـ15 دقيقة","p-reading"],C]],
+ ["كتابة تحت الضغط",[["مقالين من بنك الكتابة","p-writing"],C]],
+ ["امتحان كامل",[["الامتحان 1 كامل بدون توقف","p-exams"],["احسب نتيجتك","p-exams"]]],
+ ["امتحان كامل",[["الامتحان 2 كامل بدون توقف","p-exams"],["احسب نتيجتك","p-exams"]]],
+ ["مراجعة أخطاء",[["راجع شرح كل سؤال غلط بالامتحان 1 و2","p-exams"],C]],
+ ["امتحان كامل",[["الامتحان 3 كامل بدون توقف","p-exams"],["احسب نتيجتك","p-exams"]]],
+ ["مراجعة أخطاء",[["راجع أخطاء الامتحان 3","p-exams"],["بدون مواد جديدة من هون ورايح","p-overview"],C]],
+ ["الإعادة الأخيرة",[["عيد الامتحان اللي علامتك فيه أقل","p-exams"],["قارن علامتك بسجل العلامات","p-overview"]]],
+ ["يوم الراحة",[["مراجعة خفيفة للبطاقات","p-vocab"],["جهّز هويتك وورقة التأكيد","p-overview"],["نام بكير","p-overview"]]]
+];
+function drawToday(){
+  var d=Math.max(1,Math.min(30,ST.day||1)),P=PLAN[d-1],box=document.getElementById("todayCard");
+  var full=PLAN.filter(function(p,i){return p[1].every(function(_,k){return ST.tasks[(i+1)+"-"+k];});}).length;
+  var all=P[1].every(function(_,k){return ST.tasks[d+"-"+k];});
+  box.innerHTML='<div class="dayrow"><button class="daynav" data-d="-1" aria-label="اليوم اللي قبل"'+(d===1?" disabled":"")+'>→</button><div style="text-align:center"><p class="small">اليوم '+d+' من 30</p><h3>'+P[0]+'</h3></div><button class="daynav" data-d="1" aria-label="اليوم اللي بعد"'+(d===30?" disabled":"")+'>←</button></div>'
+   +P[1].map(function(t,k){var id=d+"-"+k,on=ST.tasks[id];return '<div class="task'+(on?" done":"")+'"><input type="checkbox" id="tk'+id+'" data-t="'+id+'"'+(on?" checked":"")+'><label for="tk'+id+'">'+t[0]+'</label>'+(t[1]==="p-overview"?"":'<button type="button" data-go="'+t[1]+'">افتح</button>')+'</div>';}).join("")
+   +(all?'<div class="btnrow">'+(d<30?'<button class="btn btn-primary" data-d="1">خلّصت اليوم! يوم '+(d+1)+' ←</button>':'<b>خلّصت الخطة كاملة. بالتوفيق بالامتحان!</b>')+'</div>':"")
+   +'<div class="progressbar" style="margin-top:14px" role="progressbar" aria-label="تقدمك بالخطة" aria-valuemin="0" aria-valuemax="30" aria-valuenow="'+full+'"><i style="width:'+full/30*100+'%"></i></div><p class="small" style="margin-top:6px">خلّصت '+full+' من 30 يوم</p>';
+  box.querySelectorAll("[data-d]").forEach(function(b){b.onclick=function(){ST.day=d+(+b.getAttribute("data-d"));save();drawToday();};});
+  box.querySelectorAll("[data-t]").forEach(function(c){c.onchange=function(){var i=c.getAttribute("data-t");if(c.checked)ST.tasks[i]=1;else delete ST.tasks[i];save();drawToday();var n=document.getElementById("tk"+i);if(n)n.focus({preventScroll:true});};});
+  box.querySelectorAll("[data-go]").forEach(function(b){b.onclick=function(){openPanel(b.getAttribute("data-go"));};});
+}
+drawToday();
+
+/* ---------- Exam log ---------- */
+function drawScores(){
+  var el=document.getElementById("scoresCard"); if(!ST.exams.length){el.innerHTML="";return;}
+  el.innerHTML='<div class="card"><h3>علاماتي بالامتحانات</h3><div class="tblwrap"><table class="bandtable"><tr><th>التاريخ</th><th>الامتحان</th><th>استماع</th><th>قراءة</th></tr>'
+   +ST.exams.slice().reverse().map(function(x){return '<tr><td>'+x.d+'</td><td class="b">'+x.n+'</td><td class="b">'+x.l+'/40<br>'+toBand(x.l,Lband).toFixed(1)+'</td><td class="b">'+x.r+'/40<br>'+toBand(x.r,Rband).toFixed(1)+'</td></tr>';}).join("")
+   +'</table></div><p class="small" style="margin-top:8px">الرقم اللي تحت هو الباند التقريبي.</p></div>';
+}
+document.querySelectorAll("[data-examscore]").forEach(function(btn){btn.addEventListener("click",function(){
+  var n=btn.getAttribute("data-examscore"),L=0,R=0,done=0;
+  ["l1","l2","l3","l4","r1","r2","r3"].forEach(function(k){var id="quiz-ex"+n+"-"+k;(QUIZZES[id]||[]).forEach(function(it,q){
+    var x=document.querySelector('input[name="'+id+'-'+q+'"]:checked');if(x){done++;if(+x.value===it.a){if(k[0]==="l")L++;else R++;}}});});
+  if(!done)return;
+  var t=new Date(),d=t.getDate()+"/"+(t.getMonth()+1)+"/"+t.getFullYear(),last=ST.exams[ST.exams.length-1];
+  if(last&&last.n===n&&last.d===d)ST.exams.pop();
+  ST.exams.push({n:n,d:d,l:L,r:R});ST.exams=ST.exams.slice(-20);save();drawScores();
+});});
+drawScores();
+
+/* ---------- Word cards with spaced review ---------- */
+var GAP=[0,1,3,7,16,35],Q=null,seenNow=0;
+function srsQueue(){
+  var t=dayNo(),due=[],fresh=[];
+  VOCAB.forEach(function(v){var c=ST.cards[v[0]];if(!c)fresh.push(v);else if(c[1]<=t)due.push(v);});
+  var added=ST.newDay===t?ST.newN||0:0;
+  return due.concat(fresh.slice(0,Math.max(0,12-added)));
+}
+function esc(x){var d=document.createElement("div");d.textContent=x;return d.innerHTML;}
+function drawSrs(open){
+  var box=document.getElementById("srsBox"),known=Object.keys(ST.cards).length; if(!Q)Q=srsQueue();
+  if(!Q.length){
+    box.innerHTML='<p class="mean">خلّصت بطاقات اليوم ✓</p><p class="small">شفت '+known+' من '+VOCAB.length+' كلمة. ارجع بكرا للمراجعة.</p>'+(known<VOCAB.length?'<div class="btnrow"><button class="btn btn-ghost" data-more>بدي 12 كلمة زيادة</button></div>':"");
+    var m=box.querySelector("[data-more]");if(m)m.onclick=function(){ST.newDay=dayNo();ST.newN=0;save();Q=srsQueue();drawSrs();};
+    return;
+  }
+  var v=Q[0];
+  box.innerHTML='<p class="small">باقي '+Q.length+' · شفت '+known+' من '+VOCAB.length+'</p><p class="w">'+esc(v[0])+'</p><p class="small en">'+esc(v[1])+'</p><div class="btnrow"><button class="btn btn-ghost" data-s>🔊 اسمعها</button>'
+   +(open?"":'<button class="btn btn-primary" data-o>ورّيني المعنى</button>')+'</div>'
+   +(open?'<p class="mean">'+esc(v[2])+'</p><p class="ex">'+esc(v[3])+'</p><div class="btnrow"><button class="btn btn-ghost" data-k="0">ما عرفتها</button><button class="btn btn-primary" data-k="1">عرفتها</button></div>':"");
+  box.querySelector("[data-s]").onclick=function(){say(v[0],0.85);};
+  var o=box.querySelector("[data-o]");if(o)o.onclick=function(){drawSrs(true);};
+  box.querySelectorAll("[data-k]").forEach(function(b){b.onclick=function(){
+    var ok=b.getAttribute("data-k")==="1",c=ST.cards[v[0]],t=dayNo();
+    if(!c){if(ST.newDay!==t){ST.newDay=t;ST.newN=0;}ST.newN=(ST.newN||0)+1;}
+    var lv=ok?Math.min(5,(c?c[0]:0)+1):0;
+    ST.cards[v[0]]=[lv,t+GAP[lv]];save();
+    Q.shift();if(!ok)Q.push(v);
+    drawSrs();
+  };});
+}
+drawSrs();
+
+document.getElementById("resetAll").addEventListener("click",function(){
+  if(confirm("متأكد؟ رح تنمسح علاماتك وبطاقاتك وإجاباتك من هالجهاز.")){try{localStorage.removeItem(STORE_KEY);}catch(e){}location.reload();}
+});
+if(location.hash.length>1){var _p=document.getElementById("p-"+location.hash.slice(1));if(_p)openPanel(_p.id,true);}
 </script>
 </body>
 </html>
