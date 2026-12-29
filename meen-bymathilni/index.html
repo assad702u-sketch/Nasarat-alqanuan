@@ -481,7 +481,7 @@ document.getElementById('imgBtn').onclick=function(){var msg=document.getElement
     text('مين بمثّلني؟',220,96,'#0d3d21',700);text('أقرب الأحزاب إلى إجاباتي',330,48,'#5d574c');
     top.forEach(function(x,k){var y=520+k*310;g.fillStyle='#fffdf8';g.fillRect(70,y-90,940,260);
       text(x.p.name,y,52,'#1b1a17',700);text('نسبة القرب '+x.m.pct+'٪',y+75,46,'#14532d',600);
-      text('موثق في '+x.m.documented+' من 12 قضية',y+135,32,'#5d574c');});
+      text('المقارنة على '+x.m.documented+' من 12 قضية',y+135,32,'#5d574c');});
     text([r.econ===null?'':'اقتصاديًا '+r.econ+'٪ يسار',r.soc===null?'':'اجتماعيًا '+r.soc+'٪ تقدمي'].filter(Boolean).join('، '),1540,38,'#1b1a17');
     text('جرّب بنفسك:',1700,40,'#5d574c');text('assad702u-sketch.github.io/Nasarat-alqanuan/meen-bymathilni',1770,30,'#14532d');
     c.toBlob(function(b){var f=new File([b],'natijati.png',{type:'image/png'});
