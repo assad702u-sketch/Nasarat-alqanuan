@@ -175,6 +175,9 @@ details{border-top-style:solid;border-top-color:var(--line)}
 :focus-visible{outline-color:var(--green)}
 .party h3{font-size:1.45rem}.match{font-size:1.9rem}.party .note,.party .rank{font-size:.84rem}
 
+/* شريط النسخة التجريبية */
+.beta{background:var(--warn-bg);color:var(--warn-ink);text-align:center;text-wrap:balance;font-size:.86rem;line-height:1.6;padding:7px 14px;border-bottom:1px solid var(--line-2)}
+.qwrap{min-height:calc(100vh - 60px);min-height:calc(100dvh - 60px)}
 /* نتائج أوضح + تخطّي الأسئلة */
 .opt.skip{border-style:dashed;background:transparent;color:var(--muted);min-height:50px;font-size:1rem}.opt.skip::before{content:"؟";counter-increment:none}
 .opt.skip.selected::before{content:"✓"}
@@ -188,6 +191,7 @@ details{border-top-style:solid;border-top-color:var(--line)}
 </style>
 </head>
 <body>
+<div class="beta" role="note"><strong>نسخة تجريبية:</strong> البيانات قيد المراجعة، ومواقف 19 حزبًا لم تُوثّق بعد.</div>
 <header id="topNav"><nav class="nav" aria-label="أقسام الموقع">
   <span class="brand"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v2"/><path d="M5 10a7 7 0 0 1 14 0"/><path d="M3 10h18"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 21h18"/><path d="M3 18h18"/></svg>مين بمثّلني؟</span>
   <a href="#/closest" data-route="closest"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>الأحزاب الأقرب إليك</a>
@@ -485,6 +489,7 @@ document.getElementById('imgBtn').onclick=function(){var msg=document.getElement
       text('المقارنة على '+x.m.documented+' من 12 قضية',y+135,32,'#5d574c');});
     text([r.econ===null?'':'اقتصاديًا '+r.econ+'٪ يسار',r.soc===null?'':'اجتماعيًا '+r.soc+'٪ تقدمي'].filter(Boolean).join('، '),1540,38,'#1b1a17');
     text('جرّب بنفسك:',1700,40,'#5d574c');text('assad702u-sketch.github.io/Nasarat-alqanuan/meen-bymathilni',1770,30,'#14532d');
+    text('نسخة تجريبية: البيانات قيد المراجعة، ومواقف 19 حزبًا لم تُوثّق بعد',1850,30,'#7a5410',600);
     c.toBlob(function(b){var f=new File([b],'natijati.png',{type:'image/png'});
       function save(){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click();}
       if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).then(function(){msg.textContent='جهزت صورة النتيجة للمشاركة.';}).catch(function(e){if(e.name!=='AbortError'){save();msg.textContent='نُزّلت صورة النتيجة على جهازك.';}else msg.textContent='أُلغيت مشاركة الصورة.';});else{save();msg.textContent='نُزّلت صورة النتيجة على جهازك.';}},'image/png');}
