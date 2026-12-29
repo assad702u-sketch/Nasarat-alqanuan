@@ -188,6 +188,31 @@ details{border-top-style:solid;border-top-color:var(--line)}
 .axmatch{display:flex;flex-wrap:wrap;gap:4px 18px;margin:2px 0 8px}.axmatch b{color:var(--green-2)}
 .brief{margin:10px 0;padding-inline-start:20px}.brief li{margin:6px 0}
 @media print{.impbox{display:none}}
+
+/* تصميم النتيجة والتنقل السفلي */
+.res{border:1px solid var(--line);padding:18px}.res:first-child{border:2px solid var(--green)}
+.reshead{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:14px}
+.reshead h3{margin:2px 0 0;line-height:1.4}.alias{margin:2px 0 0;color:var(--muted);font-size:.86rem;line-height:1.6}
+.reshead .match{flex:none;text-align:center;line-height:1.2;font-size:2.1rem}.match small{display:block;font-size:.78rem;font-weight:400;color:var(--muted);margin-top:4px}
+.axrow{display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-size:.93rem;margin:10px 0}.axrow b{color:var(--green-2)}
+.axtrack{grid-column:1/-1;height:9px;border-radius:5px;background:var(--paper-2);overflow:hidden}.axtrack i{display:block;height:100%;background:var(--green);border-radius:5px}
+.counts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 4px;font-size:.95rem}
+.issues{list-style:none;margin:8px 0;padding:0}.issue{border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin:9px 0;background:var(--paper)}
+.ihead{display:flex;justify-content:space-between;gap:10px}.ihead span{flex:none;font-size:.9rem}.issue p{margin:5px 0 0;font-size:.94rem;line-height:1.7}.issue p b{color:var(--muted)}
+.undoc-b{opacity:.75}
+.impbox{border:1px solid var(--line-2);border-radius:var(--radius);background:var(--card);padding:2px 14px;margin:14px 0}.impbox[open]{padding-bottom:14px}
+.tabbar{display:none}
+.moremenu{position:fixed;inset-inline-end:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:31;background:var(--card);border:1px solid var(--line-2);border-radius:var(--radius);padding:6px;box-shadow:0 6px 24px rgba(27,26,23,.18)}
+.moremenu.hidden{display:none}.moremenu a{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;color:var(--ink);text-decoration:none}.moremenu a.active{color:var(--green);font-weight:700}
+@media(max-width:768px){
+ .nav a{display:none}.nav{justify-content:center}.brand{margin:0;padding:6px 0}
+ .tabbar.show{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset-inline:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line-2);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+ .tabbar a,.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;border:0;border-radius:10px;background:none;color:var(--muted);font:inherit;font-size:.78rem;text-decoration:none;cursor:pointer}
+ .tabbar .active{color:var(--green);font-weight:700;background:var(--paper-2)}
+ footer{padding-bottom:100px}
+}
+@media(min-width:769px){.moremenu{display:none}}
+@media print{.tabbar,.moremenu,.beta{display:none!important}}
 </style>
 </head>
 <body>
@@ -238,10 +263,9 @@ details{border-top-style:solid;border-top-color:var(--line)}
       <span class="sharemsg" id="shareMsg" role="status" aria-live="polite"></span>
     </div>
   </div>
-  <h3 style="color:var(--green-2)">أقرب الأحزاب إليك، ولماذا وكيف يتشابه معك كل منها؟</h3>
-  <details style="margin:0;border:0"><summary>كيف رتّبنا الأحزاب؟</summary><p>مرتّبة بحسب تطابق إجاباتك مع مواقف كل حزب <strong>الموثقة</strong> من برنامجه أو مواقفه المعلنة كما دخلت انتخابات 2024. افتح أي حزب لترى التفاصيل قضيةً قضية: إجابتك، وموقف الحزب، وأين اتفقتما وأين اختلفتما. والقضية التي لم نجد لها موقفًا موثقًا مكتوب عنها «غير موثق» ولا تدخل في نسبة القرب أبدًا، فانتبه إلى عدد القضايا إلى جانب كل نسبة. والموقف الموسوم «مستنتج» مصدره لا ينص صراحة على الخيار المنسوب إلى الحزب، فيُحسب بنصف الوزن. والقضايا التي تختارها مهمة يتضاعف وزنها، والسؤال الذي أجبت عنه «لا أعرف / مش مهم» لا يُحسب. والحزب الذي تقل مواقفه الموثقة عن 3 قضايا لا يدخل الترتيب العادل. وتجد جميع الأحزاب الأردنية ببطاقاتها الكاملة في الصفحة التالية.</p></details>
-  <div class="impbox"><p id="impLabel"><strong>أي القضايا أهم بالنسبة إليك؟</strong> اختر حتى 3، ويتضاعف وزنها في الترتيب فورًا.</p><div id="important" role="group" aria-labelledby="impLabel"></div></div>
+  <details class="impbox"><summary><span id="impTitle">حدّد القضايا الأهم لك</span></summary><p id="impLabel">اختر حتى 3، ويتضاعف وزنها في الترتيب فورًا.</p><div id="important" role="group" aria-labelledby="impLabel"></div></details>
   <div id="closest"></div>
+  <details style="margin:0 0 18px"><summary>كيف رتّبنا الأحزاب؟</summary><p>مرتّبة بحسب تطابق إجاباتك مع مواقف كل حزب <strong>الموثقة</strong> من برنامجه أو مواقفه المعلنة كما دخلت انتخابات 2024. افتح أي حزب لترى التفاصيل قضيةً قضية: إجابتك، وموقف الحزب، وأين اتفقتما وأين اختلفتما. والقضية التي لم نجد لها موقفًا موثقًا مكتوب عنها «غير موثق» ولا تدخل في نسبة القرب أبدًا، فانتبه إلى عدد القضايا إلى جانب كل نسبة. والموقف الموسوم «مستنتج» مصدره لا ينص صراحة على الخيار المنسوب إلى الحزب، فيُحسب بنصف الوزن. والقضايا التي تختارها مهمة يتضاعف وزنها، والسؤال الذي أجبت عنه «لا أعرف / مش مهم» لا يُحسب. والحزب الذي تقل مواقفه الموثقة عن 3 قضايا لا يدخل الترتيب العادل. وتجد جميع الأحزاب الأردنية ببطاقاتها الكاملة في الصفحة التالية.</p></details>
   <div class="nextlinks"><a class="btn" href="#/parties">الصفحة التالية: جميع الأحزاب الأردنية ←</a></div>
 </section>
 
@@ -331,6 +355,9 @@ details{border-top-style:solid;border-top-color:var(--line)}
 </main>
 <footer id="siteFooter" class="hidden">«مين بمثّلني؟» — المجلس العشرون الحالي فقط. لكل موقف وتصويت مصدر، وما لا مصدر له مكتوب عنه «غير موثق».<br><strong>إعداد وتطوير: عتبة أبو صبيح</strong></footer>
 
+<nav class="tabbar" id="tabBar" aria-label="التنقل السريع"><a href="#/closest" data-route="closest"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>نتيجتي</span></a><a href="#/parties" data-route="parties"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h13l-2.5 4L18 12H5"/></svg><span>الأحزاب</span></a><a href="#/parliament" data-route="parliament"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 20v-9M10 20v-9M14 20v-9M18 20v-9"/><path d="M3 11l9-6 9 6z"/></svg><span>البرلمان</span></a><a href="#/mps" data-route="mps"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.4-3.4 4-5 7-5s5.6 1.6 7 5"/></svg><span>النواب</span></a><button type="button" id="moreBtn" aria-expanded="false" aria-controls="moreMenu"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg><span>المزيد</span></button></nav>
+<div class="moremenu hidden" id="moreMenu"><a href="#/videos" data-route="videos"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg> شاهد: شرح في دقيقة</a><a href="#/methodology" data-route="methodology"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16"/><path d="M6 20h12"/><path d="M12 6H5m7 0h7"/><path d="M5 6l-2.4 5a3.4 3.4 0 0 0 4.8 0z"/><path d="M19 6l-2.4 5a3.4 3.4 0 0 0 4.8 0z"/></svg> المنهجية والمصادر</a></div>
+
 <script>
 var QUESTIONS=[
  {t:"دور الدولة في الاقتصاد",o:["تترك السوق يعمل بتدخل بسيط","تتدخل عند الأزمات والأسعار الأساسية","تدير وتدعم بقوة لحماية المواطن"]},
@@ -391,8 +418,9 @@ function explainTable(party){var rows='';
     if(v===null){theirs='غير موثق — لم نجد موقفًا صريحًا في المصادر المتاحة';cls='undoc';label='غير موثق';}
     else{theirs=QUESTIONS[i].o[v]+(x&&x.note?' — '+x.note:'');var d=Math.abs(answers[i]-v);
       if(skip){cls='undoc';label='لم يُحسب';}else if(d===0){cls='agree';label='متطابق';}else if(d===1){cls='near';label='قريب';}else{cls='diff';label='مختلف';}}
-    rows+='<tr><td><strong>'+esc(QUESTIONS[i].t)+'</strong></td><td>'+esc(yours)+'</td><td>'+esc(theirs)+(v!==null&&isInferred(party,i)?' '+INF_TAG:'')+'</td><td class="'+cls+'">'+label+'</td></tr>';}
-  return '<div style="overflow-x:auto"><table><thead><tr><th>القضية</th><th>إجابتك</th><th>موقف الحزب الموثق</th><th>التطابق</th></tr></thead><tbody>'+rows+'</tbody></table></div>';}
+    rows+='<li class="issue '+cls+'-b"><div class="ihead"><strong>'+esc(QUESTIONS[i].t)+'</strong><span class="'+cls+'">'+label+'</span></div>'
+      +'<p><b>أنت:</b> '+esc(yours)+'</p><p><b>الحزب:</b> '+esc(theirs)+(v!==null&&isInferred(party,i)?' '+INF_TAG:'')+'</p></li>';}
+  return '<ul class="issues">'+rows+'</ul>';}
 function topList(idxs){return idxs.length?idxs.map(function(i){return QUESTIONS[i].t;}).join('، '):'لا شيء';}
 
 var STORE_KEY='meen-bymathilni-test-v1';
@@ -430,6 +458,8 @@ var started=false,ORDER=[];
 document.getElementById('startBtn').onclick=function(){started=true;renderQuestion();};
 backBtn.onclick=function(){if(idx>0){idx--;saveState();renderQuestion();}};
 
+function splitName(n){var k=n.indexOf(' (');return k<0?[n,'']:[n.slice(0,k),n.slice(k+2).replace(/\)$/,'')];}
+function axBar(label,v){return '<div class="axrow"><span>'+label+'</span><b>'+(v===null?'غير كافٍ':v+'٪')+'</b><div class="axtrack"><i style="width:'+(v||0)+'%"></i></div></div>';}
 function pp(n){return n===null?'':' ('+n+'٪)';}
 function renderClosest(isReturn){
   var r=computeAxes(answers);
@@ -446,19 +476,21 @@ function renderClosest(isReturn){
   var top=rankParties().slice(0,3);
   document.getElementById('closest').innerHTML=top.map(function(x,rank){
     var p=x.p,m=x.m;
-    return '<div class="party"><span class="rank">الأقرب '+(rank+1)+'</span>'
-      +'<div class="match">'+m.pct+'٪ في '+m.documented+' من 12 قضية</div>'
-      +'<div class="axmatch"><span>اقتصاديًا: <b>'+(m.econ===null?'غير كافٍ':m.econ+'٪')+'</b></span><span>اجتماعيًا وسياسيًا: <b>'+(m.soc===null?'غير كافٍ':m.soc+'٪')+'</b></span></div><h3>'+esc(p.successor?p.successor+' (سابقًا: '+p.name.split(' (')[0]+')':p.name)+'</h3>'
-      +(p.successor?'<p class="note">تنبيه: هذا هو الكيان كما دخل انتخابات 2024 ثم اندمج لاحقًا؛ وخلفه الحالي <strong>'+esc(p.successor)+'</strong>، والمطابقة مبنية على برنامج 2024 لا على برنامج الخلف الحالي.</p>':'')
-      +'<p class="note">المقارنة على '+m.documented+' من 12 قضية'+(m.inferred?'، منها '+m.inferred+' بموقف «مستنتج» محسوب بنصف الوزن':'')+'.'+(m.documented<6?' <strong>الأدلة محدودة، فخذ النسبة بحذر.</strong>':'')+'</p>'
-      +'<p><span class="agree">اتفقتما في:</span> '+esc(topList(m.agree))+'<br><span class="near">تقاربتما في:</span> '+esc(topList(m.near))+'<br><span class="diff">اختلفتما في:</span> '+esc(topList(m.diffs))+'</p>'
-      +partyIdentity(p,false)
-      +'<details'+(rank===0?' open':'')+'><summary>لماذا وكيف؟ التفاصيل قضيةً قضية</summary>'+explainTable(p)+srcLinks(p)+'</details></div>';
+    var nm=splitName(p.successor?p.successor+' (سابقًا: '+p.name.split(' (')[0]+')':p.name);
+    return '<article class="party res"><div class="reshead"><div><span class="rank">الأقرب '+(rank+1)+'</span><h3>'+esc(nm[0])+'</h3>'+(nm[1]?'<p class="alias">'+esc(nm[1])+'</p>':'')+'</div>'
+      +'<div class="match">'+m.pct+'٪<small>'+m.documented+' من 12 قضية</small></div></div>'
+      +axBar('اقتصاديًا',m.econ)+axBar('اجتماعيًا وسياسيًا',m.soc)
+      +'<p class="counts"><span class="agree">اتفاق '+m.agree.length+'</span><span class="near">تقارب '+m.near.length+'</span><span class="diff">اختلاف '+m.diffs.length+'</span></p>'
+      +(p.successor?'<p class="note">المقارنة مبنية على برنامج '+esc(p.name.split(' (')[0])+' في انتخابات 2024، لا على برنامج '+esc(p.successor)+' الحالي.</p>':'')
+      +(m.documented<6?'<p class="note"><strong>الأدلة محدودة، فخذ النسبة بحذر.</strong></p>':'')
+      +'<details><summary>قارن إجاباتك قضيةً قضية</summary>'+(m.inferred?'<p class="note">'+INF_TAG+' موقف لا ينص مصدره صراحة على الخيار، فيُحسب بنصف الوزن.</p>':'')+explainTable(p)+srcLinks(p)+'</details>'
+      +'<details><summary>معلومات الحزب</summary>'+partyIdentity(p,false)+'</details></article>';
   }).join('')+(top.length?'':'<p class="card">أجبت عن قضايا قليلة لا تكفي لترتيب عادل. اضغط «تعديل إجاباتي» وأجب عن قضايا أكثر.</p>')+'<p class="note">الأحزاب المعروضة هي الأقرب بين التي دخلت الترتيب العادل (مواقف موثقة في 3 قضايا على الأقل). وبقية الأحزاب، الممثلة وغير الممثلة، تجدها ببطاقاتها الكاملة في صفحة «جميع الأحزاب الأردنية»، والحزب الذي لا تكفي مواقفه الموثقة لا ندرجه في الترتيب ولا نخترع له موقفًا.</p>';
   document.getElementById('returnNote').textContent=isReturn?'مرحبًا بعودتك. هذه نتيجتك المحفوظة على جهازك، ولن نعيد عليك الأسئلة.':'';
 }
 function renderImportant(){
   var box=document.getElementById('important');box.innerHTML='';
+  document.getElementById('impTitle').textContent='حدّد القضايا الأهم لك'+(important.length?' (اخترت '+important.length+' من 3)':'');
   QUESTIONS.forEach(function(q,i){if(!answered(answers[i]))return;
     var on=important.indexOf(i)>-1,b=document.createElement('button');b.type='button';b.className='chip'+(on?' on':'');
     b.textContent=q.t;b.setAttribute('aria-pressed',on?'true':'false');b.disabled=!on&&important.length>=3;
@@ -619,9 +651,11 @@ function route(){
   ROUTES.forEach(function(r){document.getElementById('page-'+r).classList.toggle('active',r===h);});
   var inQuestions=(h==='questions');
   document.getElementById('topNav').classList.toggle('show',!inQuestions&&completed);
+  document.getElementById('tabBar').classList.toggle('show',!inQuestions&&completed);closeMore();
+  document.getElementById('moreBtn').classList.toggle('active',h==='videos'||h==='methodology');
   document.getElementById('mainWrap').classList.toggle('hidden',inQuestions);
   document.getElementById('siteFooter').classList.toggle('hidden',inQuestions);
-  document.querySelectorAll('.nav a').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-route')===h);});
+  document.querySelectorAll('.nav a,.tabbar a,.moremenu a').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-route')===h);});
   if(inQuestions)renderQuestion();
   if(h==='closest')renderClosest(firstRoute&&completed);
   if(h==='parties')renderParties();
@@ -629,6 +663,11 @@ function route(){
   window.scrollTo(0,0);
   firstRoute=false;
 }
+var moreBtn=document.getElementById('moreBtn'),moreMenu=document.getElementById('moreMenu');
+function closeMore(){moreMenu.classList.add('hidden');moreBtn.setAttribute('aria-expanded','false');}
+moreBtn.onclick=function(e){e.stopPropagation();var open=moreMenu.classList.toggle('hidden');moreBtn.setAttribute('aria-expanded',open?'false':'true');};
+document.addEventListener('click',function(e){if(!moreMenu.contains(e.target))closeMore();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMore();});
 window.addEventListener('hashchange',route);
 loadState();
 route();
