@@ -26,6 +26,16 @@ Video 2 falls on the next calendar day in Amman. Use the exact date and time wri
 8. If a post fails or anything is unclear, stop and ask the owner.
 9. After 2 weeks, compare the views of Video 1 and Video 2 on each platform and send the owner the result.
 
+## How to help the videos spread
+
+1. Hashtags: use only the ones written on the post, never more than 5. They tell the app what the video is about. They do not make it go viral, so do not add #fyp, #viral or #explore.
+2. Instagram and TikTok: right after posting, add the "First comment" written on the post and pin it. If you cannot comment or pin, skip this step. YouTube has no comments on videos made for kids.
+3. Cover (Instagram and TikTok): choose a frame with a clear face or the strangest moment, never a dark or empty frame.
+4. Instagram: when a story is finished, tell the owner so he can pin Part 1 to the profile.
+5. Do not answer viewers in the owner's name. Send him the good comments and questions so he can reply himself.
+6. Never buy views or followers, use follow-for-follow, send spam comments, or delete a video and upload it again because it started slowly.
+7. Every Sunday send the owner, for each platform: the 3 best and 3 worst videos, their views, average watch time, and on YouTube "Viewed vs. swiped away". The next videos should copy what the best ones do.
+
 ## Overview
 
 | Platform | Videos | First post (Amman) | Last post (Amman) |
@@ -48,7 +58,7 @@ Description:
 
 Moppo pulls the wrong lever and everything floats, even the cow! What happens when he pulls it the other way? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #cow #shorts
 
 ### 2. Instagram (Blocklore) | Day 1, Video 1
 
@@ -62,7 +72,11 @@ The Worst Heist Ever 🏦🐉 | Part 1 of 4
 
 Three amateurs. One bank. The vault had no money in it. Something inside was breathing. 📦 Follow for the next part.
 
-#animation #3danimation #storytime #dragon #shortfilm
+Blocklore: a funny 3D animated dragon story.
+
+#3danimation #animatedstory #dragon #heist #funnyanimation
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 3. TikTok (Told at 3AM) | Day 1, Video 1
 
@@ -76,6 +90,8 @@ He bought one yellow tulip every day for four years. Then he stopped coming. �
 
 #storytime #lovestory #emotional #fiction #satisfying
 
+First comment: What would you have done? 👇
+
 ### 4. YouTube (Moppo) | Day 1, Video 2
 
 Post at: Fri 01 Jan 2027, 02:00 Amman (Thu 31 Dec, 6:00 PM New York)
@@ -88,7 +104,7 @@ Description:
 
 All they want is the honey. But every step goes SQUEAK, CRACK and CLANG! Will the bear wake up? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #bear #shorts
 
 ### 5. Instagram (Blocklore) | Day 1, Video 2
 
@@ -102,7 +118,11 @@ The Worst Heist Ever 🏦🐉 | Part 2 of 4
 
 The bank's gold came from him. And now we know why he cries. 🪙 Follow for the next part.
 
-#animation #3danimation #storytime #dragon #shortfilm
+Blocklore: a funny 3D animated dragon story.
+
+#3danimation #animatedstory #dragon #heist #funnyanimation
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 6. TikTok (Told at 3AM) | Day 1, Video 2
 
@@ -116,6 +136,8 @@ My mother-in-law changed the locks while I was at my grandma's funeral. So I let
 
 #storytime #motherinlaw #familydrama #revenge #fiction
 
+First comment: What would you have done? 👇
+
 ### 7. YouTube (Moppo) | Day 2, Video 1
 
 Post at: Fri 01 Jan 2027, 19:00 Amman (Fri 01 Jan, 11:00 AM New York)
@@ -128,7 +150,7 @@ Description:
 
 One copy is fun. A hundred copies is a problem! Can you spot the one with the moustache? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #funnycartoon #shorts
 
 ### 8. Instagram (Blocklore) | Day 2, Video 1
 
@@ -142,7 +164,11 @@ The Worst Heist Ever 🏦🐉 | Part 3 of 4
 
 We could be rich. All we had to do was make him sad. 🍪 Follow for the next part.
 
-#animation #3danimation #storytime #dragon #shortfilm
+Blocklore: a funny 3D animated dragon story.
+
+#3danimation #animatedstory #dragon #heist #funnyanimation
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 9. TikTok (Told at 3AM) | Day 2, Video 1
 
@@ -156,6 +182,8 @@ My brother got the house and the restaurant. I got a recipe book. 📖 Would you
 
 #storytime #familydrama #karma #fiction #satisfying
 
+First comment: What would you have done? 👇
+
 ### 10. YouTube (Moppo) | Day 2, Video 2
 
 Post at: Sat 02 Jan 2027, 02:00 Amman (Fri 01 Jan, 6:00 PM New York)
@@ -168,7 +196,7 @@ Description:
 
 One kernel? No, the whole bag! The house goes BOOM and Moppo surfs a popcorn wave into town. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #popcorn #shorts
 
 ### 11. Instagram (Blocklore) | Day 2, Video 2
 
@@ -182,7 +210,11 @@ The Worst Heist Ever 🏦🐉 | Part 4 of 4
 
 Sad dragons make gold. Happy dragons do something else. 🐉 The end.
 
-#animation #3danimation #storytime #dragon #shortfilm
+Blocklore: a funny 3D animated dragon story.
+
+#3danimation #animatedstory #dragon #heist #funnyanimation
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 12. TikTok (Told at 3AM) | Day 2, Video 2
 
@@ -196,6 +228,8 @@ My sister wore a white dress to my wedding. So I thanked her in front of everybo
 
 #storytime #weddingdrama #sister #revenge #fiction
 
+First comment: What would you have done? 👇
+
 ### 13. YouTube (Moppo) | Day 3, Video 1
 
 Post at: Sat 02 Jan 2027, 19:00 Amman (Sat 02 Jan, 11:00 AM New York)
@@ -208,7 +242,7 @@ Description:
 
 Tap, tap, tap. Something is under the bed. But who is more afraid of who? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #monster #shorts
 
 ### 14. Instagram (Blocklore) | Day 3, Video 1
 
@@ -222,7 +256,11 @@ My Shadow Was a King 👑 | Part 1 of 5
 
 Everyone laughed at my shadow. Then every shadow in the city bowed to me. 🌑 Follow for the next part.
 
-#animation #3danimation #storytime #fantasy #shortfilm
+Blocklore: a 3D animated fantasy story.
+
+#3danimation #animatedstory #fantasystory #shadow #darkfantasy
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 15. TikTok (Told at 3AM) | Day 3, Video 1
 
@@ -236,6 +274,8 @@ My neighbor built his fence four feet inside my yard. I told him to keep it. �
 
 #storytime #pettyrevenge #neighbor #karma #fiction
 
+First comment: What would you have done? 👇
+
 ### 16. YouTube (Moppo) | Day 3, Video 2
 
 Post at: Sun 03 Jan 2027, 02:00 Amman (Sat 02 Jan, 6:00 PM New York)
@@ -248,7 +288,7 @@ Description:
 
 Moppo pressed it, and now he is as small as a ladybug! How will he get big again? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #funnycartoon #shorts
 
 ### 17. Instagram (Blocklore) | Day 3, Video 2
 
@@ -262,7 +302,11 @@ My Shadow Was a King 👑 | Part 2 of 5
 
 My shadow ran away. I have until sunrise to get him back. 🏮 Follow for the next part.
 
-#animation #3danimation #storytime #fantasy #shortfilm
+Blocklore: a 3D animated fantasy story.
+
+#3danimation #animatedstory #fantasystory #shadow #darkfantasy
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 18. TikTok (Told at 3AM) | Day 3, Video 2
 
@@ -276,6 +320,8 @@ Caption:
 
 #storytime #family #emotional #fiction #satisfying
 
+First comment: What would you have done? 👇
+
 ### 19. YouTube (Moppo) | Day 4, Video 1
 
 Post at: Sun 03 Jan 2027, 19:00 Amman (Sun 03 Jan, 11:00 AM New York)
@@ -288,7 +334,7 @@ Description:
 
 He was fishing for a fish. Now the sky is dark and the moon has a bandage. How do you put it back? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #moon #shorts
 
 ### 20. Instagram (Blocklore) | Day 4, Video 1
 
@@ -302,7 +348,11 @@ My Shadow Was a King 👑 | Part 3 of 5
 
 The monster in the dark was crying. 😢 Follow for the next part.
 
-#animation #3danimation #storytime #fantasy #shortfilm
+Blocklore: a 3D animated fantasy story.
+
+#3danimation #animatedstory #fantasystory #shadow #darkfantasy
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 21. TikTok (Told at 3AM) | Day 4, Video 1
 
@@ -316,6 +366,8 @@ My boss fired me in the middle of my birthday song. I left him the cake. 🎂 Re
 
 #storytime #badboss #worktok #karma #fiction
 
+First comment: What would you have done? 👇
+
 ### 22. YouTube (Moppo) | Day 4, Video 2
 
 Post at: Mon 04 Jan 2027, 02:00 Amman (Sun 03 Jan, 6:00 PM New York)
@@ -328,7 +380,7 @@ Description:
 
 He can be a bush. He can be a brick wall. Can you find him before Moppo does? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #chameleon #shorts
 
 ### 23. Instagram (Blocklore) | Day 4, Video 2
 
@@ -342,7 +394,11 @@ My Shadow Was a King 👑 | Part 4 of 5
 
 The man who helped me was a thousand years old. 🕯️ Follow for the next part.
 
-#animation #3danimation #storytime #fantasy #shortfilm
+Blocklore: a 3D animated fantasy story.
+
+#3danimation #animatedstory #fantasystory #shadow #darkfantasy
+
+First comment: What do you think happens in Part 5? 👇
 
 ### 24. TikTok (Told at 3AM) | Day 4, Video 2
 
@@ -356,6 +412,8 @@ My roommate ate my food for a year. So I started cooking for him. 🍲 What was 
 
 #storytime #roommate #pettyrevenge #funny #fiction
 
+First comment: What would you have done? 👇
+
 ### 25. YouTube (Moppo) | Day 5, Video 1
 
 Post at: Mon 04 Jan 2027, 19:00 Amman (Mon 04 Jan, 11:00 AM New York)
@@ -368,7 +426,7 @@ Description:
 
 A big gust of wind takes Kitty's red balloon. Can Moppo be brave enough to fly after it? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #balloon #shorts
 
 ### 26. Instagram (Blocklore) | Day 5, Video 1
 
@@ -382,7 +440,11 @@ My Shadow Was a King 👑 | Part 5 of 5
 
 Your shadow follows you because it has to. Mine chose to. 🌅 The end.
 
-#animation #3danimation #storytime #fantasy #shortfilm
+Blocklore: a 3D animated fantasy story.
+
+#3danimation #animatedstory #fantasystory #shadow #darkfantasy
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 27. TikTok (Told at 3AM) | Day 5, Video 1
 
@@ -396,6 +458,8 @@ She gave me a broken vase at my wedding. It took me six years to find out why. �
 
 #storytime #motherinlaw #marriage #emotional #fiction
 
+First comment: What would you have done? 👇
+
 ### 28. YouTube (Moppo) | Day 5, Video 2
 
 Post at: Tue 05 Jan 2027, 02:00 Amman (Mon 04 Jan, 6:00 PM New York)
@@ -408,7 +472,7 @@ Description:
 
 The sun keeps melting Kitty's ice cream. But maybe the sun just wants a taste! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #icecream #shorts
 
 ### 29. Instagram (Blocklore) | Day 5, Video 2
 
@@ -422,7 +486,11 @@ The Restaurant That Only Opens at Midnight 🌙🍜 | Part 1 of 4
 
 The sign said: help wanted, do not scream. Every customer is a ghost. 👻 Follow for the next part.
 
-#animation #3danimation #ghoststory #storytime #shortfilm
+Blocklore: a 3D animated ghost story.
+
+#3danimation #animatedstory #ghoststory #sadstory #midnight
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 30. TikTok (Told at 3AM) | Day 5, Video 2
 
@@ -436,6 +504,8 @@ My building only talks through Wi-Fi names. 📶 What's yours called?
 
 #storytime #neighbors #funny #dog #fiction
 
+First comment: What would you have done? 👇
+
 ### 31. YouTube (Moppo) | Day 6, Video 1
 
 Post at: Tue 05 Jan 2027, 19:00 Amman (Tue 05 Jan, 11:00 AM New York)
@@ -448,7 +518,7 @@ Description:
 
 ACHOO! The snowman's head rolls down the hill, and Moppo turns into a sled to catch it. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #snowman #shorts
 
 ### 32. Instagram (Blocklore) | Day 6, Video 1
 
@@ -462,7 +532,11 @@ The Restaurant That Only Opens at Midnight 🌙🍜 | Part 2 of 4
 
 He has three nights left to remember one meal. 🍞 Follow for the next part.
 
-#animation #3danimation #ghoststory #storytime #shortfilm
+Blocklore: a 3D animated ghost story.
+
+#3danimation #animatedstory #ghoststory #sadstory #midnight
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 33. TikTok (Told at 3AM) | Day 6, Video 1
 
@@ -476,6 +550,8 @@ I walked into the wrong interview. Now I drive a submarine. 🚢 Would you have 
 
 #storytime #funny #jobinterview #awkward #fiction
 
+First comment: What would you have done? 👇
+
 ### 34. YouTube (Moppo) | Day 6, Video 2
 
 Post at: Wed 06 Jan 2027, 02:00 Amman (Tue 05 Jan, 6:00 PM New York)
@@ -488,7 +564,7 @@ Description:
 
 Every hiccup sends Moppo flying! Kitty tries everything to help. What finally works? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #funnycartoon #shorts
 
 ### 35. Instagram (Blocklore) | Day 6, Video 2
 
@@ -502,7 +578,11 @@ The Restaurant That Only Opens at Midnight 🌙🍜 | Part 3 of 4
 
 The last thing she ever said to him was: it's too salty. 🥣 Follow for the next part.
 
-#animation #3danimation #ghoststory #storytime #shortfilm
+Blocklore: a 3D animated ghost story.
+
+#3danimation #animatedstory #ghoststory #sadstory #midnight
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 36. TikTok (Told at 3AM) | Day 6, Video 2
 
@@ -516,6 +596,8 @@ Things in my apartment keep getting fixed at 3 a.m. 🔧 Would you change the lo
 
 #storytime #creepy #plottwist #neighbor #fiction
 
+First comment: What would you have done? 👇
+
 ### 37. YouTube (Moppo) | Day 7, Video 1
 
 Post at: Wed 06 Jan 2027, 19:00 Amman (Wed 06 Jan, 11:00 AM New York)
@@ -528,7 +610,7 @@ Description:
 
 A tiny star falls out of the sky. Can Moppo and Kitty send it back home before bedtime? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #star #shorts
 
 ### 38. Instagram (Blocklore) | Day 7, Video 1
 
@@ -542,7 +624,11 @@ The Restaurant That Only Opens at Midnight 🌙🍜 | Part 4 of 4
 
 He took one spoon. Then he looked up. 😭 The end.
 
-#animation #3danimation #ghoststory #storytime #shortfilm
+Blocklore: a 3D animated ghost story.
+
+#3danimation #animatedstory #ghoststory #sadstory #midnight
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 39. TikTok (Told at 3AM) | Day 7, Video 1
 
@@ -556,6 +642,8 @@ I waved at someone who wasn't waving at me. It got out of hand. 👋
 
 #storytime #awkward #funny #socialanxiety #fiction
 
+First comment: What would you have done? 👇
+
 ### 40. YouTube (Moppo) | Day 7, Video 2
 
 Post at: Thu 07 Jan 2027, 02:00 Amman (Wed 06 Jan, 6:00 PM New York)
@@ -568,7 +656,7 @@ Description:
 
 One giant bubble, one surprised cat, and they are floating away! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #bubbles #shorts
 
 ### 41. Instagram (Blocklore) | Day 7, Video 2
 
@@ -582,7 +670,11 @@ Who Stole the Colors? 🎈 | Part 1 of 4
 
 In a gray city, a girl walks in with a red balloon. 🎈 Follow for the next part.
 
-#animation #3danimation #noir #mystery #shortfilm
+Blocklore: a 3D animated detective mystery.
+
+#3danimation #animatedstory #mystery #detective #noir
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 42. TikTok (Told at 3AM) | Day 7, Video 2
 
@@ -594,7 +686,9 @@ Caption:
 
 I pretended to be the butler of my own apartment. ⭐ Five stars?
 
-#storytime #funny #rent #plottwist #fiction
+#storytime #funny #apartmentlife #plottwist #fiction
+
+First comment: What would you have done? 👇
 
 ### 43. YouTube (Moppo) | Day 8, Video 1
 
@@ -608,7 +702,7 @@ Description:
 
 Moppo plants a tiny seed and it grows baby umbrellas. Just in time for the rain! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #rain #shorts
 
 ### 44. Instagram (Blocklore) | Day 8, Video 1
 
@@ -622,7 +716,11 @@ Who Stole the Colors? 🎈 | Part 2 of 4
 
 Three suspects. One yellow handprint. ✋ Follow for the next part.
 
-#animation #3danimation #noir #mystery #shortfilm
+Blocklore: a 3D animated detective mystery.
+
+#3danimation #animatedstory #mystery #detective #noir
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 45. TikTok (Told at 3AM) | Day 8, Video 1
 
@@ -634,7 +732,9 @@ Caption:
 
 We never learned each other's names. 🚌 Who got the window?
 
-#storytime #lovestory #bus #wholesome #fiction
+#storytime #lovestory #strangers #wholesome #fiction
+
+First comment: What would you have done? 👇
 
 ### 46. YouTube (Moppo) | Day 8, Video 2
 
@@ -648,7 +748,7 @@ Description:
 
 Crack! The baby duck thinks Moppo is its mom. Can they find the real one? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #duck #shorts
 
 ### 47. Instagram (Blocklore) | Day 8, Video 2
 
@@ -662,7 +762,11 @@ Who Stole the Colors? 🎈 | Part 3 of 4
 
 Never open the drawer you locked yourself. 🔑 Follow for the next part.
 
-#animation #3danimation #noir #mystery #shortfilm
+Blocklore: a 3D animated detective mystery.
+
+#3danimation #animatedstory #mystery #detective #noir
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 48. TikTok (Told at 3AM) | Day 8, Video 2
 
@@ -676,6 +780,8 @@ My phone rang at 3 a.m. The caller ID said: ME. ☎️ Would you eat the yogurt?
 
 #storytime #timetravel #funny #creepy #fiction
 
+First comment: What would you have done? 👇
+
 ### 49. YouTube (Moppo) | Day 9, Video 1
 
 Post at: Fri 08 Jan 2027, 19:00 Amman (Fri 08 Jan, 11:00 AM New York)
@@ -688,7 +794,7 @@ Description:
 
 Moppo bakes a birthday surprise for Kitty, and it goes everywhere. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #cake #shorts
 
 ### 50. Instagram (Blocklore) | Day 9, Video 1
 
@@ -702,7 +808,11 @@ Who Stole the Colors? 🎈 | Part 4 of 4
 
 He was never the detective. He was the case. 🌈 The end.
 
-#animation #3danimation #noir #mystery #shortfilm
+Blocklore: a 3D animated detective mystery.
+
+#3danimation #animatedstory #mystery #detective #noir
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 51. TikTok (Told at 3AM) | Day 9, Video 1
 
@@ -716,6 +826,8 @@ The office vending machine keeps giving me apples. 🍎 Who was behind it?
 
 #storytime #worktok #wholesome #plottwist #fiction
 
+First comment: What would you have done? 👇
+
 ### 52. YouTube (Moppo) | Day 9, Video 2
 
 Post at: Sat 09 Jan 2027, 02:00 Amman (Fri 08 Jan, 6:00 PM New York)
@@ -728,7 +840,7 @@ Description:
 
 Every sneeze changes the color of everything. Blue Moppo, pink Kitty, purple trees! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #rainbow #shorts
 
 ### 53. Instagram (Blocklore) | Day 9, Video 2
 
@@ -742,7 +854,11 @@ Tuesday, Again 🔁 | Part 1 of 4
 
 This is my one hundredth Tuesday. But today, I am not the only one who remembers. 👀 Follow for the next part.
 
-#animation #3danimation #timeloop #storytime #shortfilm
+Blocklore: a 3D animated time loop story.
+
+#3danimation #animatedstory #timeloop #scifi #plottwist
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 54. TikTok (Told at 3AM) | Day 9, Video 2
 
@@ -756,6 +872,8 @@ The only rule of the house: feed the painting at nine. 🖼️ I fell asleep.
 
 #storytime #creepy #houserules #plottwist #fiction
 
+First comment: What would you have done? 👇
+
 ### 55. YouTube (Moppo) | Day 10, Video 1
 
 Post at: Sat 09 Jan 2027, 19:00 Amman (Sat 09 Jan, 11:00 AM New York)
@@ -768,7 +886,7 @@ Description:
 
 A little rain cloud follows Moppo everywhere. It just wants its mom. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #clouds #shorts
 
 ### 56. Instagram (Blocklore) | Day 10, Video 1
 
@@ -782,7 +900,11 @@ Tuesday, Again 🔁 | Part 2 of 4
 
 I only asked him one thing. How many? 🏃 Follow for the next part.
 
-#animation #3danimation #timeloop #storytime #shortfilm
+Blocklore: a 3D animated time loop story.
+
+#3danimation #animatedstory #timeloop #scifi #plottwist
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 57. TikTok (Told at 3AM) | Day 10, Video 1
 
@@ -794,7 +916,9 @@ Caption:
 
 Every library book I borrow has a note in it. In my own handwriting. 📚 The first one is from 1971.
 
-#storytime #mystery #library #timetravel #fiction
+#storytime #mystery #books #timetravel #fiction
+
+First comment: What would you have done? 👇
 
 ### 58. YouTube (Moppo) | Day 10, Video 2
 
@@ -808,7 +932,7 @@ Description:
 
 Spoons, pots, a bike, a car! Moppo finds a magnet and everything sticks to him. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #magnet #shorts
 
 ### 59. Instagram (Blocklore) | Day 10, Video 2
 
@@ -822,7 +946,11 @@ Tuesday, Again 🔁 | Part 3 of 4
 
 Every Tuesday he plays chess with the same man. ♟️ Follow for the next part.
 
-#animation #3danimation #timeloop #storytime #shortfilm
+Blocklore: a 3D animated time loop story.
+
+#3danimation #animatedstory #timeloop #scifi #plottwist
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 60. TikTok (Told at 3AM) | Day 10, Video 2
 
@@ -836,6 +964,8 @@ My GPS only knows one place. So one day I let it win. 🚗
 
 #storytime #wholesome #plottwist #emotional #fiction
 
+First comment: What would you have done? 👇
+
 ### 61. YouTube (Moppo) | Day 11, Video 1
 
 Post at: Sun 10 Jan 2027, 19:00 Amman (Sun 10 Jan, 11:00 AM New York)
@@ -848,7 +978,7 @@ Description:
 
 Red mushroom or blue mushroom? One makes you small. The other one makes you huge! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #mushroom #shorts
 
 ### 62. Instagram (Blocklore) | Day 11, Video 1
 
@@ -862,7 +992,11 @@ Tuesday, Again 🔁 | Part 4 of 4
 
 The clock has to reach 5:01. Just once. 🕔 The end.
 
-#animation #3danimation #timeloop #storytime #shortfilm
+Blocklore: a 3D animated time loop story.
+
+#3danimation #animatedstory #timeloop #scifi #plottwist
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 63. TikTok (Told at 3AM) | Day 11, Video 1
 
@@ -876,6 +1010,8 @@ A stranger's family added me to their group chat. I never told them. 👵
 
 #storytime #wholesome #family #funny #fiction
 
+First comment: What would you have done? 👇
+
 ### 64. YouTube (Moppo) | Day 11, Video 2
 
 Post at: Mon 11 Jan 2027, 02:00 Amman (Sun 10 Jan, 6:00 PM New York)
@@ -888,7 +1024,7 @@ Description:
 
 Whatever Moppo draws comes to life. Then he draws a monster. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #drawing #shorts
 
 ### 65. Instagram (Blocklore) | Day 11, Video 2
 
@@ -902,7 +1038,11 @@ The Captain Who Can't Swim ⚓ | Part 1 of 4
 
 The bravest captain on the sea has one secret. 🤫 Follow for the next part.
 
-#animation #3danimation #pirate #storytime #shortfilm
+Blocklore: a 3D animated pirate story.
+
+#3danimation #animatedstory #pirate #whale #friendship
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 66. TikTok (Told at 3AM) | Day 11, Video 2
 
@@ -916,6 +1056,8 @@ My dog fired me. I have proof. 🐶 Who got custody?
 
 #storytime #dogsoftiktok #funny #neighbor #fiction
 
+First comment: What would you have done? 👇
+
 ### 67. YouTube (Moppo) | Day 12, Video 1
 
 Post at: Mon 11 Jan 2027, 19:00 Amman (Mon 11 Jan, 11:00 AM New York)
@@ -928,7 +1070,7 @@ Description:
 
 The race of the year. Moppo is so fast that he takes a nap. Who wins? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #snail #shorts
 
 ### 68. Instagram (Blocklore) | Day 12, Video 1
 
@@ -942,7 +1084,11 @@ The Captain Who Can't Swim ⚓ | Part 2 of 4
 
 The whole crew saw the life jacket. 🦺 Follow for the next part.
 
-#animation #3danimation #pirate #storytime #shortfilm
+Blocklore: a 3D animated pirate story.
+
+#3danimation #animatedstory #pirate #whale #friendship
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 69. TikTok (Told at 3AM) | Day 12, Video 1
 
@@ -956,6 +1102,8 @@ My smart fridge started leaving me notes. 🥦 Would you unplug it?
 
 #storytime #funny #smarthome #creepy #fiction
 
+First comment: What would you have done? 👇
+
 ### 70. YouTube (Moppo) | Day 12, Video 2
 
 Post at: Tue 12 Jan 2027, 02:00 Amman (Mon 11 Jan, 6:00 PM New York)
@@ -968,7 +1116,7 @@ Description:
 
 Moppo's new robot vacuum cleans everything. Even the tree. Even the sky! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #robot #shorts
 
 ### 71. Instagram (Blocklore) | Day 12, Video 2
 
@@ -982,7 +1130,11 @@ The Captain Who Can't Swim ⚓ | Part 3 of 4
 
 The whale is afraid of the dark. 🐋 Follow for the next part.
 
-#animation #3danimation #pirate #storytime #shortfilm
+Blocklore: a 3D animated pirate story.
+
+#3danimation #animatedstory #pirate #whale #friendship
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 72. TikTok (Told at 3AM) | Day 12, Video 2
 
@@ -996,6 +1148,8 @@ My twin and I share one job. Our boss has no idea. 👔 Did you catch the ending
 
 #storytime #twins #worktok #plottwist #fiction
 
+First comment: What would you have done? 👇
+
 ### 73. YouTube (Moppo) | Day 13, Video 1
 
 Post at: Tue 12 Jan 2027, 19:00 Amman (Tue 12 Jan, 11:00 AM New York)
@@ -1008,7 +1162,7 @@ Description:
 
 One more scoop. And one more. How tall can the tower get? A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #icecream #shorts
 
 ### 74. Instagram (Blocklore) | Day 13, Video 1
 
@@ -1022,7 +1176,11 @@ The Captain Who Can't Swim ⚓ | Part 4 of 4
 
 Two scared friends. One whirlpool. 🔔 The end.
 
-#animation #3danimation #pirate #storytime #shortfilm
+Blocklore: a 3D animated pirate story.
+
+#3danimation #animatedstory #pirate #whale #friendship
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 75. TikTok (Told at 3AM) | Day 13, Video 1
 
@@ -1036,6 +1194,8 @@ I deliver food at night. Someone ordered to my own apartment. 🥡 Did you see t
 
 #scarystory #storytime #creepy #delivery #fiction
 
+First comment: What would you have done? 👇
+
 ### 76. YouTube (Moppo) | Day 13, Video 2
 
 Post at: Wed 13 Jan 2027, 02:00 Amman (Tue 12 Jan, 6:00 PM New York)
@@ -1048,7 +1208,7 @@ Description:
 
 Boo! But the little ghost is the one who is shaking. Moppo makes a new friend. A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #ghost #shorts
 
 ### 77. Instagram (Blocklore) | Day 13, Video 2
 
@@ -1062,7 +1222,11 @@ The School That Buys Memories 🫙 | Part 1 of 4
 
 A sad memory is worth one dollar. A happy one is worth a hundred. 💵 Follow for the next part.
 
-#animation #3danimation #fantasy #storytime #shortfilm
+Blocklore: a 3D animated fantasy story about memories.
+
+#3danimation #animatedstory #fantasystory #memories #sisters
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 78. TikTok (Told at 3AM) | Day 13, Video 2
 
@@ -1076,6 +1240,8 @@ Your brain at 72 hours without sleep 😳 Be honest, what time is it where you a
 
 #sleep #brain #didyouknow #animation #learnontiktok
 
+First comment: How many hours did you sleep last night? 👇
+
 ### 79. YouTube (Moppo) | Day 14, Video 1
 
 Post at: Wed 13 Jan 2027, 19:00 Amman (Wed 13 Jan, 11:00 AM New York)
@@ -1088,7 +1254,7 @@ Description:
 
 He was looking for treasure. He came out the other side of the world, and met a penguin! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #penguin #shorts
 
 ### 80. Instagram (Blocklore) | Day 14, Video 1
 
@@ -1102,7 +1268,11 @@ The School That Buys Memories 🫙 | Part 2 of 4
 
 Why are there three chairs at our table? 🪑 Follow for the next part.
 
-#animation #3danimation #fantasy #storytime #shortfilm
+Blocklore: a 3D animated fantasy story about memories.
+
+#3danimation #animatedstory #fantasystory #memories #sisters
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 81. TikTok (Told at 3AM) | Day 14, Video 1
 
@@ -1116,6 +1286,8 @@ My neighbor keeps complaining about my baby. I don't have a baby. 👶 Then who 
 
 #scarystory #horrortok #storytime #creepy #fiction
 
+First comment: What would you have done? 👇
+
 ### 82. YouTube (Moppo) | Day 14, Video 2
 
 Post at: Thu 14 Jan 2027, 02:00 Amman (Wed 13 Jan, 6:00 PM New York)
@@ -1128,7 +1300,7 @@ Description:
 
 Nobody remembers. Moppo is all alone. Then somebody turns on the light! A funny cartoon with no words, for kids everywhere.
 
-#Moppo #cartoon #kids #shorts
+#cartoonforkids #birthday #shorts
 
 ### 83. Instagram (Blocklore) | Day 14, Video 2
 
@@ -1142,7 +1314,11 @@ The School That Buys Memories 🫙 | Part 3 of 4
 
 Her name is Juno. She is my sister. And I forgot her. 💔 Follow for the next part.
 
-#animation #3danimation #fantasy #storytime #shortfilm
+Blocklore: a 3D animated fantasy story about memories.
+
+#3danimation #animatedstory #fantasystory #memories #sisters
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 84. TikTok (Told at 3AM) | Day 14, Video 2
 
@@ -1156,6 +1332,8 @@ Never answer room 413. ☎️ Would you pick up?
 
 #scarystory #horrortok #storytime #creepy #fiction
 
+First comment: What would you have done? 👇
+
 ### 85. Instagram (Blocklore) | Day 15, Video 1
 
 Post at: Thu 14 Jan 2027, 20:00 Amman (Thu 14 Jan, 12:00 PM New York)
@@ -1168,7 +1346,11 @@ The School That Buys Memories 🫙 | Part 4 of 4
 
 Everyone has a jar. Even her. 🫙 The end.
 
-#animation #3danimation #fantasy #storytime #shortfilm
+Blocklore: a 3D animated fantasy story about memories.
+
+#3danimation #animatedstory #fantasystory #memories #sisters
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 86. TikTok (Told at 3AM) | Day 15, Video 1
 
@@ -1182,6 +1364,8 @@ The counter is always off by one. 🚌 Who got on?
 
 #scarystory #horrortok #storytime #creepy #fiction
 
+First comment: Has anything like this happened to you? 👇
+
 ### 87. Instagram (Blocklore) | Day 15, Video 2
 
 Post at: Fri 15 Jan 2027, 03:00 Amman (Thu 14 Jan, 7:00 PM New York)
@@ -1194,7 +1378,11 @@ The Last Robot on Mars 🤖 | Part 1 of 4
 
 Every night, a little girl on Earth says good night to him. 🌍 Follow for the next part.
 
-#animation #3danimation #robot #space #shortfilm
+Blocklore: a 3D animated robot story.
+
+#3danimation #animatedstory #robot #mars #sadstory
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 88. TikTok (Told at 3AM) | Day 15, Video 2
 
@@ -1208,6 +1396,8 @@ He never told me who Chris was. 🚪 Did you see the shoes?
 
 #scarystory #horrortok #storytime #creepy #fiction
 
+First comment: Tell me your theory about the ending 👇
+
 ### 89. Instagram (Blocklore) | Day 16, Video 1
 
 Post at: Fri 15 Jan 2027, 20:00 Amman (Fri 15 Jan, 12:00 PM New York)
@@ -1220,7 +1410,11 @@ The Last Robot on Mars 🤖 | Part 2 of 4
 
 One message. Eleven years old. ▶️ Follow for the next part.
 
-#animation #3danimation #robot #space #shortfilm
+Blocklore: a 3D animated robot story.
+
+#3danimation #animatedstory #robot #mars #sadstory
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 90. Instagram (Blocklore) | Day 16, Video 2
 
@@ -1234,7 +1428,11 @@ The Last Robot on Mars 🤖 | Part 3 of 4
 
 He was made for flat. He climbed anyway. ⛰️ Follow for the next part.
 
-#animation #3danimation #robot #space #shortfilm
+Blocklore: a 3D animated robot story.
+
+#3danimation #animatedstory #robot #mars #sadstory
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 91. Instagram (Blocklore) | Day 17, Video 1
 
@@ -1248,7 +1446,11 @@ The Last Robot on Mars 🤖 | Part 4 of 4
 
 Good night, Lily. I found a pretty rock. 🪨 The end.
 
-#animation #3danimation #robot #space #shortfilm
+Blocklore: a 3D animated robot story.
+
+#3danimation #animatedstory #robot #mars #sadstory
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 92. Instagram (Blocklore) | Day 17, Video 2
 
@@ -1262,7 +1464,11 @@ The Snowman With Sixty Days to Live ⛄ | Part 1 of 4
 
 Every winter they build me. Every spring they step over the puddle. ⛄ Follow for the next part.
 
-#animation #3danimation #snowman #storytime #shortfilm
+Blocklore: a 3D animated winter story.
+
+#3danimation #animatedstory #snowman #winter #sadstory
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 93. Instagram (Blocklore) | Day 18, Video 1
 
@@ -1276,7 +1482,11 @@ The Snowman With Sixty Days to Live ⛄ | Part 2 of 4
 
 Then the sun stopped coming up. ❄️ Follow for the next part.
 
-#animation #3danimation #snowman #storytime #shortfilm
+Blocklore: a 3D animated winter story.
+
+#3danimation #animatedstory #snowman #winter #sadstory
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 94. Instagram (Blocklore) | Day 18, Video 2
 
@@ -1290,7 +1500,11 @@ The Snowman With Sixty Days to Live ⛄ | Part 3 of 4
 
 At the end of the world there is a door. Winter answers it in pajamas. 🚪 Follow for the next part.
 
-#animation #3danimation #snowman #storytime #shortfilm
+Blocklore: a 3D animated winter story.
+
+#3danimation #animatedstory #snowman #winter #sadstory
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 95. Instagram (Blocklore) | Day 19, Video 1
 
@@ -1304,7 +1518,11 @@ The Snowman With Sixty Days to Live ⛄ | Part 4 of 4
 
 Will it hurt? 🌞 The end.
 
-#animation #3danimation #snowman #storytime #shortfilm
+Blocklore: a 3D animated winter story.
+
+#3danimation #animatedstory #snowman #winter #sadstory
+
+First comment: That was the last part. Which part was your favorite? 👇
 
 ### 96. Instagram (Blocklore) | Day 19, Video 2
 
@@ -1318,7 +1536,11 @@ Don't Count the Floors 🛗 | Part 1 of 4
 
 Three rules for the night shift. I broke the first one right away. 🔦 Follow for the next part.
 
-#animation #3danimation #scarystory #horror #shortfilm
+Blocklore: a 3D animated scary story.
+
+#3danimation #animatedstory #scarystory #nightshift #horrorstory
+
+First comment: What do you think happens in Part 2? 👇
 
 ### 97. Instagram (Blocklore) | Day 20, Video 1
 
@@ -1332,7 +1554,11 @@ Don't Count the Floors 🛗 | Part 2 of 4
 
 I had never been there. But my face was in the photo. 🖼️ Follow for the next part.
 
-#animation #3danimation #scarystory #horror #shortfilm
+Blocklore: a 3D animated scary story.
+
+#3danimation #animatedstory #scarystory #nightshift #horrorstory
+
+First comment: What do you think happens in Part 3? 👇
 
 ### 98. Instagram (Blocklore) | Day 20, Video 2
 
@@ -1346,7 +1572,11 @@ Don't Count the Floors 🛗 | Part 3 of 4
 
 Every night the elevator takes me down. For one hour. 🕒 Follow for the next part.
 
-#animation #3danimation #scarystory #horror #shortfilm
+Blocklore: a 3D animated scary story.
+
+#3danimation #animatedstory #scarystory #nightshift #horrorstory
+
+First comment: What do you think happens in Part 4? 👇
 
 ### 99. Instagram (Blocklore) | Day 21, Video 1
 
@@ -1360,4 +1590,8 @@ Don't Count the Floors 🛗 | Part 4 of 4
 
 3:14 has never come before. 🍪 The end.
 
-#animation #3danimation #scarystory #horror #shortfilm
+Blocklore: a 3D animated scary story.
+
+#3danimation #animatedstory #scarystory #nightshift #horrorstory
+
+First comment: That was the last part. Which part was your favorite? 👇
