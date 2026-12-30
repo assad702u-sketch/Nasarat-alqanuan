@@ -90,7 +90,7 @@ He bought one yellow tulip every day for four years. Then he stopped coming. �
 
 #storytime #lovestory #emotional #fiction #satisfying
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 4. YouTube (Moppo) | Day 1, Video 2
 
@@ -136,7 +136,7 @@ My mother-in-law changed the locks while I was at my grandma's funeral. So I let
 
 #storytime #motherinlaw #familydrama #revenge #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 7. YouTube (Moppo) | Day 2, Video 1
 
@@ -228,7 +228,7 @@ My sister wore a white dress to my wedding. So I thanked her in front of everybo
 
 #storytime #weddingdrama #sister #revenge #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 13. YouTube (Moppo) | Day 3, Video 1
 
@@ -274,7 +274,7 @@ My neighbor built his fence four feet inside my yard. I told him to keep it. �
 
 #storytime #pettyrevenge #neighbor #karma #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 16. YouTube (Moppo) | Day 3, Video 2
 
@@ -366,7 +366,7 @@ My boss fired me in the middle of my birthday song. I left him the cake. 🎂 Re
 
 #storytime #badboss #worktok #karma #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 22. YouTube (Moppo) | Day 4, Video 2
 
@@ -412,7 +412,7 @@ My roommate ate my food for a year. So I started cooking for him. 🍲 What was 
 
 #storytime #roommate #pettyrevenge #funny #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 25. YouTube (Moppo) | Day 5, Video 1
 
@@ -504,7 +504,7 @@ My building only talks through Wi-Fi names. 📶 What's yours called?
 
 #storytime #neighbors #funny #dog #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 31. YouTube (Moppo) | Day 6, Video 1
 
@@ -550,7 +550,7 @@ I walked into the wrong interview. Now I drive a submarine. 🚢 Would you have 
 
 #storytime #funny #jobinterview #awkward #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 34. YouTube (Moppo) | Day 6, Video 2
 
@@ -642,7 +642,7 @@ I waved at someone who wasn't waving at me. It got out of hand. 👋
 
 #storytime #awkward #funny #socialanxiety #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 40. YouTube (Moppo) | Day 7, Video 2
 
@@ -688,7 +688,7 @@ I pretended to be the butler of my own apartment. ⭐ Five stars?
 
 #storytime #funny #apartmentlife #plottwist #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 43. YouTube (Moppo) | Day 8, Video 1
 
@@ -780,7 +780,7 @@ My phone rang at 3 a.m. The caller ID said: ME. ☎️ Would you eat the yogurt?
 
 #storytime #timetravel #funny #creepy #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 49. YouTube (Moppo) | Day 9, Video 1
 
@@ -826,7 +826,7 @@ The office vending machine keeps giving me apples. 🍎 Who was behind it?
 
 #storytime #worktok #wholesome #plottwist #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 52. YouTube (Moppo) | Day 9, Video 2
 
@@ -918,7 +918,7 @@ Every library book I borrow has a note in it. In my own handwriting. 📚 The fi
 
 #storytime #mystery #books #timetravel #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 58. YouTube (Moppo) | Day 10, Video 2
 
@@ -964,7 +964,7 @@ My GPS only knows one place. So one day I let it win. 🚗
 
 #storytime #wholesome #plottwist #emotional #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 61. YouTube (Moppo) | Day 11, Video 1
 
@@ -1056,7 +1056,7 @@ My dog fired me. I have proof. 🐶 Who got custody?
 
 #storytime #dogsoftiktok #funny #neighbor #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 67. YouTube (Moppo) | Day 12, Video 1
 
@@ -1102,7 +1102,7 @@ My smart fridge started leaving me notes. 🥦 Would you unplug it?
 
 #storytime #funny #smarthome #creepy #fiction
 
-First comment: What would you have done? 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 70. YouTube (Moppo) | Day 12, Video 2
 
@@ -1194,7 +1194,7 @@ I deliver food at night. Someone ordered to my own apartment. 🥡 Did you see t
 
 #scarystory #storytime #creepy #delivery #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 76. YouTube (Moppo) | Day 13, Video 2
 
@@ -1332,7 +1332,7 @@ Never answer room 413. ☎️ Would you pick up?
 
 #scarystory #horrortok #storytime #creepy #fiction
 
-First comment: What would you have done? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 85. Instagram (Blocklore) | Day 15, Video 1
 
@@ -1364,7 +1364,7 @@ The counter is always off by one. 🚌 Who got on?
 
 #scarystory #horrortok #storytime #creepy #fiction
 
-First comment: Has anything like this happened to you? 👇
+First comment: Tell me your theory about the ending 👇
 
 ### 87. Instagram (Blocklore) | Day 15, Video 2
 
@@ -1396,7 +1396,7 @@ He never told me who Chris was. 🚪 Did you see the shoes?
 
 #scarystory #horrortok #storytime #creepy #fiction
 
-First comment: Tell me your theory about the ending 👇
+First comment: Has anything like this happened to you? 👇
 
 ### 89. Instagram (Blocklore) | Day 16, Video 1
 
