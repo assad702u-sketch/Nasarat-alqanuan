@@ -6,8 +6,8 @@ var NAMES={listen:"اسمع",read:"اقرأ",write:"اكتب",speak:"احكي"},
 
 F.page("lessons",function(m){
   var nx=F.nextLesson();
-  m.innerHTML=F.head("lessons","المدرسة","كل شباك درس، وكلها مفتوحة. خلّص الدرس وبينفتح الشباك وبيطلع عليه ورد.")+'<div class="wrap"><div class="facade">'+F.LS.map(function(l){ var d=!!P.done[l.id],n=F.skillN(l.id),half=!d&&(n||P.step[l.id]),me=nx&&nx.id===l.id;
-    return '<a class="wn'+(d?" open":half?" half":"")+(me?" me":"")+'" href="#lesson-'+l.id+'"><span class="wnf" aria-hidden="true"><i class="gl"></i><i class="sh a"></i><i class="sh b"></i><i class="box"></i><em>'+l.n+'</em></span><b>'+mix(l.ar)+'</b><small class="fr" lang="fr">'+esc(l.fr)+'</small><span class="small">'+(d?"خلص":me?"دورك هون":half?"ناقصه شوي":"")+"</span></a>"; }).join("")+"</div></div>"; });
+  m.innerHTML=F.head("lessons","المدرسة",F.newbie()?"أول مرة؟ ابدأ من اليوم 1. دروس A1 تحت، وبتيجي بعدها.":"كل شباك درس، وكلها مفتوحة. خلّص الدرس وبينفتح الشباك وبيطلع عليه ورد.")+'<div class="wrap">'+(F.nextZero()&&F.newbie()?F.zeroList():"")+'<h2 class="zh2">دروس A1</h2><div class="facade">'+F.LS.map(function(l){ var d=!!P.done[l.id],n=F.skillN(l.id),half=!d&&(n||P.step[l.id]),me=nx&&nx.id===l.id&&!F.newbie();
+    return '<a class="wn'+(d?" open":half?" half":"")+(me?" me":"")+'" href="#lesson-'+l.id+'"><span class="wnf" aria-hidden="true"><i class="gl"></i><i class="sh a"></i><i class="sh b"></i><i class="box"></i><em>'+l.n+'</em></span><b>'+mix(l.ar)+'</b><small class="fr" lang="fr">'+esc(l.fr)+'</small><span class="small">'+(d?"خلص":me?"دورك هون":half?"ناقصه شوي":"")+"</span></a>"; }).join("")+"</div>"+(F.newbie()?"":F.zeroList())+"</div>"; });
 
 /* ---------- خطوات الدرس ---------- */
 function cut(t){ return t.replace(/\s*[(（].*$/,"").replace(/\s+—\s.*$/,"").trim(); }
@@ -50,7 +50,7 @@ F.page("lesson",function(m,a){ var id=a[0],l=F.lesson(id),i=F.LS.indexOf(l),S=[]
   $("#ln").onclick=function(e){ var b=e.target.closest("[data-mv]"); if(b) open(at+ +b.dataset.mv); if(e.target.closest("[data-fin]")) finish(); };
   var STEP={
    idea:function(h){ var x=sents(l),d=x.filter(function(s){ return F.rec(s[0])&&wc(s[0])<9; })[0]||x[0];
-     h.innerHTML='<p class="lead">'+mix(l.goal)+'</p><div class="hero1"><button type="button" class="bigplay" data-say="'+esc(d[0])+'" aria-label="اسمع">'+ic("say")+'</button><div><p class="fr shs" lang="fr" dir="ltr">'+F.words(d[0])+'</p><p class="tr">'+mix(d[1])+'</p><p class="small">اضغط أي كلمة لحالها.</p></div></div><section class="rule"><h3>القاعدة</h3><p>'+mix(l.rule)+"</p></section>"+tail.map(block).join(""); },
+     h.innerHTML='<p class="lead">'+mix(l.goal)+'</p><div class="hero1"><button type="button" class="bigplay" data-say="'+esc(d[0])+'" aria-label="اسمع">'+ic("say")+'</button><div><p class="fr shs" lang="fr" dir="ltr">'+F.words(d[0])+'</p><p class="tr">'+mix(d[1])+'</p><p class="small">اضغط أي كلمة لحالها.</p></div></div><section class="rule"><h3>القاعدة</h3><p>'+mix(l.rule)+"</p></section>"+F.terms(l)+tail.map(block).join(""); },
    table:function(h){ h.innerHTML=tb.map(block).join(""); tabs(h,tb); },
    ex:function(h){ h.innerHTML='<p class="small">اضغط أي كلمة: معناها ولفظها وصوتها.</p><div class="lines">'+exs.map(block).join("")+"</div>"; },
    para:function(h){ var s=l.help.s; h.innerHTML='<p class="lead">'+mix(l.help.note)+"</p>"+F.player(s)+'<div class="lines kara">'+s.map(function(x){ return F.line(x.fr,x.tr); }).join("")+"</div>"; F.wire(h,s.map(function(x){return x.fr;}),".kara .line"); },
