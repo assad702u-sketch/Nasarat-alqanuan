@@ -56,20 +56,20 @@
   .section-head p{margin:4px 0 0;color:var(--ink-2);max-width:560px}
   .compass{flex:0 0 auto;width:58px;height:58px;border-radius:50%;border:1.5px solid var(--brass);display:grid;place-items:center;background:var(--parchment);font-family:"Amiri",serif;color:var(--brass-2);font-size:.8rem;line-height:1;text-align:center}
   .map-frame{background:var(--parchment);border:2px solid var(--line-strong);outline:6px solid var(--parchment-2);border-radius:8px;padding:16px;box-shadow:var(--shadow)}
-  .map-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;grid-template-areas:"politics politics politics" "ielts hall french" "entrance entrance entrance";gap:10px}
+  .map-grid{display:grid;grid-template-columns:1fr 1.15fr 1fr;grid-template-areas:"politics politics politics" "ielts hall french" "games games games" "entrance entrance entrance";gap:10px}
   .room{border:1.5px solid var(--line-strong);border-radius:10px;padding:14px 14px 12px;text-decoration:none;display:flex;flex-direction:column;gap:4px;background:var(--bg-paper);position:relative}
   .room:hover{border-color:var(--brass);background:var(--brass-soft)}
   .room .r-label{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--brass-2);text-transform:uppercase}
   .room b{font-family:"Amiri",serif;font-size:1.25rem;line-height:1.2}
   .room span{font-size:.86rem;color:var(--ink-2)}
   .room .go{margin-top:auto;padding-top:8px;font-size:.82rem;font-weight:700;color:var(--brass-2)}
-  .room-law{grid-area:law;border-top:6px solid #7a4b21}.room-politics{grid-area:politics;border-top:6px solid #274b73}
+  .room-law{grid-area:law;border-top:6px solid #7a4b21}.room-games{grid-area:games;border-top:6px solid #b01c2a}.room-politics{grid-area:politics;border-top:6px solid #274b73}
   .room-ielts{grid-area:ielts;border-top:6px solid #8c2f39}.room-fr{grid-area:french;border-top:6px solid #3d5a80}
   .room-nurse{grid-area:nursing;border-top:6px solid #2e7d6b}
   .room-hall{grid-area:hall;background:#2e4638;color:#eef3e6;border-color:#1d3328;display:grid;place-items:center;text-align:center;padding:18px}
   .room-hall b{color:#fff;font-size:1.4rem}.room-hall span{color:#cfe0d1}.room-hall .hall-icon{font-size:28px}
   .room-entrance{grid-area:entrance;background:transparent;border-style:dashed;text-align:center;align-items:center;justify-content:center}
-  @media(max-width:720px){.map-grid{grid-template-columns:1fr;grid-template-areas:"politics" "hall" "ielts" "french" "entrance"}}
+  @media(max-width:720px){.map-grid{grid-template-columns:1fr;grid-template-areas:"politics" "hall" "ielts" "french" "games" "entrance"}}
   .map-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
   .map-legend span{font-size:.8rem;border:1px solid var(--line);background:var(--parchment);border-radius:999px;padding:4px 10px;color:var(--ink-2)}
 
@@ -100,7 +100,7 @@
   .book-cover:before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(255,215,110,.55);border-radius:6px;pointer-events:none}
   .book-cover:after{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:10px;background:rgba(0,0,0,.22)}
   .bc-law{background:linear-gradient(160deg,#7a4b21,#4e2d12)} .bc-ir{background:linear-gradient(160deg,#2f567f,#1b3350)}
-  .bc-ielts{background:linear-gradient(160deg,#9a3542,#5f1e28)} .bc-fr{background:linear-gradient(160deg,#46688f,#2c4563)}
+  .bc-ielts{background:linear-gradient(160deg,#9a3542,#5f1e28)} .bc-fr{background:linear-gradient(160deg,#46688f,#2c4563)}.bc-cards{background:linear-gradient(160deg,#cf2130,#8f1622)}
   .bc-nurse{background:linear-gradient(160deg,#2f8a74,#1c5446)}
   .book-cover .num{font-size:.75rem;letter-spacing:.12em;opacity:.85;font-weight:700}
   .book-cover h3{font-family:"Amiri",serif;margin:4px 0 2px;font-size:1.55rem;line-height:1.25;position:relative;z-index:1}
@@ -135,10 +135,10 @@
     <div class="hero-arch"><h1>مكتبة المواقع</h1><div class="latin">The Old Library</div></div>
     <p class="sub">مكتبة قديمة برفوف خشب — كل موقع عندنا صار كتاب على رفّه. ادخل من الخريطة، امشِ بين الأجنحة، وافتح الكتاب اللي بدك إياه.</p>
     <div class="hero-stats" aria-label="أرقام المكتبة">
-      <div class="stat"><b>4</b><span>كتب / مواقع</span></div>
-      <div class="stat"><b>2</b><span>رفوف رئيسية</span></div>
+      <div class="stat"><b>5</b><span>كتب / مواقع</span></div>
+      <div class="stat"><b>3</b><span>رفوف رئيسية</span></div>
       <div class="stat"><b>3</b><span>روابط نظيفة</span></div>
-      <div class="stat"><b id="resultCount">4 مواقع</b><span>تظهر الآن</span></div>
+      <div class="stat"><b id="resultCount">5 مواقع</b><span>تظهر الآن</span></div>
     </div>
     <p class="hero-hint">↓ الخريطة الكاملة تحت — اضغط على أي جناح وبتنتقل لرفّه مباشرة</p>
   </div>
@@ -148,7 +148,7 @@
   <div class="section-head">
     <div>
       <h2 id="mapTitle">🗺️ خريطة المكتبة الكاملة</h2>
-      <p>هيك المكتبة مرتّبة من فوق: جناح السياسة وجناح اللغات حول قاعة المطالعة. كل جناح إله رف وكتب — اضغط عليه.</p>
+      <p>هيك المكتبة مرتّبة من فوق: جناح السياسة وجناح اللغات وجناح الألعاب حول قاعة المطالعة. كل جناح إله رف وكتب — اضغط عليه.</p>
     </div>
     <div class="compass" aria-hidden="true">شمال<br>↑<br>N</div>
   </div>
@@ -167,14 +167,20 @@
       <a class="room room-ielts" href="#shelf-lang">
         <span class="r-label">جناح اللغات · رف ج-1</span>
         <b>🇬🇧 ايلتس — IELTS</b>
-        <span>310 كلمة أكاديمية + 3 امتحانات كاملة بالحجم الحقيقي (40+40)</span>
+        <span>خريطة من 48 محطة، غرفة محادثة، و3 امتحانات كاملة</span>
         <span class="go">اذهب لرف اللغات ←</span>
       </a>
       <a class="room room-fr" href="#shelf-lang">
         <span class="r-label">جناح اللغات · رف ج-2</span>
         <b>🇫🇷 فرنسي — A1</b>
-        <span>18 درساً، كل كلمة بنطقها ومعنى بالعربي، قاموس وبطاقات</span>
+        <span>شارع باريسي: 18 درس، ومحادثة بالمقهى، و6 ألعاب</span>
         <span class="go">اذهب لرف اللغات ←</span>
+      </a>
+      <a class="room room-games" href="#shelf-games">
+        <span class="r-label">جناح الألعاب · رف د</span>
+        <b>🃏 معلّم الشدّة</b>
+        <span>طرنيب وتركس وهاند وجكارو: دروس تفاعلية ولعب مع مدرّب</span>
+        <span class="go">اذهب لرف الألعاب ←</span>
       </a>
       <a class="room room-entrance" href="#catalog">
         <b>🚪 المدخل الرئيسي</b>
@@ -182,7 +188,7 @@
       </a>
     </div>
     <div class="map-legend" aria-label="دليل الخريطة">
-      <span>رف ب — سياسة (2)</span><span>رف ج — لغات: ايلتس + فرنسي (2)</span><span>المجموع: 4 كتب</span>
+      <span>رف ب — سياسة (2)</span><span>رف ج — لغات: ايلتس + فرنسي (2)</span><span>رف د — ألعاب (1)</span><span>المجموع: 5 كتب</span>
     </div>
   </div>
 </section>
@@ -198,6 +204,7 @@
       <button class="chip" data-filter="all" aria-pressed="true">كل الرفوف</button>
       <button class="chip" data-filter="politics" aria-pressed="false">🌍 سياسة</button>
       <button class="chip" data-filter="lang" aria-pressed="false">🔤 لغات — ايلتس وفرنسي</button>
+      <button class="chip" data-filter="games" aria-pressed="false">🃏 ألعاب</button>
     </div>
   </div>
 </div>
@@ -263,11 +270,11 @@
         <p class="aka">تحضير IELTS مكثّف — المفردات أولاً</p>
         <div class="badges"><span class="badge">لغات · انجليزي</span><span class="badge gold">رابط نظيف</span></div>
       </div>
-      <p class="card-desc">موقع آيلتس مكثّف مبني على إنو المفردات هي الأساس: مئات الكلمات الأكاديمية، تدريب على المهارات الأربع، وثلاثة امتحانات كاملة بالحجم الحقيقي مع تصحيح فوري وشرح بالعربي ليه الإجابة صح أو غلط.</p>
+      <p class="card-desc">خريطة بتمشي عليها محطة محطة لحد يوم الامتحان: كلمات بصوتها، وتدريب على المهارات الأربع، وتصحيح فوري مع شرح بالعربي ليش الجواب صح أو غلط.</p>
       <ul class="facts">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>310 كلمة أكاديمية بستة مواضيع، مع بحث ونطق وفلترة</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>10 أسئلة Writing بإجابات باند 9 + 10 Reading و10 Listening</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>3 امتحانات كاملة: 40 استماع + 40 قراءة لكل امتحان، وخطة 30 يوم وحاسبة باند</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>48 محطة، و310 كلمة أكاديمية بستة مواضيع</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>غرفة محادثة، و10 أسئلة Writing بإجابات باند 9</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>3 امتحانات كاملة: 40 استماع و40 قراءة بكل امتحان</li>
       </ul>
       <div class="card-actions">
         <a class="btn btn-main" href="https://assad702u-sketch.github.io/Nasarat-alqanuan/ielts/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
@@ -280,14 +287,14 @@
         <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h9a4 4 0 0 1 0 8H9"/><path d="M5 8v8"/><path d="M14 8a4 4 0 0 1 4 4"/><path d="M4 5h16"/></svg>
         <span class="num">رف ج-2 · كتاب ٠٤</span>
         <h3>اللغة الفرنسية</h3>
-        <p class="aka">مستوى A1 — من ملفات الكورس</p>
+        <p class="aka">شارع الكرواسون، مستوى A1</p>
         <div class="badges"><span class="badge">لغات · فرنسي</span></div>
       </div>
-      <p class="card-desc">موقع تعلّم فرنسي مبني من 27 ملف كورس: كل كلمة فرنسية بالموقع بتضغط عليها فبيطلعلك لفظها ومعناها بالعربي، وبكل درس فقرة تطبيقية بتساعدك تفهم الدرس.</p>
+      <p class="card-desc">شارع باريسي بتمشي فيه، وكل محل فيه نشاط: احكي مع بول بالمقهى، دبلج جمل بالسينما، وراجع كلماتك بالمخبز. وكل كلمة فرنسية بتضغط عليها بتسمعها وبتشوف معناها.</p>
       <ul class="facts">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>18 درساً مرتباً + قاموس قابل للبحث وبطاقات مراجعة</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>لفظ ومعنى لكل كلمة بضغطة</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>6 فقرات قراءة بأسئلة فهم وتمارين وخريطة امتحان نصفي</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>18 درس، و10 محلات، و6 ألعاب</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>صوت ولفظ ومعنى لكل كلمة بضغطة</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>9 قصص وفقرات، و74 سؤال، وامتحان منتصف من 60</li>
       </ul>
       <div class="card-actions">
         <a class="btn btn-main" href="../francais/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
@@ -297,6 +304,32 @@
     <div class="plank" aria-hidden="true"></div>
   </section>
 
+
+  <!-- رف الألعاب -->
+  <section class="bookcase" id="shelf-games" data-shelf>
+    <div class="plaque"><h2>رف د — الألعاب</h2><p>للقعدات والسهرات</p></div>
+    <div class="shelf-books">
+    <article class="card" data-cat="games" data-search="شدة ورق كوتشينة العاب لعبة طرنيب تركس هاند جكارو جاكارو tarneeb trix hand jackaroo cards">
+      <div class="book-cover bc-cards">
+        <svg class="cover-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 8c1.5 2.500 4 3.500 4 5.500a2 2 0 0 1-3.400 1.400L13 17h-2l.4-2.100A2 2 0 0 1 8 13.500c0-2 2.500-3 4-5.500z"/></svg>
+        <span class="num">رف د · كتاب ٠٧</span>
+        <h3>معلّم الشدّة</h3>
+        <p class="aka">طرنيب · تركس · هاند · جكارو</p>
+        <div class="badges"><span class="badge">ألعاب ورق</span></div>
+      </div>
+      <p class="card-desc">تعلّم أشهر ألعاب الشدة من الصفر: درس خطوة خطوة بورق بتضغط عليه، وبعدها بتلعب ضد الكمبيوتر ومدرّبك بيحكيلك شو أحسن حركة وليش.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>37 درس تفاعلي و24 موقف «شو بتلعب هون؟» مع الشرح</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>لعب كامل ضد الكمبيوتر بالألعاب الأربع، وزر «شو ألعب؟» بيشرحلك السبب</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>حاسبة نقاط للقعدات، وقوانين مختصرة، واختلافات قوانين البيوت</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn btn-main" href="../shadda/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>افتح الكتاب / الموقع</a>
+      </div>
+    </article>
+    </div>
+    <div class="plank" aria-hidden="true"></div>
+  </section>
 
   <div class="empty" id="emptyState"><b>ما في كتاب بهالاسم على الرفوف</b>جرّب كلمة ثانية، أو ارجع لـ«كل الرفوف».</div>
 
@@ -312,8 +345,8 @@
 
 <footer>
   <div class="wrap foot">
-    <span><b>مكتبة المواقع القديمة</b> — سياسة وأحزاب · ايلتس · فرنسي</span>
-    <span>آخر تحديث: 29 ديسمبر 2026 · 4 كتب على رفّين</span>
+    <span><b>مكتبة المواقع القديمة</b> — سياسة وأحزاب · ايلتس · فرنسي · شدّة</span>
+    <span>آخر تحديث: 30 ديسمبر 2026 · 5 كتب على ثلاث رفوف</span>
   </div>
 </footer>
 
