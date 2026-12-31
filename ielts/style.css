@@ -48,6 +48,7 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:di
 .mapbox:not(.desk) .lname{min-height:32px;display:grid;place-items:center;font-size:13.5px}
 .lname:hover{background:var(--ink);color:var(--bg)}
 .train{z-index:4;pointer-events:none;margin-top:-27px;width:48px}.train svg{position:static;width:100%;display:block;overflow:visible}.train rect{fill:var(--c);stroke:var(--bg);stroke-width:2}.train path{fill:var(--bg)}.train circle{fill:var(--ink)}
+.mapbox:not(.desk) .train{margin-top:23px;width:36px}
 
 /* تحت الخريطة */
 .home{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;padding-block:34px 56px;align-items:start}
