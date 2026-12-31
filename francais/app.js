@@ -52,16 +52,25 @@ var el=null,tok=0,seqEnd=null;
 function key(t){ t=String(t||"").toLowerCase().replace(/’/g,"'").replace(/\s+/g," ").trim(); return (t.split(" ").length>3&&/[?!]/.test(t))?t:t.replace(/[.,!?;:»«"…]/g,"").replace(/\s+/g," ").trim(); }
 function rec(t){ var k=key(t),a=0x811c9dc5,b=0x1000193^0x5bd1e995; if(!k) return null; for(var i=0;i<k.length;i++){ var c=k.charCodeAt(i); a=Math.imul(a^c,0x01000193)>>>0; b=(Math.imul(b^c,0x01000193)+7)>>>0; }
   var id=("0000000"+a.toString(16)).slice(-8)+("000"+(b&0xffff).toString(16)).slice(-4); return window.FR_REC&&FR_REC[id]?id:null; }
-function hush(){ tok++; if(el){ el.onended=el.onerror=null; try{ el.pause(); }catch(e){} } try{ if(window.speechSynthesis) speechSynthesis.cancel(); }catch(e){} var f=seqEnd; seqEnd=null; if(f) f(true); }
+/* طريقة ثانية للتشغيل (Web Audio) إذا المتصفح أو التطبيق رفض ملف الصوت. FR_LOAD: مصدر بديل للملفات، للمعاينة بس */
+var ac=null,src=null;
+function load(id){ return window.FR_LOAD?FR_LOAD(id):fetch("audio/"+id+".mp3").then(function(r){ if(!r.ok) throw 0; return r.arrayBuffer(); }); }
+function wake(){ try{ if(!ac) ac=new (window.AudioContext||window.webkitAudioContext)(); if(ac.state!=="running") ac.resume(); }catch(e){} return ac; }
+function unsrc(){ if(src){ src.onended=null; try{ src.stop(); }catch(e){} src=null; } }
+function wa(id,rate,my,end,bad){ if(!wake()){ bad(); return; } load(id).then(function(b){ return new Promise(function(y,n){ ac.decodeAudioData(b,y,n); }); }).then(function(b){ if(my!==tok) return; unsrc(); src=ac.createBufferSource(); src.buffer=b; src.playbackRate.value=rate; src.connect(ac.destination); src.onended=end; src.start(); setTimeout(function(){ if(my===tok&&ac.state!=="running") toast("اكبس زر الصوت مرة ثانية عشان يشتغل"); },700); }).catch(function(){ if(my===tok) bad(); }); }
+if(window.FR_LOAD) ["pointerup","click","keydown"].forEach(function(n){ document.addEventListener(n,wake,true); });
+function hush(){ tok++; unsrc(); if(el){ el.onended=el.onerror=null; try{ el.pause(); }catch(e){} } try{ if(window.speechSynthesis) speechSynthesis.cancel(); }catch(e){} var f=seqEnd; seqEnd=null; if(f) f(true); }
 function voice(){ var v=[]; try{ v=speechSynthesis.getVoices(); }catch(e){} return v.filter(function(x){ return /^fr/i.test(x.lang); })[0]||null; }
-function tts(t,rate,my,end){ var done=false,fin=function(){ if(!done&&my===tok){ done=true; end(); } }; try{ var u=new SpeechSynthesisUtterance(t),v=voice(); u.lang="fr-FR"; u.rate=.85*(rate||1); if(v) u.voice=v; u.onend=fin; u.onerror=fin; speechSynthesis.speak(u); setTimeout(fin,1500+t.length*130/(rate||1)); }catch(e){ fin(); } }
+function tts(t,rate,my,end){ var done=false,fin=function(){ if(!done&&my===tok){ done=true; end(); } }; if(!window.speechSynthesis){ toast("الصوت ما اشتغل على هاد الجهاز. جرّب افتح الموقع بكروم"); fin(); return; } try{ var u=new SpeechSynthesisUtterance(t),v=voice(); u.lang="fr-FR"; u.rate=.85*(rate||1); if(v) u.voice=v; u.onend=fin; u.onerror=fin; speechSynthesis.speak(u); setTimeout(fin,1500+t.length*130/(rate||1)); }catch(e){ fin(); } }
 /* seq: بيقرأ قائمة جمل ورا بعض، وبيقول وين وصل */
 function seq(list,o){ o=o||{}; hush(); var my=tok,i=0,parts=[];
   list.forEach(function(t,n){ var id=rec(t); if(id){ parts.push([n,id,t]); return; } var q=(String(t).match(/[^.!?…]+[.!?…]*/g)||[]).map(function(x){ return x.trim(); }).filter(function(x){ return /[A-Za-zÀ-ÿ]/.test(x); }),ids=q.map(rec); if(q.length>1&&ids.indexOf(null)<0) ids.forEach(function(d,z){ parts.push([n,d,q[z]]); }); else parts.push([n,null,t]); });
   seqEnd=o.end||null; if(!el) el=new Audio();
   function next(){ if(my!==tok) return; if(i>=parts.length){ var f=seqEnd; seqEnd=null; if(f) f(false); return; } var q=parts[i++]; if(o.at) o.at(q[0]); var go=function(){ if(my===tok) setTimeout(next,list.length>1?(o.gap||260):0); };
     if(!q[1]){ tts(q[2],o.rate,my,go); return; }
-    el.onended=go; el.onerror=function(){ el.onerror=null; tts(q[2],o.rate,my,go); }; el.src="audio/"+q[1]+".mp3"; el.defaultPlaybackRate=el.playbackRate=o.rate||1; var pr=el.play(); if(pr&&pr.catch) pr.catch(function(e){ if(e&&e.name==="NotAllowedError"&&my===tok){ var f=seqEnd; seqEnd=null; tok++; if(f) f(true); } }); }
+    var rt=o.rate||1,bad=function(){ el.onerror=el.onended=null; wa(q[1],rt,my,go,function(){ tts(q[2],o.rate,my,go); }); }; if(window.FR_LOAD&&rt===1){ bad(); return; }
+    var start=function(u){ if(my!==tok) return; el.onended=go; el.onerror=bad; el.src=u; el.defaultPlaybackRate=el.playbackRate=o.rate||1; var pr=el.play(); if(pr&&pr.catch) pr.catch(function(e){ if(e&&e.name==="NotAllowedError"&&my===tok){ var f=seqEnd; seqEnd=null; tok++; if(f) f(true); } }); };
+    if(window.FR_LOAD) load(q[1]).then(function(b){ start(URL.createObjectURL(new Blob([b],{type:"audio/mpeg"}))); }).catch(bad); else start("audio/"+q[1]+".mp3"); }
   next(); }
 function say(t,rate){ if(t) seq([t],{rate:rate}); }
 try{ if(window.speechSynthesis){ speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged=function(){}; } }catch(e){}

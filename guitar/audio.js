@@ -12,6 +12,8 @@ const Snd={ctx:null,buf:{},until:0,
  note(m,when=0,vol=.7){const c=this.on(),s=c.createBufferSource(),g=c.createGain();s.buffer=this.make(m);g.gain.value=vol;s.connect(g).connect(c.destination);const t=c.currentTime+when;s.start(t);this.until=Math.max(this.until,t+.9);return s},
  chord(ch,when=0,up){let k=0;const ss=up?[1,2,3,4,5,6]:[6,5,4,3,2,1];for(const s of ss){const f=ch.f[6-s];if(f>=0)this.note(midiOf(s,f),when+.028*k++,.42)}},
  click(t,hi){const c=this.ctx,o=c.createOscillator(),g=c.createGain();o.type='triangle';o.frequency.value=hi?1760:1100;g.gain.setValueAtTime(hi?.5:.3,t);g.gain.exponentialRampToValueAtTime(.001,t+.05);o.connect(g).connect(c.destination);o.start(t);o.stop(t+.06)}};
+// المتصفح ممكن يوقّف الصوت لما تطلع من الصفحة، أو ما يشغّله إلا مع لمسة
+['pointerup','click'].forEach(n=>document.addEventListener(n,()=>Snd.on(),true));
 // مترونوم دقيق: بيجدول الضربات قبل وقتها
 class Metro{constructor(bpm=70,beats=4){this.bpm=bpm;this.beats=beats;this.cb=null;this.silent=false}
  start(){const c=Snd.on();this.stop();this.n=0;this.next=c.currentTime+.12;this.id=setInterval(()=>{while(this.next<c.currentTime+.15){const n=this.n++,t=this.next;if(!this.silent)Snd.click(t,n%this.beats===0);this.pre?.(n,t-c.currentTime);setTimeout(()=>this.id&&this.cb?.(n),Math.max(0,(t-c.currentTime)*1000));this.next+=60/this.bpm}},25)}
