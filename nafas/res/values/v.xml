@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app">نَفَس</string>
+  <string name="urge">نفسي هلأ</string>
+  <string name="wdesc">الوقت الباقي وزر «نفسي هلأ»</string>
+  <color name="icon">#BFE4F2</color><color name="nav">#12352F</color><color name="sky">#BFE4F2</color><color name="ink">#12352F</color><color name="leaf">#2F6B4F</color>
+  <style name="T" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/sky</item><item name="android:statusBarColor">@color/sky</item><item name="android:windowLightStatusBar">true</item><item name="android:navigationBarColor">@color/nav</item></style>
+</resources>
