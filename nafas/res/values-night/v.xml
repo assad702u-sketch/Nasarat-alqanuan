@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="sky">#10303B</color><color name="ink">#E9F5EE</color><color name="nav">#15332F</color>
+  <style name="T" parent="@android:style/Theme.Material.NoActionBar"><item name="android:windowBackground">@color/sky</item><item name="android:statusBarColor">@color/sky</item><item name="android:navigationBarColor">@color/nav</item></style>
+</resources>
