@@ -4,7 +4,8 @@ const KEY='guitarV1',DEF={done:{},sec:{},best:{},left:false,goal:15,tick:{}};let
 try{S={...DEF,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const day=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-')};
-const ALL=ST.flatMap((s,i)=>s.l.map(l=>({...l,st:i}))),nextL=()=>ALL.find(l=>!S.done[l.id])||ALL.at(-1);
+const ALL=ST.flatMap((s,i)=>s.l.map(l=>({...l,st:i}))),nextL=()=>{const k=ALL.findLastIndex(l=>S.done[l.id]);return ALL.find((l,i)=>i>k&&!S.done[l.id])||ALL.find(l=>!S.done[l.id])||ALL.at(-1)};
+let STEPS=[];
 const streak=()=>{let n=0,o=(S.sec[day()]||0)>=60?0:-1;while((S.sec[day(o)]||0)>=60){n++;o--}return n};
 const tick=id=>{(S.tick[day()]??={})[id]=1;for(const k in S.tick)if(k<day(-2))delete S.tick[k];save()};
 // ---------- رسومات ----------
@@ -39,7 +40,7 @@ const FIG={
  parts:(l=1)=>`<svg class="fig" viewBox="0 0 400 470" role="img" aria-label="أجزاء الجيتار" style="max-width:420px">${body(200,320)}${l?lab(98,50,'المفاتيح',172,48)+lab(300,96,'الأنف',212,84,'end')+lab(96,160,'الرقبة',190,150)+lab(300,180,'خانة',208,172,'end')+lab(88,326,'الفتحة',182,326)+lab(318,402,'الفرس',224,401,'end'):''}</svg>`,
  pose:()=>posture({foot:1,neck:1,sh:1},1),
  left:()=>hand(false),right:()=>hand(true),
- neck:()=>neck({n:4,dots:[1,2,3,4,5,6].map(s=>({s,f:0,t:s}))}),open:()=>neck({n:3,dots:[1,2,3,4,5,6].map(s=>({s,f:0}))}),
+ neck:()=>neck({n:4,dots:[1,2,3,4,5,6].map(s=>({s,f:0,t:s}))}),plain:()=>neck({n:3,dots:[]}),strs:()=>neck({n:3,dots:[1,2,3,4,5,6].map(s=>({s,f:0,t:s}))}),open:()=>neck({n:3,dots:[1,2,3,4,5,6].map(s=>({s,f:0}))}),
  n1:()=>neck({n:4,dots:[0,1,3].map(f=>({s:1,f}))}),n2:()=>neck({n:4,dots:[0,1,3].map(f=>({s:2,f}))}),cm:()=>neck({n:4,dots:Cmaj.map(([s,f],i)=>({s,f,root:i%7===0}))})};
 const fig=f=>!f?'':f.startsWith('c:')?chordSvg(f.slice(2)):FIG[f]();
 app.addEventListener('click',e=>{const d=e.target.closest('.dot');if(d)Snd.note(midiOf(+d.dataset.s,+d.dataset.f))});
@@ -49,20 +50,25 @@ let off=[];const bye=f=>off.push(f);let metro=null;
 function route(){off.forEach(f=>f());off=[];Mic.stop();metro?.stop();const[p,a]=location.hash.slice(1).split('/');
  $('nav').innerHTML=Object.entries(IC).map(([k,[t,d]])=>`<a href="#${k}" ${k===p||(p==='lesson'&&!k)?'aria-current="page"':''}><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>${t}</a>`).join('');
  document.body.classList.toggle('les',p==='lesson');
- ({play:()=>vPlay(a),tuner:vTuner,neck:vNeck,chords:vChords,metro:vMetro,lesson:()=>vLesson(a)}[p]||vHome)();scrollTo(0,0)}
+ ({play:()=>vPlay(a),tuner:vTuner,neck:vNeck,chords:vChords,metro:vMetro,lesson:()=>vLesson(a)}[p]||vHome)();if(p&&p!=='lesson')gl(app);scrollTo(0,0)}
+// ---------- شرح المصطلحات ----------
+const GR=GL.map(g=>new RegExp('(^|[\\s«(،.:])((?:وال|بال|فال|ال|لل|و|ب|لـ)?(?:'+g[0]+'))(?=[\\s»)،.:؟!]|$)'));
+function gl(root){const seen={};$$('p:not(.msg)',root).forEach(p=>{const w=document.createTreeWalker(p,4),ns=[];while(w.nextNode())ns.push(w.currentNode);ns.forEach(function f(n){if(n.parentNode.closest('.gt'))return;let b=null;GR.forEach((r,i)=>{if(seen[i])return;const m=r.exec(n.data);if(m&&(!b||m.index+m[1].length<b.at))b={i,at:m.index+m[1].length,l:m[2].length}});if(!b)return;seen[b.i]=1;const t=n.splitText(b.at),rest=t.splitText(b.l),s=document.createElement('button');s.type='button';s.className='gt';s.dataset.g=b.i;t.replaceWith(s);s.append(t);f(rest)})})}
+document.addEventListener('click',e=>{const b=e.target.closest('.gt');if(!b)return;const g=GL[b.dataset.g];let d=$('#gd');if(!d){d=document.createElement('dialog');d.id='gd';document.body.append(d);d.onclick=e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()}}d.innerHTML=`<h2>${g[1]}</h2><p>${g[2]}</p><div class="row">${g[3]?'<button data-p>اسمع مثال</button>':''}<button class="go" data-x>فهمت</button></div>`;const q=$('[data-p]',d);if(q)q.onclick=()=>hearIt(g[3]);d.showModal()});
+const hearIt=x=>typeof x==='string'?Snd.chord(CH[x]):x.forEach(([m,t])=>Snd.note(m,t));
 addEventListener('hashchange',route);
 let act=Date.now();['pointerdown','keydown'].forEach(e=>addEventListener(e,()=>act=Date.now()));
 setInterval(()=>{if(document.hidden||!location.hash.slice(1))return;if(Mic.stream||metro?.id||Date.now()-act<90000){S.sec[day()]=(S.sec[day()]||0)+5;save()}},5000);
 // ---------- الرئيسية ----------
-function plan(){const n=nextL(),done=ALL.filter(l=>S.done[l.id]),old=done.length>1?done[new Date().getDate()%(done.length-1)]:null,p=[['tune','دوزن جيتارك','#tuner',2]];
+function plan(){const n=nextL(),done=ALL.filter(l=>S.done[l.id]),old=done.length>1?done[new Date().getDate()%(done.length-1)]:null,p=S.done.tune?[['tune','دوزن جيتارك','#tuner',2]]:[];
  if(S.done.touch)p.push(['warm','إحماء 1-2-3-4','#lesson/touch',3]);if(S.goal>5&&old)p.push(['rev','مراجعة: '+old.t,'#lesson/'+old.id,4]);if(!S.done[n.id])p.push(['new','درس جديد: '+n.t,'#lesson/'+n.id,n.m]);
- if(S.goal>5&&S.done.am)p.push(['chg','تنقل بين الكوردات','#chords',4]);if(S.done.right)p.push(['game','العب مقطوعة','#play',3]);if(S.goal>15)p.push(['free','اعزف سلم على رقبة الجيتار','#neck',8]);return p}
+ if(S.goal>5&&S.done.am)p.push(['chg','تنقل بين الكوردات','#chords',4]);if(S.done.six)p.push(['game','العب مقطوعة','#play',3]);if(S.goal>15&&S.done.cmaj)p.push(['free','اعزف سلم على رقبة الجيتار','#neck',8]);return p}
 function vHome(){const n=nextL(),tk=S.tick[day()]||{},dn=Object.keys(S.done).length,wk=[-6,-5,-4,-3,-2,-1,0].map(o=>[o,(S.sec[day(o)]||0)/60]),mx=Math.max(15,...wk.map(w=>w[1]));
  const strings=[1,2,3,4,5,6].map(s=>{const y=66+(6-s)*36;return`<g class="str" data-s="${s}"><path d="M0 ${y}H1000" stroke="#2b111955" stroke-width="${2+s*.7}" transform="translate(0 7)"/><path d="M0 ${y}H1000" stroke="${s>3?'#fbe3b4':'#fffdf6'}" stroke-width="${2+s*.8}"/></g>`}).join('');
  const ros=[...Array(48)].map((_,i)=>`<rect x="-7" y="-181" width="14" height="14" transform="rotate(${i*7.5}) rotate(45 0 -174)" fill="${i%3?i%3>1?'#b3203a':'#fdf3df':'#fdf3df'}"/>`).join('');
- app.innerHTML=`<header class="hero"><div class="in"><h1>تعلّم الجيتار</h1><p>كلاسيك، من الصفر. إنت بتعزف والموقع بيسمعك. مرّر إصبعك على الأوتار وجرّب.</p><a href="#lesson/${n.id}" class="go" style="display:inline-block;text-decoration:none;border-radius:12px;font-weight:700">${dn?'كمّل: ':'ابدأ: '}${n.t}</a></div>
+ app.innerHTML=`<header class="hero"><div class="in"><h1>تعلّم الجيتار</h1><p>${dn?'إنت بتعزف والموقع بيسمعك. مرّر إصبعك على الأوتار وجرّب.':'أول مرة بتمسك جيتار؟ هون مكانك. ما لازم تعرف إشي، وأول درس ما بدّه جيتار أصلاً.'}</p><a href="#lesson/${n.id}" class="go" style="display:inline-block;text-decoration:none;border-radius:12px;font-weight:700">${dn?'كمّل: '+n.t:'ابدأ من هون'}</a></div>
  <svg viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid slice" id="hs" role="img" aria-label="فتحة الجيتار والأوتار، مرّر إصبعك لتعزف"><path d="M0 60Q500 20 1000 90M0 150Q500 110 1000 190M0 240Q500 210 1000 280" stroke="#ee9330" stroke-width="3" fill="none" opacity=".7"/><g transform="translate(500 158)"><circle r="196" fill="#4a1a24"/><circle r="188" fill="#0a7c78"/>${ros}<circle r="160" fill="#4a1a24"/><circle r="152" fill="#fdf3df"/><circle r="146" fill="#2b1119"/><path d="M-103-103A146 146 0 0 1 103-103Q0-56-103-103Z" fill="#12060a"/></g>${strings}</svg></header>
- <main><section class="sec"><div class="row sp"><h2>تمرين اليوم</h2><label class="row sm">معي <select id="goal">${[5,15,30].map(g=>`<option value="${g}" ${g===S.goal?'selected':''}>${g} دقيقة</option>`).join('')}</select></label></div>
+ <main><section class="sec" ${dn?"":"hidden"}><div class="row sp"><h2>تمرين اليوم</h2><label class="row sm">معي <select id="goal">${[5,15,30].map(g=>`<option value="${g}" ${g===S.goal?'selected':''}>${g} دقيقة</option>`).join('')}</select></label></div>
  <div class="today">${plan().map(([k,t,h,m])=>`<button data-k="${k}" data-h="${h}" class="${tk[k]?'ok':''}"><i>${tk[k]?'✓':''}</i><span>${t}</span><em class="sm">${m} د</em></button>`).join('')}</div>
  <div class="nums"><div><b>${streak()}</b>أيام متتالية</div><div><b>${Math.round((S.sec[day()]||0)/60)}</b>دقيقة اليوم</div><div><b>${S.pts||0}</b>نقطة</div><div><b>${dn}/${ALL.length}</b>دروس</div></div>
  <div class="week" aria-label="دقائق آخر سبع أيام">${wk.map(([o,m])=>`<div><u style="height:${m/mx*46}px"></u>${new Date(Date.now()+o*864e5).toLocaleDateString('ar',{weekday:'short'})}</div>`).join('')}</div></section>
@@ -109,7 +115,7 @@ function vMetro(){app.innerHTML=`<main><section class="sec ctr"><h2>المترو
  m.cb=n=>{$$('.beats i').forEach((x,i)=>x.classList.toggle('on',i===n%m.beats));if(MT.up&&n&&n%(m.beats*4)===0)set(MT.bpm+3)};$('#rg').oninput=e=>set(+e.target.value);$('#dn').onclick=()=>set(MT.bpm-5);$('#up').onclick=()=>set(MT.bpm+5);$('#ac').onchange=e=>MT.up=e.target.checked;
  $('#go').onclick=()=>{if(m.id){m.stop();$('#go').textContent='شغّل'}else{m.start();$('#go').textContent='وقّف'}};$('#bt').onchange=e=>{MT.beats=m.beats=+e.target.value;bts();if(m.id)m.start()};let tp=[];$('#tap').onclick=()=>{const t=performance.now();tp=tp.filter(x=>t-x<6000&&t-(tp.at(-1)||0)<2000);tp.push(t);if(tp.length>1)set(60000*(tp.length-1)/(t-tp[0]))}}
 // ---------- الدرس ----------
-function vLesson(id){const L=ALL.find(l=>l.id===id);if(!L){location.hash='';return}let i=0;const steps=L.s;
+function vLesson(id){const L=ALL.find(l=>l.id===id);if(!L){location.hash='';return}let i=0;const at=ALL.indexOf(L),old=ALL.slice(0,at).filter(l=>S.done[l.id]).slice(-4).flatMap(l=>l.s.filter(s=>s.k==='quiz')),rv=old.length?old[Math.floor(Math.random()*old.length)]:null,steps=STEPS=rv&&!S.done[L.id]?[{...rv,rev:1},...L.s]:L.s;
  app.innerHTML=`<main><section class="sec"><div class="row sp"><b>${L.t}</b><button id="x">اطلع</button></div><div class="bar"><i></i></div><div class="step" id="st"></div><div class="foot"><button id="pv">رجوع</button><button class="go" id="nx">التالي</button></div></section></main>`;
  $('#x').onclick=()=>location.hash='';$('#pv').onclick=()=>{if(i){i--;draw()}};$('#nx').onclick=()=>{i++;i<steps.length?draw():win()};
  const nx=(ok,t='التالي')=>{$('#nx').disabled=!ok;$('#nx').textContent=t;$('#nx').classList.toggle('go',t==='التالي')};
@@ -117,14 +123,14 @@ function vLesson(id){const L=ALL.find(l=>l.id===id);if(!L){location.hash='';retu
  function draw(){off.forEach(f=>f());off=[];Mic.stop();metro?.stop();const s=steps[i],r=$('#st');$('.bar i').style.width=i/steps.length*100+'%';$('#pv').disabled=!i;nx(true);scrollTo(0,0);
   const head=(h=s.h,b=s.b)=>`<h2>${h}</h2>${b?`<p>${b}</p>`:''}`;
   if(s.k==='text'){r.innerHTML=head()+(s.fig?`<div style="margin-top:14px">${fig(s.fig)}</div>`:'')+(s.fig?.startsWith('c:')?'<div class="ctr"><button id="hr">اسمع الكورد</button></div>':'');const h=$('#hr');if(h)h.onclick=()=>Snd.chord(CH[s.fig.slice(2)])}
-  if(s.k==='quiz'){nx(false);r.innerHTML=head(s.h,'')+`<div class="opts">${s.o.map(o=>`<button>${o}</button>`).join('')}</div><p class="msg" role="status"></p>`;$$('.opts button',r).forEach((b,j)=>b.onclick=()=>{const ok=j===s.a;b.className=ok?'y':'n';const m=$('.msg',r);m.className='msg '+(ok?'ok':'bad');m.textContent=ok?'صح. '+s.w:'مش هاي، جرّب غيرها.';if(ok){$$('.opts button',r).forEach(x=>x.disabled=x!==b);nx(true)}})}
+  if(s.k==='quiz'){nx(false);r.innerHTML=(s.rev?'<p class="mut">تذكير سريع من درس قبل</p>':'')+head(s.h,'')+`<div class="opts">${s.o.map(o=>`<button>${o}</button>`).join('')}</div><p class="msg" role="status"></p>`;$$('.opts button',r).forEach((b,j)=>b.onclick=()=>{const ok=j===s.a;b.className=ok?'y':'n';const m=$('.msg',r);m.className='msg '+(ok?'ok':'bad');m.textContent=ok?'صح. '+s.w:(s.x?.[j]||'مش هاي.')+' جرّب غيرها.';if(ok){$$('.opts button',r).forEach(x=>x.disabled=x!==b);nx(true)}})}
   if(s.k==='check'){nx(false);r.innerHTML=head()+`<div class="opts">${s.o.map((o,j)=>`<label><input type="checkbox" id="ck${j}"><span>${o}</span></label>`).join('')}</div>`;r.onchange=()=>nx($$('input',r).every(c=>c.checked))}else r.onchange=null;
   if(s.k==='tune'){r.innerHTML=head()+'<div id="t"></div>';nx(true,'دوزنته بطريقة ثانية');tuner($('#t'),()=>nx(true))}
   if(s.k==='names'){nx(false);let n=0,cur=0;const ask=()=>{let q;do q=1+Math.floor(Math.random()*6);while(q===cur);cur=q;r.innerHTML=head()+neck({n:3,dots:[{s:q,f:0,t:'؟',root:1}]})+`<p class="msg" role="status">${n}/10</p><div class="pegs" style="grid-template-columns:repeat(5,1fr)">${['مي','لا','ري','صول','سي'].map(x=>`<button>${x}</button>`).join('')}</div>`;$$('.pegs button',r).forEach(b=>b.onclick=()=>{const m=$('.msg',r);if(b.textContent===nm(OPEN[q])){Snd.note(OPEN[q]);n++;if(n<10)ask();else{m.className='msg ok';m.textContent='10 من 10';$$('.pegs button',r).forEach(x=>x.disabled=true);nx(true)}}else{m.className='msg bad';m.textContent=`لا، هاد الوتر ${q}. جرّب كمان.`}})};ask()}
   if(s.k==='play')playStep(r,s.h,s.b,s.seq,s.bpm,nx);
   if(s.k==='chord'){const c=CH[s.c],seq=c.f.map((f,j)=>[6-j,f]).filter(x=>x[1]>=0);playStep(r,`${s.c}: افحص كل وتر`,`${c.tip} احبس الكورد واعزف وتر وتر، من الغليظ للرفيع.`,seq,60,nx,s.c)}
   if(s.k==='change'){r.innerHTML=`<h2>من ${s.a} لـ ${s.b}</h2><div id="cg"></div>`;nx(true,'تخطّى');changer($('#cg'),s.a,s.b,()=>nx(true))}
-  if(s.k==='strum')strum(r,s,nx);if(KIND[s.k]){nx(true,'تخطّى');KIND[s.k](r,s,nx)}}
+  if(s.k==='strum')strum(r,s,nx);if(KIND[s.k]){nx(true,'تخطّى');KIND[s.k](r,s,nx)}gl(r)}
  draw()}
 function playStep(r,h,b,seq,bpm,nx,ch){let i=0,miss=0,fo,timers=[];const max=Math.max(4,...seq.map(x=>x[1])),uni=[...new Map(seq.map(x=>[x+'',x])).values()];nx(true,'تخطّى');
  r.innerHTML=`<h2>${h}</h2><p>${b||''}</p><div id="nb"></div>${ch?chordSvg(ch):''}<div class="chips">${seq.map(([s,f])=>`<span>${nm(midiOf(s,f))}</span>`).join('')}</div><p class="msg" id="pm" role="status">اسمعها أول، وبعدين شغّل المايك واعزف.</p><div class="row"><button id="hr">اسمع</button><button class="go" id="mc">شغّل المايك</button><button id="mn">بدون مايك: عزفتها</button></div>`;

@@ -4,7 +4,7 @@
 var H=720,G=600;
 /* الترتيب من يمين الشارع لشماله */
 var SHOPS=[
- {id:"lessons",w:392,sign:"ÉCOLE",ar:"المدرسة",d:"18 درس، من التحية ليوم كامل",c:"#1D57A5",g:"learn"},
+ {id:"lessons",w:392,sign:"ÉCOLE",ar:"المدرسة",d:"من الصفر، وبعدها 18 درس A1",c:"#1D57A5",g:"learn"},
  {id:"flash",w:318,sign:"BOULANGERIE",ar:"المخبز",d:"كلماتك الطازة كل يوم",c:"#A84B00",g:"review"},
  {id:"corrector",w:372,sign:"CAFÉ DE PAUL",ar:"المقهى",d:"احكي مع بول وبيصلّحلك",c:"#B5123E",g:"train"},
  {id:"kiosk",w:236,sign:"JOURNAUX",ar:"الكشك",d:"فقرات وقصص بتنقرأ وبتنسمع",c:"#0B5D47",g:"learn"},
